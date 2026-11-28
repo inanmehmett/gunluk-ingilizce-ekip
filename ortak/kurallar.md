@@ -33,6 +33,7 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 | H9 | Klip hikâyeyle uyuşmayınca (deniz + market sırası) zarar verir | En kısa sıra, Yanlış yön itirazları | Hipotez (2, sonuç verisi yok) | 12 Ara |
 | H10 | İlk 3 saniye kaybı orta sıradakileri ayırır (≤%52 → 20–31 bin) ama patlamayı açıklamaz | 18 reel; 440 binlik reel %58 | Hipotez (ders'ten indirildi) | 12 Ara |
 | H11 | Liste reelleri kaydettirir, paragraflar izletir ama az gönderilir | 11 veri noktası, 10/11 | **Ders** | — |
+| H11b | "Büyük yazı" (ekranda yalnız hook, liste açıklamada) Temmuz–Eylül'de ana formattı: 16 reelin ortancası ~12 bin, 1.000 erişimde 13–55 kaydetme; iki patlama: 7 Eyl 30 kalıp 207 bin (8.353 kaydetme, 1.712 paylaşım, %48,7 atlama), 13 Ağu 59 bin. Patlayanlar geniş, gündelik kalıplar; dar konular (toplantı, kısaltmalar) 10–14 bin | Metricool Tem–Eyl (16 nokta). 26–29 Kas'ta "hiç denenmedi" denmesi yanlıştı | Hipotez (güçlü) | 12 Ara |
 | H13 | Herkesin aynı anda yaşadığı özel gün ve ortak anlar (yılbaşı, Yerli Malı Haftası, ilk kar, indirim günleri), insan + keşke kalıbıyla yazılınca gönderilir. Kutlama gönderisi değil, o güne ait küçük bir an | Bizde veri yok (hiç denenmedi) | Hipotez (0) | 9 Oca |
 | H12 | Reel çıkmayan gün net takipçi eksi | 8–9 Kas | Hipotez (2) | 12 Ara |
 

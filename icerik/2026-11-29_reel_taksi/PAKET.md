@@ -1,4 +1,4 @@
-# Reel · Paz 29 Kas 2026 19:30 · D1 "büyük yazı" Taksi (formatın ilk yayını)
+# Reel · Paz 29 Kas 2026 19:30 · D1 "büyük yazı" Taksi
 Üretim: 13 Kas (eski tek geçiş kontrolü; PAKET yoktu). 28 Kas akşamı paylaşılmadı. Mehmet 29 Kas 01:40: "Ekipten geçti mi? Ekip tekrar gözden geçirsin."
 Video: 7,4 sn, IMG_3222 (Köln, araç içi), beyaz kutu Literata: "Yurt dışında taksiye binince lazım olacak 8 cümle". Liste açıklamada.
 Kadro: yeni format → tam kadro, iki tur (`ortak/kurallar.md`).
@@ -20,3 +20,6 @@ Cevap ✅ Can I pay by card?
 
 ## Tahmin (1 Ara akşamı)
 Kaydetme/1000 ≥ 10 (liste reeli ölçütü); erişim 8–15 bin; yorum ≥ 20 (8. cümle sorusu).
+
+## Düzeltme (29 Kas 01:51, Mehmet: "Bu formatı daha önce kullandım")
+"İlk yayın, veri yok" yanlıştı. Format Tem–Eyl'de 16 kez kullanılmış (kurallar.md H11b): ortanca ~12 bin; 7 Eyl 207 bin, 13 Ağu 59 bin. Taksi dar konu (seyahat) → beklenti ortanca civarı (8–15 bin), kaydetme/1000 ≥ 13 (formatın alt sınırı).
