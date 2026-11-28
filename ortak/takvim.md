@@ -232,7 +232,8 @@ Haftalık hedef: 5 paragraf + 1 'sonuncusunu yaz' görev listesi + 1 hook+liste;
 | Per 26 | ~21:00 | Reel | Paragraf "Pizza" (ders raporuna göre Yanlış yön yerine; açıklamada A/B/C sorusu; iki turlu onay). Yanlış yön beklemede. | ✅ mp4 hazır, IG'de Mehmet |
 | Cum 27 | 19:30 | Reel | Paragraf "Cuma planı" (yeni; ders ölçütleriyle; IMG_3161; iki turlu onay). Şemsiye yedek. | ✅ mp4 hazır, IG'de Mehmet |
 | Cmt 28 | 10:00 | Carousel | K12 Telefonda 8 ifade (6 Ara'dan öne çekildi; yeni kapak 01c "Herkes “Hello” der. Peki sonrası?"; açıklama zenginleştirildi) | ✅ Metricool |
-| Cmt 28 | 19:30 | Reel | D1 "büyük yazı" taksi | ✅ mp4 hazır, IG'de Mehmet |
+| Cmt 28 | 19:30 | Reel | D1 taksi paylaşılmadı → Paz 29 | — |
+| Paz 29 | 19:30 | Reel | D1 "büyük yazı" Taksi (ilk yayın; iki tur, açıklama v2) | ✅ mp4 hazır, IG'de Mehmet |
 | Paz 29 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 2. bölüm (yeni fikir) | ⏳ metin + klip |
 | Pzt 30 | 10:00 | Carousel | D06 Tired | ✅ Metricool |
 | Pzt 30 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
