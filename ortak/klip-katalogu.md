@@ -24,7 +24,7 @@ Yemek/sofra, kafe, mutfak, ev içi, telefon ekranı, mesajlaşma, ofis, otobüs/
 | IMG_0897 | Bulutlu gök, inen uçak, kıyı | yolculuk, bekleme | |
 | IMG_3246 | Köln, akşam alışveriş caddesi, ışık zincirleri, kalabalık | akşam dışarı çıkmak, buluşma | 19 Kas. En "şehir akşamı" klip |
 | IMG_3229, IMG_3231 | Köln, Hohenzollern köprüsü, akşam, yürüyenler, kilitler | yürüyüş, arkadaş | 3229 Cüzdan, 3231 Kahve |
-| IMG_5109, IMG_5114 | Köln katedrali, yaya yolu, yürüyenler | şehir, turist, yol sormak | 5109 13 Kas |
+| IMG_5109, IMG_5114 | Köln katedrali, yaya yolu, yürüyenler | şehir, turist, yol sormak | 5109 13 Kas; **5114: altta Mehmet ve ailesi, yalnız üst kırpmayla (1,6×, kuleler)**, 29 Kas Latte |
 | IMG_5059 | Ağaçlı kaldırım, uzakta yürüyen üç kişi | yürüyüş, arkadaşlar | |
 | IMG_3446 | Nehir kıyısı yürüyüş yolu, koşan çocuk, büyük ağaç | park, hafta sonu | |
 | IMG_3504 | Karlı gri hava, yürüyen iki kişi, cadde | kış, soğuk | Yüzler uzakta |

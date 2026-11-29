@@ -9,3 +9,8 @@ Klip: IMG_5114 (Köln katedrali, yaya yolu, akşam; ilk kullanım; HDR → tonem
 son hâl · David ✅ · Tomris ✅ · Charlie ✅ · Jony ✅ · Mr. Feast ✅ · Daniel ✅ · Nate ✅
 ## Tahmin (7. gün, 6 Ara)
 Yabancı payı ≥ %60 · takip/1.000 yabancı ≥ 8 · yorum ≥ 40 (kişisel soru).
+
+## v2 (29 Kas 15:10) – Mehmet: klipteki yürüyenler kendisi ve ailesi; "hareketler hoşuma gitmedi, daha derli toplu yürümek isterdim"
+Aynı klip (IMG_5114) 1,6× yakınlaştırılıp üstten kırpıldı: yalnız katedral kuleleri ve binalar; insan yok. Doygunluk 0,95 (v1 gök fazla maviydi). Hız 1,0×.
+Denenen alternatif IMG_3225 (atlı heykel): heykel yazı kutusunun arkasında kaldı, reddedildi.
+Kural notu (klip kataloğu): IMG_5114'ün alt yarısında Mehmet ve ailesi var; ancak üst kırpma ile kullanılır.
