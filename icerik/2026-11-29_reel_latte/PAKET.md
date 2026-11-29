@@ -19,3 +19,7 @@ Kural notu (klip kataloğu): IMG_5114'ün alt yarısında Mehmet ve ailesi var; 
 Klip IMG_5109 (Köln katedrali yaya yolu, Mehmet ve ailesi yürüyor), kaynağın 6,0–16,7 sn'si (koşturma yok). 13 Kas'ta kullanıldı: 3 hafta kuralına Mehmet istisnası (kendi isteği). 1,45× yakınlaştırma, üstten hizalı: kuleler kutunun üstünde, aile kutunun altında yürüyor. Renk yumuşatıldı (turuncu ton azaltıldı).
 Not (Jony): aile karenin alt %30'unda; Instagram'da açıklama ve kullanıcı adı bu bölgenin bir kısmını örter.
 Kırmızı çizgi 4 güncellemesi: Mehmet ve ailesi uzaktan, sakin yürürken görünebilir (Mehmet 29 Kas); yakın plan yüz ve ses yine yok.
+
+## v4 (29 Kas 15:40) – Mehmet: v3 olmaz; "ilk klibi düzenleyelim, yazı biraz daha üzerimize gelsin"
+IMG_5114 (ilk klip), 1,1× yakınlaştırma (üstten 192 px kırpma), yazı grubu 200 px aşağı (`YOFF=200`): kutu aileyi örtüyor, yalnız ayaklar görünüyor; kuleler kutunun üstünde büyük. Grup y 864–1457 (Instagram alt güvenli alanına ~%11 giriyor; okunurluk etkilenmez).
+Şablona `YOFF` ortam değişkeni eklendi (varsayılan 0, eski çıktılar değişmez).

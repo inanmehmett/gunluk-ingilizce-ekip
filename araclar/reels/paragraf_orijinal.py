@@ -8,8 +8,9 @@ def font(sz,w=400):
     f=ImageFont.truetype(FONT,sz); f.set_variation_by_axes([w if a['name']==b'Weight' else (14 if a['name']==b'Optical size' else a['default']) for a in f.get_variation_axes()]); return f
 FE=['lnum','tnum']; INK=(28,28,28,255); PEACH=(249,215,174,255); WHITE=(255,255,255,255); ORANGE=(242,140,40,255)
 # orijinalden ölçülen sabitler
-HOOK_BOX=(146,664,933,747); HOOK_BASE=718; HOOK_SZ=48
-PAR_X0,PAR_X1,PAR_TOP=142,939,760; TEXT_X=168; BASE0=811; STEP=71; PAR_SZ=40; PAD_BOT=20
+YOFF=int(os.environ.get('YOFF','0'))
+HOOK_BOX=(146,664+YOFF,933,747+YOFF); HOOK_BASE=718+YOFF; HOOK_SZ=48
+PAR_X0,PAR_X1,PAR_TOP=142,939,760+YOFF; TEXT_X=168; BASE0=811+YOFF; STEP=71; PAR_SZ=40; PAD_BOT=20
 s=json.load(open(sys.argv[1])); clip,out=sys.argv[2],sys.argv[3]; prevdir=sys.argv[4] if len(sys.argv)>4 else None
 dur=float(s.get('sure',10.5)); slow=float(s.get('yavas',0.75)); start=float(s.get('baslangic',0))
 lines=s['satirlar']; fp=font(PAR_SZ); fh=font(HOOK_SZ)
