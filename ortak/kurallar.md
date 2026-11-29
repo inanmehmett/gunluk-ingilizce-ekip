@@ -35,7 +35,7 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 | H11 | Liste reelleri kaydettirir, paragraflar izletir ama az gönderilir | 11 veri noktası, 10/11 | **Ders** | — |
 | H11b | "Büyük yazı" (ekranda yalnız hook, liste açıklamada) Temmuz–Eylül'de ana formattı: 16 reelin ortancası ~12 bin, 1.000 erişimde 13–55 kaydetme; iki patlama: 7 Eyl 30 kalıp 207 bin (8.353 kaydetme, 1.712 paylaşım, %48,7 atlama), 13 Ağu 59 bin. Patlayanlar geniş, gündelik kalıplar; dar konular (toplantı, kısaltmalar) 10–14 bin | Metricool Tem–Eyl (16 nokta). 26–29 Kas'ta "hiç denenmedi" denmesi yanlıştı | Hipotez (güçlü) | 12 Ara |
 | H13 | Herkesin aynı anda yaşadığı özel gün ve ortak anlar (yılbaşı, Yerli Malı Haftası, ilk kar, indirim günleri), insan + keşke kalıbıyla yazılınca gönderilir. Kutlama gönderisi değil, o güne ait küçük bir an | Bizde veri yok (hiç denenmedi) | Hipotez (0) | 9 Oca |
-| H14 | Yeni takipçiyi belirleyen, reelin takipçi olmayanlara ulaşması (r=0,70); kaydetme takip getirmez (r=0,22). Takipçinin %85'i 25 reelden 4'ünden | `raporlar/2026-11-29_reel_basina_takip.md` (25 nokta) | Hipotez (güçlü); kaydetme kısmı ders'e yakın | 12 Ara |
+| H14 | Takipçinin %85'i 25 reelden 4'ünden. Ölçüt takip / 1.000 yabancı izleyen: en iyi çevirenler "bu benim" anları (Süt 18,9, Komşu 10,3, Anlıyorum ama konuşamıyorum 10,3); yabancı payıyla ilişki r=0,46; kaydetme ilişkisiz (0,11) | `raporlar/2026-11-29_reel_basina_takip.md` (25 nokta) | Hipotez (güçlü); kaydetme kısmı ders'e yakın | 12 Ara |
 | H12 | Reel çıkmayan gün net takipçi eksi | 8–9 Kas | Hipotez (2) | 12 Ara |
 
 **Hook seçim sırası:** (1) Katman 1'e uyuyor mu → (2) durduruyor mu (izleyene sesleniyor, cevabı vermiyor, merak bırakıyor) → (3) dil pürüzsüzlüğü. Dürüstlük sorunu olmayan anlam inceliği, durdurma gücünün önüne geçmez (Mehmet 27 Kas).
@@ -61,7 +61,7 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 - PAKET.md'de yalnız **itirazlar ve kararlar** yazılır, sonra tek satır: `son hâl · David ✅ · Tomris ✅ · …`. İtirazsız üyeler için satır açılmaz.
 
 ## Üretim öncesi üç soru (her paragraf metni)
-1. İçinde izleyenin tanıdığı bir insan ya da kendi alışkanlığı var mı?
+1. Okuyan kendini mi görüyor (kendine gülme, utanma, kimlik derdi) ya da tanıdığı birini mi? Kendini görmesi yabancıyı daha iyi takipçiye çeviriyor (H14).
 2. Son satır yalnız talihsizlik değil; kazanma, kurtulma ya da kendine gülme mi?
 3. Açıklamada tek kelimeyle cevaplanacak somut bir soru var mı?
 SERBEST içerikte zorunlu değil.

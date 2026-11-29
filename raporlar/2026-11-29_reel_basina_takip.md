@@ -42,3 +42,43 @@ Not: "Erişim" = Instagram'ın "Viewers" sayısı (tekil hesap). "Takipçi olmay
 - **Akış (reels) = yeni insanlar.** Ölçüt: takipçi olmayan payı ve takip/1000. Hedef: haftada en az bir reelin takipçi olmayan payı %80'i geçmesi. Kaydetme ve erişim tek başına başarı sayılmaz.
 - **Hikâye + bio + mağaza bağlantıları = mevcut takipçiyi kullanıcıya çevirmek.** Ölçüt: kampanya bağlantısı dokunuşu ve indirme (uygulama ekibi). Liste reelleri ve carousel'ler bu tarafa hizmet eder (mevcut takipçiye değer, kaydetme).
 - 48 saat kontrolünde artık bu iki sayı da yazılır (Instagram istatistikleri; Nate tarayıcıdan çeker).
+
+---
+## Ekip değerlendirmesi (29 Kas 14:15, tam kadro)
+
+### İtirazlar ve düzeltmeler
+- **Charlie (yöntem):** Takipçiler bir daha takip edemez. Takipçi olmayan payı yüksek reelin takip/1000'i mekanik olarak yükselir; r = 0,70'in bir kısmı bundan. **Kabul.** Doğru ölçüt: **takip / 1.000 takipçi olmayan izleyen** (izleyen × takipçi olmayan payı; pay izlenme bazlı olduğu için yaklaşık, Nate). Düzeltilmiş ilişki: takipçi olmayan payı r = 0,46 (hâlâ var ama daha zayıf), paylaşım 0,22, kaydetme 0,11.
+- **Nate (zaman):** Eski reeller haftalarca birikti, 26–27 Kas reelleri 2–3 günlük. Karşılaştırma bundan sonra **7. günde sabit** yapılır. Kasım sonu rakamları biraz yükselecek; sıralamayı değiştirmesi beklenmez.
+
+### Düzeltilmiş tablo: takipçi olmayan 1.000 izleyende takip
+| Reel | Takip / 1.000 yabancı | Yabancı payı |
+|---|---|---|
+| Süt → çikolata (17 Eki) | 18,9 | %66 |
+| Anlıyorum ama konuşamıyorum (15 Kas) | 10,3 | %60 |
+| Markette komşu sandım (4 Kas) | 10,3 | %64 |
+| Telefon susmuyor (15 Eki) | 9,9 | %96 |
+| 30 kalıp (7 Eyl) | 9,8 | %95 |
+| Eski arkadaş, C1 (1 Kas) | 9,2 | %64 |
+| Cüzdan (16 Kas) | 7,3 | %94 |
+| … 17 Kas sonrası paragraflar | 1,4–4,5 | %53–58 |
+| 20 kalıp (20 Kas) | 0,1 | %57 |
+Paragraf ortancası 5,1; liste ortancası 3,3.
+
+### Görüşler
+- **Daniel:** En iyi çeviren üç reel (Süt, Anlıyorum ama konuşamıyorum, Komşu) aynı duygu: **"bu benim"** (kendine gülme, utanma, kimlik). Yabancı biri kendini görünce "bu hesap bana göre" der ve takip eder. Cüzdan ve 15 Eki geniş yayıldı ama yabancıyı daha az çevirdi: herkes güldü, herkes takip etmedi.
+- **Seth:** "Anlıyorum ama konuşamıyorum" yorumlardaki en çok beğenilen dert (22 Eki analizi, 222 beğeni). Kitlenin kendi cümlesi hook olunca çeviriyor.
+- **Nate:** İki ayrı sorun var. (1) Dağıtım: 17 Kas'tan beri hiçbir reel yabancıya %58'in üstünde gitmedi. (2) Çeviri: aynı dönemde yabancı başına takip de düştü (1,4–4,5; önceki ayın ortancası ~7). Yani sadece algoritma değil, içerik de zayıfladı. Bu, ders raporundaki "toplu, aynı kalıpta yazım" hipotezini (H8) destekliyor.
+- **Mr. Feast:** Hook kimlik cümlesi olunca ("Anlıyorsun ama konuşamıyorsan bu senin hikâyen") çeviri yükseliyor; okuma meydan okuması ("Sözlüksüz anlayabiliyor musun?") hesabın vaadini söylüyor ama kimliğe dokunmuyor. İkisi birlikte denenebilir: kimlik cümlesi ekranda, okuma meydan okuması açıklamada. Test.
+- **Sal (takipçi gözü):** Yabancı takip ederken "bunun devamı gelecek mi?" diye bakar. Profilin ilk satırı ve sabit gönderiler bu cevabı vermeli: Cüzdan ve Süt sabitlenmeli.
+- **Charlie:** Listeleri reels'ten tamamen çıkarmak aceleci olur: 7 Eyl bir liste ve yabancıyı 9,8 çevirdi. Fark konu genişliğinde. Liste reeli kalır, ama yalnız geniş gündelik konuda; dar konulu listeler (taksi, toplantı) carousel'e.
+- **Brené + Steve (uygulama):** Takipçiyi kullanıcıya çevirmek ayrı iş; ölçüt bağlantı dokunuşu. Kampanya bağlantıları hâlâ üretilmedi (26 Kas kararı 3); bu olmadan ikinci hedefi ölçemeyiz. Uygulama ekibine yeniden iletildi.
+
+### Kararlar
+| # | Karar | Sahibi |
+|---|---|---|
+| 1 | Reel başarı ölçütü: **takip / 1.000 yabancı izleyen** (çeviri) ve **yabancı payı** (dağıtım), 7. günde. | Nate |
+| 2 | Paragraf metinlerinde öncelik "bu benim" anları: kendine gülme, utanma, kimlik derdi (Süt, Komşu, Anlıyorum ama konuşamıyorum ailesi). Üretim öncesi üç sorudan 1'i genişletildi: "okuyan kendini mi görüyor, birini mi?" İkisi de olur; kendini görmesi yabancıyı daha iyi çeviriyor. | Daniel, Mr. Feast |
+| 3 | Test: kimlik hook'u ekranda + okuma meydan okuması açıklamada (2 reel). | Mr. Feast |
+| 4 | Dar konulu listeler reels yerine carousel'e; reels'te liste yalnız geniş gündelik konuda. Taksi bu akşam çıkmaz, yerine "bu benim" paragrafı (Mehmet onayıyla); Taksi carousel adayı. | Adam |
+| 5 | Sabit gönderiler: B2 listesi yerine Süt; Cüzdan ikinci sıraya (Mehmet). | Sal → Mehmet |
+| 6 | Kampanya bağlantıları uygulama ekibinden 1 Ara'ya kadar. | Steve |
