@@ -141,6 +141,7 @@ Metricool kuyruğu (10 Kas kontrolü): 12 Kas D05 · 14 Kas K10 · 18 Kas D02 ·
 | IMG_3229 (Köln, Hohenzollern köprüsü, akşam) | 16 Kas | Cüzdan |
 | IMG_3526 (Amsterdam kanalı, sokak) | 16 Kas (üretildi, yayınlanmadı) | Yanlış yön v1 |
 | IMG_3161 (yağmurlu cam) | 27 Kas | Cuma planı |
+| IMG_5114 (Köln katedrali, yaya yolu) | 29 Kas | Latte |
 | IMG_3448 (araç içinden, şehir, kırmızı ışık) | 26 Kas | Yanlış yön v3 |
 | IMG_3216 (Köln, Ren nehri, köprü) | 16 Kas (üretildi) | Pizza (Paz 22) |
 | IMG_3151 (yağmurlu havalimanı apronu) | 16 Kas (üretildi) | Şemsiye (Pzt 23) |
@@ -233,7 +234,7 @@ Haftalık hedef: 5 paragraf + 1 'sonuncusunu yaz' görev listesi + 1 hook+liste;
 | Cum 27 | 19:30 | Reel | Paragraf "Cuma planı" (yeni; ders ölçütleriyle; IMG_3161; iki turlu onay). Şemsiye yedek. | ✅ mp4 hazır, IG'de Mehmet |
 | Cmt 28 | 10:00 | Carousel | K12 Telefonda 8 ifade (6 Ara'dan öne çekildi; yeni kapak 01c "Herkes “Hello” der. Peki sonrası?"; açıklama zenginleştirildi) | ✅ Metricool |
 | Cmt 28 | 19:30 | Reel | D1 taksi paylaşılmadı → Paz 29 | — |
-| Paz 29 | 19:30 | Reel | D1 "büyük yazı" Taksi (ilk yayın; iki tur, açıklama v2) | ✅ mp4 hazır, IG'de Mehmet |
+| Paz 29 | 19:30 | Reel | Paragraf "Latte" (bu benim; kimlik hook testi 1/2; IMG_5114). Taksi → carousel adayı. | ✅ mp4 hazır, IG'de Mehmet |
 | Paz 29 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 2. bölüm (yeni fikir) | ⏳ metin + klip |
 | Pzt 30 | 10:00 | Carousel | D06 Tired | ✅ Metricool |
 | Pzt 30 | 19:30 | Reel | Paragraf | ⏳ metin + klip |

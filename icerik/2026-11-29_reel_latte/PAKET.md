@@ -1,0 +1,11 @@
+# Reel · Paz 29 Kas 2026 19:30 · "Latte" (bu benim; kimlik hook testi 1/2)
+Mehmet onayı 14:40 ("bu metin olsun"). Taksi yerine (ekip kararı 4, 29 Kas): Taksi carousel adayı.
+Duygu (Daniel): kendini görme: kafada kurulan cümle, ağızdan üç kelime; son satır kendine gülme. Aile: Anlıyorum ama konuşamıyorum (10,3), Süt (18,9).
+Hook: kimlik testi (karar 3). Önerilen "Kafanda kurarsın, ağzından üç kelime çıkar." kutuya sığmadı (1.029 px > 747) → **"Kafada cümle, ağızda üç kelime."** (Mr. Feast ✅, Charlie ✅ iddia yok). Okuma meydan okuması açıklamanın ilk satırında ("Önce İngilizcesini oku").
+Ekran: I was in a café in Germany. / In the line, I practiced: / “Can I have a latte, please?” / Ten times. Perfect. / My turn came. I said: / “Hello. Latte. Yes.” / The barista answered in Turkish. (173 karakter, 7 satır)
+Klip: IMG_5114 (Köln katedrali, yaya yolu, akşam; ilk kullanım; HDR → tonemap). Yüzler uzak/arkadan.
+## Tur
+1. tur: Tomris: "On kez. Kusursuz." doğal ✅ · David: "In the line" Amerikan; İngiliz "in the queue"; Amerikan tutarlılık ✅ · Jony: gök doygun ama okunurluk iyi ✅ · Charlie: Türkçe cevap veren barista gerçekçi (Almanya'da yaygın), abartı yok ✅.
+son hâl · David ✅ · Tomris ✅ · Charlie ✅ · Jony ✅ · Mr. Feast ✅ · Daniel ✅ · Nate ✅
+## Tahmin (7. gün, 6 Ara)
+Yabancı payı ≥ %60 · takip/1.000 yabancı ≥ 8 · yorum ≥ 40 (kişisel soru).
