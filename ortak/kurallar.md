@@ -25,7 +25,7 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 | H1 | Eşyayla yaşanan aksilik (şarj, sıra, otobüs, şemsiye) gönderilmiyor; içinde tanıdık bir **insan** ya da kendi **alışkanlığı** olan hikâye gönderiliyor | Şarj 0,5, En kısa sıra 0,4 paylaşım/1000; insanlı hikâyeler 1,2–3,5 (2 + 12 nokta) | Hipotez (güçlü) | 12 Ara |
 | H2 | Patlayan paragrafta izleyenin hayatındaki insanlar ve bir "keşke" var; son satır kazanma/kurtulma | 15 Eki (440 bin), Cüzdan (185 bin) | Hipotez (2) | 12 Ara |
 | H3 | Açıklamada tek kelimeyle cevaplanan somut soru yorum getirir | Süt 183 yorum; Pizza 18 saatte 24 (En kısa sıra 2 günde 11) | Hipotez (2–3) | 5 Ara |
-| H4 | A2 en geniş erişim; üst seviye (B1–C1) az gönderilir, çok kaydedilir → haftada 1 üst seviye, kaydetmeyle ölçülür | C1 16,8 kaydetme/1000, Cüzdan 4,7 | Hipotez (3) | 19 Ara |
+| H4 | A2 en geniş erişim; üst seviye (B1–C1) az gönderilir, çok kaydedilir → haftada 1 üst seviye (mevcut takipçiye değer; yeni takipçi beklentisi düşük) | C1 16,8 kaydetme/1000, Cüzdan 4,7 | Hipotez (3) | 19 Ara |
 | H5 | Paragraf uzunluğu 160–220 karakter, 30–42 kelime güvenli bant | Cüzdan 161, 15 Eki ~200; uzunluk erişimi tek başına açıklamıyor | Hipotez | 19 Ara |
 | H6 | Reel hook'u okuma meydan okuması olur; kişisel hikâye vaadi değil. Eş değer cümleler dönüşümlü: "Sözlüksüz anlayabiliyor musun?" · "Çevirmeden okuyabilir misin?" · "Sonuna kadar okuyabilir misin?" | Mehmet 26 Kas; rakip 377 bin; Pizza, Cuma planı ölçülüyor | Hipotez | 5 Ara |
 | H7 | Carousel kapağı izleyene seslenir ve cevabı saklar: "Herkes X der…", "X ama hangi X? Sana hangisi lazım?" | Maybe 11,8 bin, Sorry 13,1 bin vs düz başlıklar 5–6 bin; Tired 30 Kas ölçülecek | Hipotez (2) | 7 Ara |
@@ -35,6 +35,7 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 | H11 | Liste reelleri kaydettirir, paragraflar izletir ama az gönderilir | 11 veri noktası, 10/11 | **Ders** | — |
 | H11b | "Büyük yazı" (ekranda yalnız hook, liste açıklamada) Temmuz–Eylül'de ana formattı: 16 reelin ortancası ~12 bin, 1.000 erişimde 13–55 kaydetme; iki patlama: 7 Eyl 30 kalıp 207 bin (8.353 kaydetme, 1.712 paylaşım, %48,7 atlama), 13 Ağu 59 bin. Patlayanlar geniş, gündelik kalıplar; dar konular (toplantı, kısaltmalar) 10–14 bin | Metricool Tem–Eyl (16 nokta). 26–29 Kas'ta "hiç denenmedi" denmesi yanlıştı | Hipotez (güçlü) | 12 Ara |
 | H13 | Herkesin aynı anda yaşadığı özel gün ve ortak anlar (yılbaşı, Yerli Malı Haftası, ilk kar, indirim günleri), insan + keşke kalıbıyla yazılınca gönderilir. Kutlama gönderisi değil, o güne ait küçük bir an | Bizde veri yok (hiç denenmedi) | Hipotez (0) | 9 Oca |
+| H14 | Yeni takipçiyi belirleyen, reelin takipçi olmayanlara ulaşması (r=0,70); kaydetme takip getirmez (r=0,22). Takipçinin %85'i 25 reelden 4'ünden | `raporlar/2026-11-29_reel_basina_takip.md` (25 nokta) | Hipotez (güçlü); kaydetme kısmı ders'e yakın | 12 Ara |
 | H12 | Reel çıkmayan gün net takipçi eksi | 8–9 Kas | Hipotez (2) | 12 Ara |
 
 **Hook seçim sırası:** (1) Katman 1'e uyuyor mu → (2) durduruyor mu (izleyene sesleniyor, cevabı vermiyor, merak bırakıyor) → (3) dil pürüzsüzlüğü. Dürüstlük sorunu olmayan anlam inceliği, durdurma gücünün önüne geçmez (Mehmet 27 Kas).
