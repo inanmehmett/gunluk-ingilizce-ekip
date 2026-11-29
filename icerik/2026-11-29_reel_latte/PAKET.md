@@ -25,3 +25,4 @@ IMG_5114 (ilk klip), 1,1× yakınlaştırma (üstten 192 px kırpma), yazı grub
 Şablona `YOFF` ortam değişkeni eklendi (varsayılan 0, eski çıktılar değişmez).
 
 v5 (15:58, Mehmet: "çok hafif daha görünür"): YOFF 200 → 150; bacaklar ve paltolar görünür, üst gövde kutu arkasında. Son sürüm.
+v6 (16:10, Mehmet: "görsel olarak best yapalım, bir edit yap"): renk ve keskinlik geçişi: orta kontrast eğrisi, orta tonlarda hafif sıcaklık, gökte mavi doygunluk azaltıldı, hafif keskinleştirme, hafif vinyet. Metin ve yerleşim v5 ile aynı (YOFF 150). Yayın: Paz 29 Kas 19:30.
