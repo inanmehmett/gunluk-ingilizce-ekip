@@ -14,3 +14,8 @@ Yabancı payı ≥ %60 · takip/1.000 yabancı ≥ 8 · yorum ≥ 40 (kişisel s
 Aynı klip (IMG_5114) 1,6× yakınlaştırılıp üstten kırpıldı: yalnız katedral kuleleri ve binalar; insan yok. Doygunluk 0,95 (v1 gök fazla maviydi). Hız 1,0×.
 Denenen alternatif IMG_3225 (atlı heykel): heykel yazı kutusunun arkasında kaldı, reddedildi.
 Kural notu (klip kataloğu): IMG_5114'ün alt yarısında Mehmet ve ailesi var; ancak üst kırpma ile kullanılır.
+
+## v3 (29 Kas 15:35) – Mehmet: "Görünmek istiyorum ama daha düzgün bir hâlde; yürüdüğümüz hâli vardı, sakin sakin"
+Klip IMG_5109 (Köln katedrali yaya yolu, Mehmet ve ailesi yürüyor), kaynağın 6,0–16,7 sn'si (koşturma yok). 13 Kas'ta kullanıldı: 3 hafta kuralına Mehmet istisnası (kendi isteği). 1,45× yakınlaştırma, üstten hizalı: kuleler kutunun üstünde, aile kutunun altında yürüyor. Renk yumuşatıldı (turuncu ton azaltıldı).
+Not (Jony): aile karenin alt %30'unda; Instagram'da açıklama ve kullanıcı adı bu bölgenin bir kısmını örter.
+Kırmızı çizgi 4 güncellemesi: Mehmet ve ailesi uzaktan, sakin yürürken görünebilir (Mehmet 29 Kas); yakın plan yüz ve ses yine yok.

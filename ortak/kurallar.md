@@ -7,7 +7,7 @@ Eski kural metinleri (README'nin 28 Kas öncesi hâli, kontrol listesi, dizi kit
 1. **Veri önce.** Veri varken varsayımla konuşulmaz; önce Metricool, yorumlar, arşiv okunur. İstatistik uydurulmaz; dış iddiaya kaynak linki eklenir.
 2. **Dürüstlük.** Abartı yok ("kimsenin öğretmediği", "herkes yanlış biliyor"). İzleyiciye seviye verilmez, seviye metne aittir. Sahte aciliyet, pohpohlama ("İngilizcen sandığından iyi"), suçluluğa oynama yok. Uydurma yorum, alıntı, tanıklık yok; mağaza yorumu kelimesi kelimesine ya da üç noktalı kısaltmayla kullanılır.
 3. **Ton.** Şikâyet, küçümseme, siyaset ve geçim derdi üzerinden etkileşim toplanmaz. Takılma gülümsetir, kimse aşağılanmaz.
-4. **Yüz ve ses.** Mehmet'in yüzü ve sesi kullanılmaz, yapay zekâ sesi yok, yeni çekim istenmez (22 Kas). Gerçek kişi taklit edilmez; ekip üyeleri kurgusaldır.
+4. **Yüz ve ses.** Mehmet'in sesi ve yakın plan yüzü kullanılmaz, yapay zekâ sesi yok, yeni çekim istenmez (22 Kas). Mehmet ve ailesi kendi kliplerinde uzaktan, sakin yürürken görünebilir; koşturma, eğilme gibi dağınık anlar kesilir (29 Kas). Gerçek kişi taklit edilmez; ekip üyeleri kurgusaldır.
 5. **Uygulama.** Akışta (reels, carousel) uygulamanın tek konu olduğu gönderi yok; özellik anlatılmaz, "hemen indir" yok. Açıklamada en fazla tek satır. Hikâyede uygulama içeriği haftada en fazla 2. Nadir reklam en fazla iki haftada bir, değerli içeriğin içine yedirilmiş (26 Kas).
 6. **Onay.** Reel metni ve tasarımı Mehmet'in onayı olmadan üretilmez; onaysız video yeniden üretilmez. Mehmet'in fikri önceliklidir: reddedilmez, test edilir, riski yazılır.
 7. **Takipçiye perde arkası sorulmaz** ("hangi hook'ta durursun?" yok). Sorular ya takipçinin kendisi hakkındadır ya da içeriğin parçasıdır.
