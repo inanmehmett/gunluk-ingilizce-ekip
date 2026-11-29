@@ -23,3 +23,5 @@ Kırmızı çizgi 4 güncellemesi: Mehmet ve ailesi uzaktan, sakin yürürken g�
 ## v4 (29 Kas 15:40) – Mehmet: v3 olmaz; "ilk klibi düzenleyelim, yazı biraz daha üzerimize gelsin"
 IMG_5114 (ilk klip), 1,1× yakınlaştırma (üstten 192 px kırpma), yazı grubu 200 px aşağı (`YOFF=200`): kutu aileyi örtüyor, yalnız ayaklar görünüyor; kuleler kutunun üstünde büyük. Grup y 864–1457 (Instagram alt güvenli alanına ~%11 giriyor; okunurluk etkilenmez).
 Şablona `YOFF` ortam değişkeni eklendi (varsayılan 0, eski çıktılar değişmez).
+
+v5 (15:58, Mehmet: "çok hafif daha görünür"): YOFF 200 → 150; bacaklar ve paltolar görünür, üst gövde kutu arkasında. Son sürüm.
