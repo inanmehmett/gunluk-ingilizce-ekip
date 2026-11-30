@@ -9,3 +9,5 @@ Sesli sürüm (20:08, Mehmet onayı): ElevenLabs Michael Dan (British Documentar
 Altın sürüm (20:14, Mehmet: 'if you understand yeni tarzda, golden parlama ile metin takibi'): kutusuz büyük başlık, 'may be C1.' altın parlamalı; okunan satır altın + glow, diğerleri soluk beyaz. build2.py + fc.txt + run.sh. Yayınlanacak sürüm bu.
 
 FINAL (20:30, Mehmet: 'if you understand kısmına da ses'): Başlık da Michael Dan sesiyle (hook.mp3, 0.3 sn'de). 'may be C1.' sesle birlikte 3.0 sn'de altın parlayarak belirir. Anlatım 4.6 sn'de başlar. Toplam 55.1 sn. fc3.txt + run3.sh. Yayınlanacak sürüm.
+
+KELİME KELİME sürüm (21:08, Mehmet: 'başlıkta takip yok, satır satır ve senkron değil; kelime kelime'). Hizalama: espeak-ng ile kelime kelime sentez + MFCC DTW (align.py), sonra ses kaydındaki duraklamalara sabitleme (words_ref.json). render.py kare kare çizer (okunan kelime altın parlama, okunmuşlar beyaz, gelecekler soluk; başlık da kelime kelime). Toplam 55 sn. Yayınlanacak sürüm: 2026-11-30_C1_kelime.mp4.
