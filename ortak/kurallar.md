@@ -38,6 +38,8 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 | H14 | Takipçinin %85'i 25 reelden 4'ünden. Ölçüt takip / 1.000 yabancı izleyen: en iyi çevirenler "bu benim" anları (Süt 18,9, Komşu 10,3, Anlıyorum ama konuşamıyorum 10,3); yabancı payıyla ilişki r=0,46; kaydetme ilişkisiz (0,11) | `raporlar/2026-11-29_reel_basina_takip.md` (25 nokta) | Hipotez (güçlü); kaydetme kısmı ders'e yakın | 12 Ara |
 | H12 | Reel çıkmayan gün net takipçi eksi | 8–9 Kas | Hipotez (2) | 12 Ara |
 
+**"If you understand/get this" kalıbı (Mehmet 30 Kas):** Kullanılır, ama yalnız metin hakkında doğru bir sonuç söyler: "If you get this, you just read B2." (metnin seviyesi gerçekten B2 olmalı). İzleyicinin seviyesi veya yeteneği hakkında hüküm vermez: "…your English is B2", "…you're fluent", "…you're better than you think" yasak (Katman 1 madde 2). Kutu sınırı 747 px; "understand" sığmazsa "get".
+
 **Hook seçim sırası:** (1) Katman 1'e uyuyor mu → (2) durduruyor mu (izleyene sesleniyor, cevabı vermiyor, merak bırakıyor) → (3) dil pürüzsüzlüğü. Dürüstlük sorunu olmayan anlam inceliği, durdurma gücünün önüne geçmez (Mehmet 27 Kas).
 
 ---
