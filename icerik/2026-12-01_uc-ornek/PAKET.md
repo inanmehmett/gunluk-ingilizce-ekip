@@ -7,3 +7,5 @@
 Story v2 (01:52, Mehmet: '90 kelime az vaat; yıl geçiyor, telaşa düşür, kendin için bir şey yap, şimdi başla'): 1) 2026'nın bitmesine 31 gün kaldı / Bu yıl kendin için ne yaptın? 2) Günde 10 dk, 3 adım (metin · 5 kelime · 1 cümle sesli) 3) 31 Aralık'ta ~9.000 İngilizce kelime okumuş (31 × ~300; sadık okurların günlük ortancası 291 kelime, 21 Kas), 155 yeni kelime (31×5), 'seneye başlarım' değil 'başladım'. Aciliyet gerçek (yıl sonu), sahte geri sayım yok.
 
 Story v3 (01:53, Mehmet: 'çok fazla yazı; net, duyguyu şaha kaldıran ifadeler'): 1) 2026 bitmeden / 31 gün. 2) Bu sefer erteleme. / Günde 10 dakika. 3) 31 Aralık'ta 9.000 İngilizce kelime okumuş ol. / 'Başladım' de. Satış reeli: ekran kaydı profesyonel değil (Mehmet) → yeniden tasarlanacak.
+
+Story v4 (01:58, Mehmet): 1) 2026 bitmeden 31 gün + küçük 'Bu sefer erteleme.' 2) Yöntem: Her gün 10 dakika: bir metin oku · 5 kelime kaydet · bir cümleyi sesli oku. 3) Sonuç + başlatma: 31 Aralık'ta 9.000 İngilizce kelime okumuş olacaksın · İlk sayfa bugün · Daily English ↓ (bağlantı çıkartması).
