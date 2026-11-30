@@ -1,0 +1,5 @@
+# Reel: C1 teleprompter, Ebbinghaus / spacing effect (30 Kas, Mehmet onayı 18:38 "diğerini tamamla")
+İlk teleprompter denemesi. 61 sn. 0–3 hook kartı "If you understand this, / your English may be C1." (Mehmet'in açık isteği; seviye-iddiası kuralına istisna, "may be"). 3–58 metin alttan yukarı kayar, 32.5 px/sn (~126 kelime/dk), orta bant parlak, üst-alt maskeyle soluk. 58–61 "Anladıysan / yorumlara yaz."
+Arka plan: IMG_6301 (gün batımı göl), 0.31 hız, bulanık, koyu. Render: build.py + ffmpeg (komut bu dosyanın sonunda değil, oturumda; yeniden üretimde build.py + overlay y ifadesi).
+Kaynak: Ebbinghaus 1885; Murre & Dros 2015 PLOS ONE. Kesin yüzde yok.
+Yayın: Mehmet karar verecek (Türkçe kelimeler 30 Kas 19:30).
