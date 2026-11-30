@@ -254,6 +254,24 @@ Collab beklemede (Mehmet). 6–7 Ara carousel kapakları eski tip, yenilenmeli.
 
 28 Kas: Kural sadeleştirme (Mehmet onayı). Haftada 1 reel SERBEST (`ortak/kurallar.md` Katman 3); 30 Kas haftasında ilk SERBEST denemesi.
 
+## 30 Kas – 7 Ara (30 Kas haftalık rapor): her gün 1 reel, haftada 1 D1, 2 Trial, ızgara R R C
+| Gün | Saat | Tür | İçerik | Durum |
+|---|---|---|---|---|
+| Pzt 30 | 10:00 | Carousel | D06 Tired | ✅ Metricool |
+| Pzt 30 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 2. bölüm | ⏳ metin + klip |
+| Sal 1 | 19:30 | Reel | Paragraf, kimlik hook 2/2 ("anlıyorum ama konuşamıyorum" teması) | ⏳ metin + klip |
+| Çar 2 | 10:00 | Carousel | in, on, at (kapak eski tip, yenilenmeli) | ✅ Metricool |
+| Çar 2 | 19:30 | Reel | D1 "büyük yazı" (yeni metin) | ⏳ metin |
+| Per 3 | 14:00 | Trial | Paragraf, Trial 1/2 (yeni fikir) | ⏳ metin + klip |
+| Per 3 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
+| Cum 4 | 10:00 | Carousel | Taksi (D1'den carousel'e) | ⏳ görsel + Metricool |
+| Cum 4 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 3. bölüm | ⏳ metin + klip |
+| Cmt 5 | 19:30 | Reel | SERBEST | ⏳ |
+| Paz 6 | 14:00 | Trial | Paragraf, Trial 2/2 | ⏳ metin + klip |
+| Paz 6 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
+| Pzt 7 | 10:00 | Carousel | T01 Uçak | ✅ Metricool |
+Trial ölçütü (48 sa, IG): izleyen ≥ 5.000 ve takip/1000 ≥ 5,1. Collab beklemede (Mehmet).
+
 ## Özel gün takvimi (Gary her Pazartesi önümüzdeki 3 haftaya bakar; metin en az 1 hafta önce onaya çıkar)
 Kural: kutlama ya da "… kutlu olsun" gönderisi yok; o güne ait, herkesin yaşadığı küçük bir an (Katman 2 H13). Dini ve siyasi günlerde Charlie + Tomris zorunlu; tarih resmî kaynaktan doğrulanır.
 | Tarih | Gün | An fikri (taslak, onaysız) |
