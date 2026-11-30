@@ -42,6 +42,8 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 
 **Rol kontrolü (Mehmet 30 Kas):** Her içerikte her üye kendi işini ayrı ayrı kontrol eder ve sonucunu tek satırla yazar: David (İngilizce), Tomris (Türkçe), Charlie (doğruluk), Jony (yerleşim: yazı grubu ekranın ortasında, standart konumda; konum değişikliği Jony onayı ister), Walter (süre, kurgu, hareket), Nate (dosya, boyut, açıklama–ekran eşitliği). Kimse başkasının alanında tek başına karar vermez.
 
+**Amaç ölçütü (Mehmet 1 Ara):** Bir içerik doğruysa görüntüleme ortalamasına göre etkileşimi, beğenisi, takibi ve uygulamaya gideni artar. Kararı bu dört sayı verir; ek araştırma (anket, profil derinliği) bunların yerine geçmez, amaçtan şaşırtmaz.
+
 **Hook seçim sırası:** (1) Katman 1'e uyuyor mu → (2) durduruyor mu (izleyene sesleniyor, cevabı vermiyor, merak bırakıyor) → (3) dil pürüzsüzlüğü. Dürüstlük sorunu olmayan anlam inceliği, durdurma gücünün önüne geçmez (Mehmet 27 Kas).
 
 ---
