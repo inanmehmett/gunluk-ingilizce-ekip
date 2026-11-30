@@ -9,3 +9,5 @@ Story v2 (01:52, Mehmet: '90 kelime az vaat; yıl geçiyor, telaşa düşür, ke
 Story v3 (01:53, Mehmet: 'çok fazla yazı; net, duyguyu şaha kaldıran ifadeler'): 1) 2026 bitmeden / 31 gün. 2) Bu sefer erteleme. / Günde 10 dakika. 3) 31 Aralık'ta 9.000 İngilizce kelime okumuş ol. / 'Başladım' de. Satış reeli: ekran kaydı profesyonel değil (Mehmet) → yeniden tasarlanacak.
 
 Story v4 (01:58, Mehmet): 1) 2026 bitmeden 31 gün + küçük 'Bu sefer erteleme.' 2) Yöntem: Her gün 10 dakika: bir metin oku · 5 kelime kaydet · bir cümleyi sesli oku. 3) Sonuç + başlatma: 31 Aralık'ta 9.000 İngilizce kelime okumuş olacaksın · İlk sayfa bugün · Daily English ↓ (bağlantı çıkartması).
+
+Story v5 (02:01): 2) 'Günde 10 dakika.' + küçük 'Oku · kaydet · sesli söyle.' 3) 31 Aralık'ta: 31 hikâye bitirmiş · 9.000 kelime okumuş · 155 yeni kelime kaydetmiş olacaksın · İlk sayfa bugün · Daily English ↓
