@@ -3,3 +3,5 @@
 Arka plan: IMG_6301 (gün batımı göl), 0.31 hız, bulanık, koyu. Render: build.py + ffmpeg (komut bu dosyanın sonunda değil, oturumda; yeniden üretimde build.py + overlay y ifadesi).
 Kaynak: Ebbinghaus 1885; Murre & Dros 2015 PLOS ONE. Kesin yüzde yok.
 Yayın: Mehmet karar verecek (Türkçe kelimeler 30 Kas 19:30).
+
+Sesli sürüm (20:08, Mehmet onayı): ElevenLabs Michael Dan (British Documentary Narrator), Multilingual v2, hız 0.95, Generation 1. Ses 3. sn'de başlar, 46.7 sn. Teleprompter sesin sessizlik aralıklarına göre parça parça zamanlandı (yexpr.txt). Toplam 53.5 sn. Kural 4 (yapay zekâ sesi yok) için Mehmet'in açık isteğiyle istisna.
