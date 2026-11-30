@@ -13,3 +13,5 @@ Story v4 (01:58, Mehmet): 1) 2026 bitmeden 31 gün + küçük 'Bu sefer erteleme
 Story v5 (02:01): 2) 'Günde 10 dakika.' + küçük 'Oku · kaydet · sesli söyle.' 3) 31 Aralık'ta: 31 hikâye bitirmiş · 9.000 kelime okumuş · 155 yeni kelime kaydetmiş olacaksın · İlk sayfa bugün · Daily English ↓
 
 Story v6 (02:06): 2) 'Günde sadece 10 dakika.' (alt satır kaldırıldı) 3) başlık 'Sonuca inanamayacaksın.' + 31 Aralık'ta liste. Son hal.
+
+Story v7 (02:20): 3. kare sadeleşti, diğer ikisiyle aynı kalıp: 31 Aralık’ta / 31 hikâye / bitirmiş olacaksın. / İlk sayfa bugün. Mehmet 1 Ara gece paylaşıyor (bağlantı çıkartması 3. karede). Görselli sürüm (takvim, telefon, önce/sonra sayfa) önerildi, onay bekliyor.
