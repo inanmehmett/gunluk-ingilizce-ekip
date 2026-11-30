@@ -7,3 +7,5 @@ Yayın: Mehmet karar verecek (Türkçe kelimeler 30 Kas 19:30).
 Sesli sürüm (20:08, Mehmet onayı): ElevenLabs Michael Dan (British Documentary Narrator), Multilingual v2, hız 0.95, Generation 1. Ses 3. sn'de başlar, 46.7 sn. Teleprompter sesin sessizlik aralıklarına göre parça parça zamanlandı (yexpr.txt). Toplam 53.5 sn. Kural 4 (yapay zekâ sesi yok) için Mehmet'in açık isteğiyle istisna.
 
 Altın sürüm (20:14, Mehmet: 'if you understand yeni tarzda, golden parlama ile metin takibi'): kutusuz büyük başlık, 'may be C1.' altın parlamalı; okunan satır altın + glow, diğerleri soluk beyaz. build2.py + fc.txt + run.sh. Yayınlanacak sürüm bu.
+
+FINAL (20:30, Mehmet: 'if you understand kısmına da ses'): Başlık da Michael Dan sesiyle (hook.mp3, 0.3 sn'de). 'may be C1.' sesle birlikte 3.0 sn'de altın parlayarak belirir. Anlatım 4.6 sn'de başlar. Toplam 55.1 sn. fc3.txt + run3.sh. Yayınlanacak sürüm.
