@@ -3,3 +3,5 @@
 2. Satış: "Aralık boyunca her gün bir sayfa" (ewa.english formatı): gerçek uygulama ekran kaydı (ScreenRecording 21 Kas 19:44, 2,5–24,5 sn, uygulamanın kendi sesi), son kart Daily English · Link profilde. Özellik anlatan cümle ekranda yok.
 3. Story (3 kare): 1 Aralık · Yöntem (3 adım) · Sonuç (31 metin, ~90 kelime = 31×3). "Her akşam 19:30'da yeni metin burada" sözü günlük reel takvimine bağlı.
 Ölçüt: 48. saatte ortalamaya göre etkileşim, beğeni, takip, uygulamaya giden (iOS App Store Connect Instagram yönlendirmesi; Android ct etiketi).
+
+Story v2 (01:52, Mehmet: '90 kelime az vaat; yıl geçiyor, telaşa düşür, kendin için bir şey yap, şimdi başla'): 1) 2026'nın bitmesine 31 gün kaldı / Bu yıl kendin için ne yaptın? 2) Günde 10 dk, 3 adım (metin · 5 kelime · 1 cümle sesli) 3) 31 Aralık'ta ~9.000 İngilizce kelime okumuş (31 × ~300; sadık okurların günlük ortancası 291 kelime, 21 Kas), 155 yeni kelime (31×5), 'seneye başlarım' değil 'başladım'. Aciliyet gerçek (yıl sonu), sahte geri sayım yok.
