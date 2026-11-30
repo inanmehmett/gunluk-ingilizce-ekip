@@ -15,3 +15,4 @@ Story v5 (02:01): 2) 'Günde 10 dakika.' + küçük 'Oku · kaydet · sesli söy
 Story v6 (02:06): 2) 'Günde sadece 10 dakika.' (alt satır kaldırıldı) 3) başlık 'Sonuca inanamayacaksın.' + 31 Aralık'ta liste. Son hal.
 
 Story v7 (02:20): 3. kare sadeleşti, diğer ikisiyle aynı kalıp: 31 Aralık’ta / 31 hikâye / bitirmiş olacaksın. / İlk sayfa bugün. Mehmet 1 Ara gece paylaşıyor (bağlantı çıkartması 3. karede). Görselli sürüm (takvim, telefon, önce/sonra sayfa) önerildi, onay bekliyor.
+Story v8 (02:25, Mehmet): 3. kareye tek satır eklendi: 9.000 kelime • 155 yeni kelime ("bitirmiş olacaksın." altına, dilbilgisi için). Yayına giden sürüm.
