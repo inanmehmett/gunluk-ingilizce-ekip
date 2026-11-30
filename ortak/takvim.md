@@ -238,7 +238,7 @@ Haftalık hedef: 5 paragraf + 1 'sonuncusunu yaz' görev listesi + 1 hook+liste;
 | Cmt 28 | 19:30 | Reel | D1 taksi paylaşılmadı → Paz 29 | — |
 | Paz 29 | 19:30 | Reel | Paragraf "Latte" (bu benim; kimlik hook testi 1/2; IMG_5114). Taksi → carousel adayı. | ✅ mp4 hazır, IG'de Mehmet |
 | Paz 29 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 2. bölüm (yeni fikir) | ⏳ metin + klip |
-| Pzt 30 | 10:00 | Carousel | D06 Tired | ✅ Metricool |
+| Pzt 30 | 10:00 | Carousel | D06 Tired | ❌ Metricool sınırı, çıkmadı → Sal 1 Ara 10:00 elle (Mehmet) |
 | Pzt 30 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
 | Sal 1 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 3. bölüm | ⏳ metin + klip |
 | Çar 2 | 10:00 | Carousel | in, on, at | ✅ Metricool |
@@ -259,7 +259,7 @@ Collab beklemede (Mehmet). 6–7 Ara carousel kapakları eski tip, yenilenmeli.
 ## 30 Kas – 7 Ara (30 Kas haftalık rapor): her gün 1 reel, haftada 1 D1, 2 Trial, ızgara R R C
 | Gün | Saat | Tür | İçerik | Durum |
 |---|---|---|---|---|
-| Pzt 30 | 10:00 | Carousel | D06 Tired | ✅ Metricool |
+| Pzt 30 | 10:00 | Carousel | D06 Tired | ❌ Metricool sınırı, çıkmadı → Sal 1 Ara 10:00 elle (Mehmet) |
 | Pzt 30 | 19:30 | Reel | Paragraf "Telefonu açmayan arkadaş" 2. bölüm | ⏳ metin + klip |
 | Sal 1 | 19:30 | Reel | Paragraf, kimlik hook 2/2 ("anlıyorum ama konuşamıyorum" teması) | ⏳ metin + klip |
 | Çar 2 | 10:00 | Carousel | in, on, at (kapak eski tip, yenilenmeli) | ✅ Metricool |
