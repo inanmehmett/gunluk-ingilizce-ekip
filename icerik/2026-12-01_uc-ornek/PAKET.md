@@ -16,3 +16,4 @@ Story v6 (02:06): 2) 'Günde sadece 10 dakika.' (alt satır kaldırıldı) 3) ba
 
 Story v7 (02:20): 3. kare sadeleşti, diğer ikisiyle aynı kalıp: 31 Aralık’ta / 31 hikâye / bitirmiş olacaksın. / İlk sayfa bugün. Mehmet 1 Ara gece paylaşıyor (bağlantı çıkartması 3. karede). Görselli sürüm (takvim, telefon, önce/sonra sayfa) önerildi, onay bekliyor.
 Story v8 (02:25, Mehmet): 3. kareye tek satır eklendi: 9.000 kelime • 155 yeni kelime ("bitirmiş olacaksın." altına, dilbilgisi için). Yayına giden sürüm.
+Story v9 (02:32, onaylandı): 2) + "Oku • Dinle • Kelime öğren"; 3) son satır vurgulu "Yeni yıla bir adım önde gir.", çıkartma yazısı "İlk sayfa bugün →".
