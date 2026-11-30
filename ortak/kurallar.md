@@ -40,6 +40,8 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 
 **"If you understand/get this" kalıbı (Mehmet 30 Kas):** Kullanılır, ama yalnız metin hakkında doğru bir sonuç söyler: "If you get this, you just read B2." (metnin seviyesi gerçekten B2 olmalı). İzleyicinin seviyesi veya yeteneği hakkında hüküm vermez: "…your English is B2", "…you're fluent", "…you're better than you think" yasak (Katman 1 madde 2). Kutu sınırı 747 px; "understand" sığmazsa "get".
 
+**Rol kontrolü (Mehmet 30 Kas):** Her içerikte her üye kendi işini ayrı ayrı kontrol eder ve sonucunu tek satırla yazar: David (İngilizce), Tomris (Türkçe), Charlie (doğruluk), Jony (yerleşim: yazı grubu ekranın ortasında, standart konumda; konum değişikliği Jony onayı ister), Walter (süre, kurgu, hareket), Nate (dosya, boyut, açıklama–ekran eşitliği). Kimse başkasının alanında tek başına karar vermez.
+
 **Hook seçim sırası:** (1) Katman 1'e uyuyor mu → (2) durduruyor mu (izleyene sesleniyor, cevabı vermiyor, merak bırakıyor) → (3) dil pürüzsüzlüğü. Dürüstlük sorunu olmayan anlam inceliği, durdurma gücünün önüne geçmez (Mehmet 27 Kas).
 
 ---
