@@ -1,0 +1,1 @@
+# Üç örnek (30 Kas, Mehmet 'hepsini deneyelim'): 1 Türkçe kökenli kelimeler (IMG_8862 Kız Kulesi), 2 deadline kökeni (IMG_6301), 3 YDS uyku paragrafı (IMG_6385). Şablon: ../2026-11-30_reel_b2-receptive/viral.py. Mehmet seçimi bekleniyor.
