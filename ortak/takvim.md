@@ -284,3 +284,14 @@ Kural: kutlama ya da "… kutlu olsun" gönderisi yok; o güne ait, herkesin ya�
 | 1–2 Oca | Yeni yıl kararları | 1 Ocak spor salonu kalabalığı, 15 Ocak boş salon |
 | Ocak sonu | Karne / yarıyıl tatili (MEB takviminden doğrula) | Karneyi eve götürme anı |
 | 14 Şub | Sevgililer Günü | Hediye yerine… (tonu Charlie kontrol) |
+
+### 2 Ara 02:25 (Mehmet): "Yarın reels, carousel olmasın; kazanan format, B1"
+| Gün | Saat | Tür | İçerik | Durum |
+|---|---|---|---|---|
+| Çar 2 | 10:00 | Carousel | in, on, at → Per 3 10:00'a taşındı | ✅ Metricool |
+| Çar 2 | 19:30 | Reel | B1 "Spor salonu" (IMG_8424, 0.73×) | ✅ 1_SIRADAKI |
+| Per 3 | 19:30 | Reel | B1 "Ocak listesi" (IMG_6097, 0.6×) | ✅ 1_SIRADAKI |
+Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %71 (1. veri noktası: uzun teleprompter tutmuyor). Keep Reading henüz paylaşılmadı. Kafede sipariş 20–25 sn'ye kısaltılacak.
+
+| IMG_8424 (bulutlu deniz, kayalık) | 2 Ara | Spor salonu |
+| IMG_6097 (gün batımı, sazlık) | 3 Ara | Ocak listesi |
