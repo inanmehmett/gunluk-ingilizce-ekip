@@ -289,7 +289,7 @@ Kural: kutlama ya da "… kutlu olsun" gönderisi yok; o güne ait, herkesin ya�
 | Gün | Saat | Tür | İçerik | Durum |
 |---|---|---|---|---|
 | Çar 2 | 10:00 | Carousel | in, on, at → Per 3 10:00'a taşındı | ✅ Metricool |
-| Çar 2 | 19:30 | Reel | B1 "Spor salonu" (IMG_8424, 0.73×) | ✅ 1_SIRADAKI |
+| Çar 2 | 19:30 | Reel | B1 "Galata" (10 yıl, 1 cümle; IMG_6097 0.55×) | ✅ 1_SIRADAKI — Spor salonu ve Ocak listesi reddedildi |
 | Per 3 | 19:30 | Reel | B1 "Ocak listesi" (IMG_6097, 0.6×) | ✅ 1_SIRADAKI |
 Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %71 (1. veri noktası: uzun teleprompter tutmuyor). Keep Reading henüz paylaşılmadı. Kafede sipariş 20–25 sn'ye kısaltılacak.
 

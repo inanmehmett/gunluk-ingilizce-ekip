@@ -77,3 +77,9 @@ SERBEST içerikte zorunlu değil.
 - Ekrandaki metin = PAKET.md = açıklamadaki Türkçe (birebir); açıklamadaki kalıplar ekranda gerçekten geçiyor mu.
 - Okuma süresi ≤ video süresi (~12 karakter/sn).
 - Takvim satırı, klip günlüğü (`ortak/takvim.md`) ve `ortak/klip-katalogu.md` güncel mi.
+
+## Duygu ve kanca kuralları (Mehmet, 2 Ara 2026)
+- Metin izleyene iyi hissettirir; suçluluk/başarısızlık bırakmaz ("Spor salonu" reddi).
+- Reel metninde kampanya/reklam mesajı yok; Daily English yalnız açıklamanın son satırında ("Ocak listesi" reddi).
+- Kanca İngilizce öğrenme üzerine olur, konuyu özetlemez; "arkadaşın … var mı?" gibi sıradan kalıplar yok. Garantici olma, duyguyu yakala.
+- Duygu söylenmez, eylemle sezdirilir (doğu dili): "ağladım", "kimseye söylemedim" gibi duygu cümlesi yok; Türk okurun sevinci içe dönüktür, abartılı gösteri yok.
