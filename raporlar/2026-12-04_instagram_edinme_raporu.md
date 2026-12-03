@@ -28,7 +28,7 @@
    - Mağaza sayfası sorun değil: iki mağazada da dönüşüm sektör ortalamasının üstünde.
 3. **Viral olmak indirme getirmiyor; uygulamayı açıkça söylemek getiriyor.**
    - **2 Aralık "Babam" reeli:** uygulamadan söz etmiyordu. 1.585 profil ziyareti ve 1.158 takip getirdi ama yalnız 28 bağlantı tıklaması (%1,8).
-   - **16 Kasım "Cüzdan" reeli:** açıklamanın ilk satırında "kitap okuma uygulamamız profilde, ücretsiz indir" yazıyordu. Ayın en büyük indirme sıçramasını getirdi: 17 Kasım'da iOS'ta Instagram'dan ~45, Android'de ~40 edinme (grafikten).
+   - **16 Kasım "Cüzdan" reeli:** açıklamanın ilk satırında "kitap okuma uygulamamız profilde, ücretsiz indir" yazıyordu. Ayın en büyük indirme sıçramasını getirdi: 17 Kasım'da iOS'ta Instagram'dan ~45 indirme, Android'de tüm kaynaklardan ~40 edinme (ikisi de grafikten okundu; Android'in Instagram payı o gün için ayrıca okunmadı).
    - **Diğer reellerde** uygulama yalnız açıklamanın en sonunda ("Link profilde 🧡") geçiyor. Bu reeller erişim alıyor, indirme getirmiyor.
 4. **Uygulama içi tutunma vasat, ölümcül değil.**
    - 1. gün dönüş %21,7, 7. gün %7,3 (Firebase).
@@ -326,7 +326,7 @@ Hedef: aylık ~590 (mağaza) ya da ~500 (Mehmet'in sayımı) indirmeden **1.000'
 | 3 | **Ölçümü kapat:** App Store bağlantısına `pt=` ekle (App Store Connect → Campaigns'tan sağlayıcı kodu). Her içerik türüne ayrı `utm_campaign` (bio, story, reel-<ad>) koy. `/indir` tıklamasını sunucuda say. | Doğrudan etki yok; hangi içeriğin indirme getirdiği görünür | Düşük (editör, yarım gün) | Kampanya bazında indirme (iOS Campaigns raporu) |
 | 4 | **Viral reele hemen ikinci adım:** bir reel 48. saatte normalin 3 katını geçerse ertesi gün o kitleye uygulamayı gösteren bir devam reeli ve sabitlenmiş yorum ("devamı uygulamada"). Babam reeli bugün bu durumda. | Viral günlerin %1,8'lik tıklama oranını %4–6'ya çıkarma | Düşük | Viral sonrası 3 günün bio tıklaması |
 | 5 | **Profil vitrini:** biyografi ikinci satırı "Ücretsiz · seviyene göre kısa hikâyeler · dokun, anlamı çıksın". Sabitlenmiş 3 gönderiden biri uygulamanın 15 saniyelik gösterimi. | Ziyaret → tıklama %4,9 → %7 | Düşük | Ziyaret → tıklama oranı (Meta) |
-| 6 | **Tanıtımı kısalt** (yeni ekran eklemeden): bitirmeyen %28'in hangi adımda çıktığını editör bulsun, o adımı sadeleştir. | Tanıtım %72 → %80, okumaya başlayan +40 kişi/ay | Orta (kod) | `onboarding_completed / first_open` |
+| 6 | ~~**Tanıtımı kısalt**~~ *(askıda, bkz. Düzeltme)* (yeni ekran eklemeden): bitirmeyen %28'in hangi adımda çıktığını editör bulsun, o adımı sadeleştir. | Tanıtım %72 → %80, okumaya başlayan +40 kişi/ay | Orta (kod) | `onboarding_completed / first_open` |
 | 7 | **İlk metni bitirt:** açanların %37'si bitirmiyor. İlk metin ~5 dakika ve sesli; "sıradaki metin" kartı hatasının düzeldiği doğrulanmalı. | Metin bitiren %44 → %55; 7. gün dönüş %7 → %10 | Orta | `reading_completed / first_open`, 7. gün dönüş |
 | 8 | **Premium:** deneme bitmeden hatırlatma her denemede gitsin (37'de gitmemişti, kuyruk 29). Ödeme ekranı ilk metin bitmeden açılmasın (*hipotez*; açılış zamanı editörden). | Deneme → ücret %50'yi koru; abone olma %5 → %7 | Orta | Deneme → ücret, ödeme ekranı → satın alma |
 | 9 | **2.000 için:** Instagram tek başına yetmeyebilir. Önce 1–3 oturdu mu bakılır. Sonra TikTok'ta aynı formatın uygulama gösterimli hâli (zaten çapraz paylaşım var, uygulama vurgusu yok) ve App Store arama için anahtar kelime çalışması (arama zaten 185 indirme getiriyor). | +500–1.000 | Orta | Kanal bazında indirme |
@@ -343,6 +343,30 @@ Hedef: aylık ~590 (mağaza) ya da ~500 (Mehmet'in sayımı) indirmeden **1.000'
 - 1 ve 2 tıklamayı en az %50 artırmadıysa format yeniden düşünülecek.
 
 ---
+
+---
+
+## Düzeltme (4 Ara 00:55): onboarding bitirme oranı doğrulanmadı
+
+Mehmet'in sorusu üzerine koddan ve veriden yeniden bakıldı. **"Açanların %28'i tanıtımı bitirmiyor" cümlesi doğrulanmış bir ölçüm değil.** Elimizde üç ölçüm var, üçü de farklı şey sayıyor:
+
+| Ölçüm | Sonuç | Ne sayıyor | Sorun |
+|---|---|---|---|
+| Firebase (admin Analitik) | 347 / 479 = **%72** | 30 günde `first_open` yapan kişi ile `onboarding_completed` yapan kişi, **birbirinden bağımsız** sayılıyor (`FirebaseAnalyticsReports.cs`, olay başına `totalUsers`) | Aynı kişiyi izleyen bir huni değil. Yeniden kurup giriş yapan (onboarding'i görmeyen) de paydada. |
+| Veritabanı kohortu (admin İlk Deneyim, 4 Kas – 4 Ara) | 370 / 495 hesap = **%74,7** | Hesap açanlardan kaçında `onboarding_completed` olayı var | Hesap çoğunlukla onboarding'in **sonunda** açılıyor (`_ensureAccountThenPersist`). Yarıda bırakanın çoğu bu kohorta hiç girmiyor. Olayı olmayan 125 hesap: seviye ölçümünü seçip (hesap orada açılıyor) sonra bırakanlar, giriş ekranından gelenler ya da olayı ulaşmayanlar. Ayrımı bilinmiyor. |
+| Kimliksiz ekran sayacı (İlk Deneyim) | "commitment" 254 → "plan_summary" 244 = **%96** | Ekran başına açılma; yarıda bırakanlar dahil | Sayaç tutarsız. 1. ekran 214, 14. ekran 254: doğrusal bir akışta sonraki ekran öncekinden kalabalık olamaz. Toplam da hesap sayısının yarısı. Sürüm farkı ya da sayacın gönderilemediği durumlar olabilir. **Güvenilmez.** |
+
+30 Kasım'da GA'dan okunan oran: tanıtıma başlayan 365 → bitiren 288, %79 (19 gün).
+
+**Sonuç:**
+- Tanıtımdaki gerçek kayıp bilinmiyor; %4 ile %28 arasında bir yerde.
+- Öneri 6 ("tanıtımı kısalt, %72 → %80") **askıya alındı**. Önce ölçüm doğrulanacak (kuyruk 41.5).
+- Huninin geri kalanı da Firebase'in bağımsız sayımları. Veritabanı kohortuyla yakın çıkıyor:
+  - okumaya başlayan %71,7, Firebase %70;
+  - metin bitiren %43, Firebase %44;
+  - 1. gün dönüş %25,2 (121/480), Firebase %21,7;
+  - 7. gün dönüş %7,1 (27/380), Firebase %7,3.
+- Bu adımlar için yön değişmiyor; ama hepsi "bu adımı en az bir kez yapan kişi" sayımı. Sıra zorlanmıyor.
 
 ## Turlarda elenenler
 - **"Daha çok viral içerik üret":** elendi. Veri, viral günlerin en düşük tıklama oranını verdiğini gösteriyor (%1,8).
