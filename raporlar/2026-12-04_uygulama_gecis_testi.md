@@ -85,3 +85,5 @@ Kazanan reel ve hikâye formatı haftalık takvime girer. 14 gün sonra (18 Ara 
   > Devamı Daily English'te: seviyene göre, sesli · ücretsiz başla 👇
   Pzt 7 Ara'da yazılır.
 - **4 Ara 22:56:** TikTok bio linki `https://getdailyenglish.com/indir?kaynak=tiktok&ct=bio` seçildi. Mehmet değiştirir.
+
+- **4 Ara 22:33–23:00:** üretildi (ekip): A reeli "İki Bardak Çay" (IMG_1398, 16 sn), H1 ve H2 taslakları. Mehmet'e sohbette teslim edildi. B1, B2 ve sabit reel uygulama ekibinin simülatör ekran görüntülerini bekliyor (kuyruk 42).
