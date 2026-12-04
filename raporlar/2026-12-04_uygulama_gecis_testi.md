@@ -79,3 +79,9 @@ Kazanan reel ve hikâye formatı haftalık takvime girer. 14 gün sonra (18 Ara 
 
 ## Durum günlüğü
 - **4 Ara 22:11:** Mehmet bio linkini `https://getdailyenglish.com/indir?kaynak=instagram&ct=bio` yaptı (önceki: `/indir?utm_source=instagram&utm_campaing=bio`, yazım hatalı, kampanya ayrışmıyordu). Bio tıklama ölçümü bu andan başlar. Bio *metni* henüz değişmedi: önce 7 günlük taban (4–11 Ara), sonra yeni metin ve 7 gün karşılaştırma.
+
+- **4 Ara 22:52:** Mehmet bio metni için 2 numarayı seçti. Yeni metin:
+  > Her gün kısa İngilizce hikâyeler 📖
+  > Devamı Daily English'te: seviyene göre, sesli · ücretsiz başla 👇
+  Pzt 7 Ara'da yazılır.
+- **4 Ara 22:56:** TikTok bio linki `https://getdailyenglish.com/indir?kaynak=tiktok&ct=bio` seçildi. Mehmet değiştirir.
