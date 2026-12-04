@@ -87,3 +87,6 @@ Kazanan reel ve hikâye formatı haftalık takvime girer. 14 gün sonra (18 Ara 
 - **4 Ara 22:56:** TikTok bio linki `https://getdailyenglish.com/indir?kaynak=tiktok&ct=bio` seçildi. Mehmet değiştirir.
 
 - **4 Ara 22:33–23:00:** üretildi (ekip): A reeli "İki Bardak Çay" (IMG_1398, 16 sn), H1 ve H2 taslakları. Mehmet'e sohbette teslim edildi. B1, B2 ve sabit reel uygulama ekibinin simülatör ekran görüntülerini bekliyor (kuyruk 42).
+
+- **4 Ara 23:15–23:35:** Mehmet: "uygulamada direkt hikâyeye giden yol yok". Derin bağlantı yok (koddan). Hikâye testi v2 üretildi: H1-H2 artık "İki Bardak Çay"ın uygulamada yankılanması yerine "bu tarzda okuma deneyimi"ne davet. Reel testiyle aynı içerik.
+- Uygulama ekibine iş olarak: derin bağlantı (Universal Link / App Link) eklenmesi. Bu olunca Instagram'da gösterdiğimiz hikâye uygulamada doğrudan açılır, köprü güçlenir.
