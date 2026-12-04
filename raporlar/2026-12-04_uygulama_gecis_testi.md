@@ -90,3 +90,5 @@ Kazanan reel ve hikâye formatı haftalık takvime girer. 14 gün sonra (18 Ara 
 
 - **4 Ara 23:15–23:35:** Mehmet: "uygulamada direkt hikâyeye giden yol yok". Derin bağlantı yok (koddan). Hikâye testi v2 üretildi: H1-H2 artık "İki Bardak Çay"ın uygulamada yankılanması yerine "bu tarzda okuma deneyimi"ne davet. Reel testiyle aynı içerik.
 - Uygulama ekibine iş olarak: derin bağlantı (Universal Link / App Link) eklenmesi. Bu olunca Instagram'da gösterdiğimiz hikâye uygulamada doğrudan açılır, köprü güçlenir.
+
+- **4 Ara 23:27:** "Bir günlüğüne genç" reelinden kelime anketli H2 üretildi: "skipped pages". Çift 2 (Çar-Per) için adayı.
