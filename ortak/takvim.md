@@ -295,3 +295,13 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 
 | IMG_8424 (bulutlu deniz, kayalık) | 2 Ara | Spor salonu |
 | IMG_6097 (gün batımı, sazlık) | 3 Ara | Ocak listesi |
+
+## 7–19 Ara · Uygulama geçiş testi (Mehmet 4 Ara onayı: önce biyografi, sonra test) · `icerik/2026-12-07_uygulama_gecis_testi/PAKET.md`
+| Gün | Saat | Tür | İçerik | Durum |
+|---|---|---|---|---|
+| Pzt 7 | sabah | Bio | Yeni biyografi + bio bağlantısı (`ct=bio`) + sabit reel "Uygulamada bir hikâye" | ⏳ Mehmet onayı |
+| Pzt 14 | 14:00 | Trial | İki Bardak Çay, A | ⏳ onay + ekran görüntüleri |
+| Sal 15 | 14:00 | Trial | İki Bardak Çay, B1 | ⏳ |
+| Çar 16 | 14:00 | Trial | İki Bardak Çay, B2 | ⏳ |
+| 14–19 | 12:00 | Hikâye | H1 (Pzt Çar Cum) / H2 (Sal Per Cmt) | ⏳ |
+| Cum 18 | 19:30 | Reel | Kazanan format, ana akış | ⏳ |
