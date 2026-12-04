@@ -76,3 +76,6 @@ Kazanan reel ve hikâye formatı haftalık takvime girer. 14 gün sonra (18 Ara 
 2. A, B1, B2 reellerinin saniye saniye tasarımı.
 3. H1 ve H2 hikâye taslakları.
 4. Ölçüm tablosunun boş şablonu.
+
+## Durum günlüğü
+- **4 Ara 22:11:** Mehmet bio linkini `https://getdailyenglish.com/indir?kaynak=instagram&ct=bio` yaptı (önceki: `/indir?utm_source=instagram&utm_campaing=bio`, yazım hatalı, kampanya ayrışmıyordu). Bio tıklama ölçümü bu andan başlar. Bio *metni* henüz değişmedi: önce 7 günlük taban (4–11 Ara), sonra yeni metin ve 7 gün karşılaştırma.
