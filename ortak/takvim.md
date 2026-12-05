@@ -305,3 +305,4 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Çar 16 | 14:00 | Trial | İki Bardak Çay, B2 | ⏳ |
 | 14–19 | 12:00 | Hikâye | H1 (Pzt Çar Cum) / H2 (Sal Per Cmt) | ⏳ |
 | Cum 18 | 19:30 | Reel | Kazanan format, ana akış | ⏳ |
+| IMG_3933 (uçak penceresi, bulutlar) | 5 Ara | En iyi arkadaşım |
