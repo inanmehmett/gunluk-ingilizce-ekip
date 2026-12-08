@@ -306,3 +306,19 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | 14–19 | 12:00 | Hikâye | H1 (Pzt Çar Cum) / H2 (Sal Per Cmt) | ⏳ |
 | Cum 18 | 19:30 | Reel | Kazanan format, ana akış | ⏳ |
 | IMG_3933 (uçak penceresi, bulutlar) | 5 Ara | En iyi arkadaşım |
+
+## 9–15 Ara (9 Ara haftalık rapor): her gün 1 reel, haftada 1 D1, ızgara R R C
+| Gün | Saat | Tür | İçerik | Durum |
+|---|---|---|---|---|
+| Çar 9 | 19:30 | Reel | Paragraf (aile/tanıdık an) | ⏳ metin + klip |
+| Per 10 | 10:00 | Carousel | Taksi (4 Ara'dan kalan) | ⏳ görsel + Metricool |
+| Per 10 | 19:30 | Reel | D1 "büyük yazı" | ⏳ metin |
+| Cum 11 | 19:30 | Reel | Paragraf: "Babam" devamı 1/2 | ⏳ metin + klip |
+| Cmt 12 | 19:30 | Reel | Paragraf: Yerli Malı Haftası anı | ⏳ metin + klip |
+| Paz 13 | 10:00 | Carousel | yeni (seçilecek) | ⏳ |
+| Paz 13 | 19:30 | Reel | Paragraf: "Babam" devamı 2/2 | ⏳ metin + klip |
+| Pzt 14 | 14:00 | Trial | İki Bardak Çay, A (geçiş testi) | ⏳ onay |
+| Pzt 14 | 19:30 | Reel | Paragraf: "anlıyorum ama konuşamıyorum" | ⏳ metin + klip |
+| Sal 15 | 14:00 | Trial | İki Bardak Çay, B1 | ⏳ |
+| Sal 15 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
+Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
