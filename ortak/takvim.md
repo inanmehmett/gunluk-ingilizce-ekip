@@ -300,11 +300,11 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Gün | Saat | Tür | İçerik | Durum |
 |---|---|---|---|---|
 | ≤9 Ara | – | Bio | **Yayında:** 2. öneri ("Her gün kısa İngilizce hikâyeler / Devamı Daily English'te: seviyene göre, sesli, ücretsiz başla"); bağlantı daha önce değişmişti (Mehmet, 9 Ara). Değişiklik günü yazılmadı; önce/sonra oranı Meta'dan günlük profil ziyareti ile okunacak. Sabit reel ⏳ | ✅ bio · ⏳ sabit reel |
-| Pzt 14 | 14:00 | Trial | İki Bardak Çay, A | ⏳ onay + ekran görüntüleri |
-| Sal 15 | 14:00 | Trial | İki Bardak Çay, B1 | ⏳ |
-| Çar 16 | 14:00 | Trial | İki Bardak Çay, B2 | ⏳ |
+| ~~Pzt 14~~ | – | ~~Trial~~ | ~~İki Bardak Çay, A~~ · **iptal (9 Ara):** biçim başına tek reel güvenilir değil (Mehmet); `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ❌ |
+| ~~Sal 15~~ | – | ~~Trial B1~~ | iptal | ❌ |
+| ~~Çar 16~~ | – | ~~Trial B2~~ | iptal | ❌ |
 | 14–19 | 12:00 | Hikâye | H1 (Pzt Çar Cum) / H2 (Sal Per Cmt) | ⏳ |
-| Cum 18 | 19:30 | Reel | Kazanan format, ana akış | ⏳ |
+| ~~Cum 18~~ | – | ~~Kazanan format~~ | iptal; 4 Ara kuralı ana akışta sürer, aylık değerlendirme | ❌ |
 | IMG_3933 (uçak penceresi, bulutlar) | 5 Ara | En iyi arkadaşım |
 
 ## 9–15 Ara (9 Ara haftalık rapor): her gün 1 reel, haftada 1 D1, ızgara R R C
@@ -319,6 +319,8 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Paz 13 | 19:30 | Reel | Paragraf: "Babam" devamı 2/2 | ⏳ metin + klip |
 | Pzt 14 | 14:00 | Trial | İki Bardak Çay, A (geçiş testi) | ⏳ onay |
 | Pzt 14 | 19:30 | Reel | Paragraf: "anlıyorum ama konuşamıyorum" | ⏳ metin + klip |
-| Sal 15 | 14:00 | Trial | İki Bardak Çay, B1 | ⏳ |
+| ~~Sal 15~~ | – | ~~Trial B1~~ | iptal | ❌ |
 | Sal 15 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
 Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
+
+| 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |
