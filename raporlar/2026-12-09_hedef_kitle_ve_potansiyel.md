@@ -1,5 +1,7 @@
 # Hedef kitle ve potansiyel – 9 Aralık 2026 (Mehmet'in isteği)
 
+> Ek (9 Ara, 2. tur): §7 satış profili, §8 Azerbaycan satışı, §9 paylaşım sıklığı. Anket satırı düzeltildi (Mehmet 1 Ara'da iptal etmişti).
+
 > Mehmet: "Bu hedeflere göre ilerlemekte zorlanıyoruz; en iyi haftamız bile hedefin çok gerisinde. Hedefe daha iyi adımlarla ulaşmak için hedef kitle ve potansiyel belirlemeliyiz."
 > Veri: Metricool (brandId 7277012): günlük kazanılan/kaybedilen takipçi (IGEV43/44), 1 Haz–7 Ara 2026; takipçi yaş/cinsiyet (IGAG) ve ülke (IGDP), 9 Ara çekimi. Dış kaynaklar en altta. Bulunamayan sayı uydurulmadı; "bilinmiyor" diye yazıldı.
 > Çalışanlar: Adam (yöntem), Nate (veri), Daniel, Mr. Feast, Tomris, Reid, Charlie. Tek geçiş.
@@ -85,7 +87,7 @@ Ana kişi değişmiyor; büyüme için yanına **üç genişleme kitlesi** eklen
 | Y2 | **Collab reelleri** (Instagram Collab: reel iki hesabın takipçisine birden gider): the.englishmentor (229K), attim.tuttum (272K), englishwithdila (13,7K) | Bilinmiyor; ilk 2 collab sonucu belirler | collab başına yeni takipçi (IG istatistikleri) | Bizim hesap yüzsüz, onlarınki yüzlü; kitleleri bizi "başka bir hesap" olarak görebilir. Ayrıca 13 Kas'tan beri mesaj atılmadı: taslak hazır, gönderen yok. |
 | Y3 | **Genişleme kitlesi testleri** (§4: G1, G2, G3) | Yabancı izleyici payı %55'ten yukarı; erişim tabanı yeni havuzlara açılır | reel bazında yaş/ülke dağılımı, takip/1.000 yabancı | Genç ya da Azerbaycan içeriği çekirdeği uzaklaştırabilir; çekirdek takip oranı düşerse test durur. |
 | Y4 | **Ücretli deneme:** kanıtlanmış bir reele küçük bir tanıtım bütçesi, hedef 18–34 Türkiye | Takipçi başı maliyet **bilinmiyor**; amaç bunu öğrenmek | takipçi başı maliyet, 30 günde takibi bırakma oranı | Para Mehmet'in kararı. Ücretli takipçi organikten daha çok bırakabilir; 30 günlük kayıp ölçülmeden ölçeklenmez. |
-| Y5 | **Ses ya da yüz denemesi** (D2 ses denemesi hiç yapılmadı): rakiplerde patlayan reellerin hepsinde ses var | Bilinmiyor; kategoride ses/yüz olmadan sürekli patlayan hesap yok (13 Kas taraması, 7 hesap) | geçme oranı ve takip/1.000, aynı metinle sessiz sürüme göre | Hesabın kimliği "yüz yok". Bu Mehmet'in kararı, ekibin değil. Yalnız ses (yüz yok) daha küçük bir adım. |
+| Y5 | **Ses ya da yüz denemesi** (Katman 1 madde 4'e dokunur; yalnız Mehmet değiştirir) (D2 ses denemesi hiç yapılmadı): rakiplerde patlayan reellerin hepsinde ses var | Bilinmiyor; kategoride ses/yüz olmadan sürekli patlayan hesap yok (13 Kas taraması, 7 hesap) | geçme oranı ve takip/1.000, aynı metinle sessiz sürüme göre | Katman 1 madde 4 (22 Kas): Mehmet'in sesi ve yakın yüzü, yapay zekâ sesi yok. Ekip bu çizgiyi önermekle sınırlı; değiştirmek Mehmet'in kararı. Çizgi kalırsa Y5 yok sayılır, plan Y1–Y4 ile kurulur. |
 | Y6 | **Kaybı azaltmak:** ayda ~3.000–3.700 kişi takibi bırakıyor; patlamadan sonra günde 124'e çıktı | Kayıp günde 100'den 80'e inerse yılda ~7.000 takipçi | günlük kayıp (IGEV44), patlamadan sonraki 14 gün | Kaybın nedenini bilmiyoruz. Hangi içerikten sonra arttığını görmeden çözüm uydurmayalım. |
 
 **Toplam:** Y1 + Y2 + Y3 tutarsa haftada ~4.000–6.000 yeni takipçi gerçekçi bir üst sınır. Bu da gereken 11.700'ün yarısı. Y4 ve Y5, Mehmet'in kararına bağlı olan ve farkı kapatabilecek iki yol.
@@ -98,8 +100,79 @@ Ekip hedefi değiştirmez. Ama dürüst tablo şu: yukarıdaki matematikle 31 Ma
 
 Ekibin önerisi: **B** ve Y1–Y3 hemen, Y4 küçük bir testle. Sebep: bugünkü 🔴, her hafta aynı kırmızıyı göstermekten öteye karar üretmiyor. Basamak ise "bu hafta hangi kolu çevirdik" sorusunu sorduruyor.
 
+## 7. Hedef kitle satış profiline uyuyor mu? (Nate + Adam; uygulama verisi `raporlar/2026-12-04_instagram_edinme_raporu.md`, `raporlar/2026-11-30_icerik_ve_kitle_analizi.md`)
+**Alıcı hakkında bildiklerimiz (küçük örnek: 7 ödeyen müşteri, 15 satın alma):**
+| Ne | Veri |
+|---|---|
+| Platform | Ödeyenlerin **7/7'si iOS** (4 yıllık, 3 aylık). Android gelir 0. Türkiye'de mobil iOS payı %21,6 (StatCounter, Kas 2026) |
+| Kaynak | iOS gelirinin %73'ü Instagram'dan gelenlerden (46 $ / 63 $) |
+| Ülke | iOS satın almaların hepsi Türkiye |
+| Ne zaman geliyorlar | Sıradan günlerde profil ziyaretinin %6,3'ü bağlantıya basıyor; **viral günlerde %1,8–3,6** (Babam %1,8) |
+| Yaş, cinsiyet, seviye, neden öğreniyor | **Bilinmiyor.** Uygulama bunu toplamıyor (%87 misafir hesap) |
+
+**Sonuç:**
+1. **Çekirdek kitle (Ç) satışla uyumlu.** Satın alan, zaten bizi tanıyan ve sıradan günlerde profile gelen kişi. Bu kişi takipçi tabanının içinde. Takipçi büyüdükçe bu havuz da büyür.
+2. **Viral gelen yabancı, takipçi olur ama hemen satın almaz.** Babam 1.158 takip getirdi, 28 bağlantı tıklaması. Yani büyüme (takipçi) ile satış iki aşamalı: önce takip ettir, sonra sıradan günlerde uygulamayı göster. Çelişki yok; sıra var.
+3. **Gençler (G1) için uyarı (Charlie):** Gençlerin ödeme gücü hakkında verimiz yok. G1 takipçi için açılıyor, satış için değil. Ödeme yapanların hepsinin iOS'ta olması, alıcının ödeme gücü yüksek bir kesimden geldiğini düşündürüyor (**hipotez, 7 veri**).
+4. **Eksik:** Alıcının yaş ve cinsiyeti. Uygulama ekibine öneri: kayıtta isteğe bağlı yaş aralığı alanı ya da mağaza konsollarının demografi verisi. Sahibi: uygulama ekibi.
+
+## 8. Azerbaycan satış yapar mı? (Nate + Reid + Tomris)
+| Ne | Türkiye | Azerbaycan |
+|---|---|---|
+| Takipçimizdeki pay | %76,4 | %9,7 (~14 bin) |
+| Instagram'da bizi takip eden oranı | ~%0,18 | ~%0,33 |
+| Uygulama indirme (31 Eki–29 Kas) | iOS 378, Android 173 (çoğu TR) | **iOS 1, Android 3** |
+| Android yüklü taban (1 Ara) | %90 | %3,6 |
+| Satın alma | 15 (hepsi TR) | **0** |
+| Kişi başı GSYH (nominal, 2025) | ~18.200 $ (IMF) | ~7.400 $ (Dünya Bankası) |
+| Mobil iOS payı (Kas 2026) | %21,6 | %26,0 |
+
+**Okuma:**
+- Azerbaycan **takipçi için iyi, satış için şimdilik değil.** Takipçimizin %9,7'si orada ama indirmelerin ~%1'i, satışların %0'ı. Takipçi payıyla indirme payı arasındaki fark 10 kat.
+- **Neden olabilir (hipotez, veri yok):** (1) Uygulama arayüzü ve "Türkçesi" anahtarı Türkiye Türkçesi; okumak kolay ama "benim için yapılmış" hissi zayıf olabilir (Tomris). (2) Kişi başı gelir Türkiye'nin ~%40'ı. (3) Bağlantının Azerbaycan mağazasında aynı fiyatla açılıp açılmadığını bilmiyoruz.
+- iOS payı Türkiye'den biraz yüksek (%26), yani ödeyen kesimin büyüklüğü engel değil.
+- **Öneri:** Azerbaycan **takipçi büyümesi için** G2 olarak kalır (neredeyse maliyetsiz). Satış için ayrı iş yapılmaz; 30 Kas'ta önerilen etiketli bağlantı (`ct=az`) ile 4 hafta ölçülür. 4 haftada 0 satış: Azerbaycan satış hedefi olmaz, yalnız erişim.
+- **Charlie:** 4 indirmelik veriyle "satmaz" demek de, "satar" demek de erken. Bugün söylenebilecek tek şey: takipçi payı kadar indirme gelmiyor.
+
+## 9. Sık reel paylaşmak işe yarar mı, yoksa insanlar sıkılıp geçer mi? (Nate + Daniel + Adam)
+**Soru:** Sık paylaşırsak takipçi aynı formatı görünce geçer mi; bu geçme oranını artırıp etkileşimi düşürerek viral şansını öldürür mü?
+
+**Dış kaynaklar:**
+- Buffer, ~100 bin hesapta ~2,1 milyon gönderi: haftada 1–2 gönderiye göre gönderi başına erişim 3–5'te ~%12, 6–9'da ~%18, 10+'da ~%24 **daha yüksek**; takipçi artışı da sıklıkla artıyor, ama getirisi azalarak. Gönderi başına erişim sıklık arttıkça **düşmüyor**. Sınır: reel ayrı incelenmemiş, tarih aralığı verilmemiş.
+- Mosseri (Instagram başı, Aralık 2024 reeli, RouteNote'un aktarımı): genel olarak daha çok paylaşım daha çok erişim getirir; ama sürdürülebilir bir tempo seçilmeli. (Birebir alıntı değil, aktarım.)
+
+**Kendi verimiz (Metricool, 6 Eki–6 Ara, 1.000+ erişimli 43 reel, 48 saati dolanlar):**
+| Önceki 48 saatte yayınlanan reel | Reel sayısı | Ortanca erişim | Ortanca 3 sn geçme |
+|---|---|---|---|
+| 0 | 9 | 10.424 | %62,2 |
+| 1 | 19 | 17.156 | %55,4 |
+| 2 ve üstü | 15 | 17.595 | %54,9 |
+
+| Günde yayınlanan reel (1 Eki–7 Ara) | Gün | Ortalama takibi bırakma |
+|---|---|---|
+| 0 | 28 | 107 |
+| 1 | 30 | 116 |
+| 2+ | 10 | 114 |
+
+- **Sık paylaşılan dönemlerde reeller daha kötü değil, biraz daha iyi.** Önceki iki günde reel olan reellerin ortanca erişimi daha yüksek, geçme oranı daha düşük.
+- **Takibi bırakma artmıyor.** Günde 2 reel olan günler, 1 reel olan günlerden farksız (114 / 116).
+- **Aynı günün iki reeli birbirini öldürmedi:** 2 Ara'da Babam (335 bin) ve 4 saat sonra Oda 304 (120 bin) ikisi de patladı. 15 Eki'de 450 binlik reelden sonra aynı gün iki reel 16–17 bin aldı (o dönemin ortancası).
+- **Neden?** (Daniel + Nate) 3 sn geçme oranı, reeli **izleyen** kişilerden ölçülüyor ve normal bir reelde izlenmelerin ~%55'i, patlamada %94–96'sı **takipçi olmayanlardan** geliyor (29 Kas tablosu). Yabancı izleyici dünkü reeli görmemiş; onun için her reel ilk reel. Sıkılma ancak takipçide olur ve takipçi payı küçük.
+- **Uyarı (Charlie):** Bu bir ilişki, kanıt değil. Sık paylaştığımız Ekim–Aralık, formatın da iyileştiği dönem; az paylaştığımız Ağustos ise eski format. Zamanı ayıramıyoruz.
+
+**Asıl risk sıklık değil, aynılık ve aceleyle yazılmış metin.**
+- H8 (Katman 2): aynı kalıbın toplu yazımı ve aynı görünümün her gün tekrarı erişimi düşürüyor (16 Kas sonrası 5–10 bin). Sıkan sayı değil, aynılık.
+- 3 sn geçme ile erişim arasında güçlü ilişki var (r = −0,52, 54 reel). Yani geçme oranını yükselten her şey viral şansı düşürür; aceleyle yazılmış zayıf bir ikinci reel, kendi şansını öldürür ama birinciyi öldürdüğüne dair veri yok.
+- Tekrar yükleme ayrı konu: aynı videoyu yeniden yüklemek çalışmıyor (115 ve 1.107 erişim), Instagram da kopya içeriği önermediğini söylüyor (9 Ara raporu).
+
+**Karar önerisi:**
+1. **Günde 2 reel denenebilir**, iki şartla: (a) ikinci reel farklı bir kitleye ya da farklı bir ana (G1/G2/ortak an), aynı kalıbın kopyası değil; (b) her reel aynı onay akışından geçer, kalite kapısı gevşemez (Sal).
+2. **Durdurma kuralı (4 hafta):** 4 haftalık ortanca 3 sn geçme 2 puandan fazla yükselirse ya da günlük ortalama takibi bırakma 130'u geçerse, günde 1'e dönülür.
+3. **Ölçüt:** haftalık patlama sayısı (≥150 bin erişim), ortanca geçme, takibi bırakma (IGEV44).
+4. **Hipotez (2 veri: kendi 43 reel + Buffer):** Sık paylaşım tek başına geçme oranını artırmıyor. 4 haftalık testten sonra ders ya da silinir.
+
 ## Doğrulama (veri yok, toplanacak)
-1. Hikâye anketi "İngilizceyi en çok ne için öğreniyorsun?" (İş / Yurt dışı / Sınav / Kendim için) hâlâ yapılmadı (24 Eki ve 28 Kas'ta planlanmıştı). Bu bir hook/perde arkası anketi değil; kitleyi tanımak için.
+1. ~~Hikâye anketi~~: Mehmet 1 Ara'da iptal etti ("etkileşime göre yaparız"; `icerik/2026-12-01_hikaye_anket/PAKET.md`). Kitle, anketle değil reel bazındaki yaş/ülke/cinsiyet dağılımıyla ve dört sayıyla (etkileşim, beğeni, takip, uygulamaya giden) ölçülür.
 2. Babam, Oda 304 ve Cüzdan için Instagram istatistiklerinden izleyenlerin yaş/cinsiyet/ülke dağılımı (Mehmet). Hangi kitlenin patlattığını gösterir.
 3. Collab mesajları: the.englishmentor taslağı `raporlar/2026-11-13_rakip_taramasi.md` §5'te.
 
@@ -116,5 +189,9 @@ Tek geçiş · Nate ✅ · Adam ✅ · Daniel ✅ · Tomris ✅ · Reid ✅ · C
 - [DataReportal – Digital 2026: Azerbaijan](https://datareportal.com/reports/digital-2026-azerbaijan)
 - [NapoleonCat – Instagram users in Turkey (Kas 2026)](https://napoleoncat.com/stats/instagram-users-in-turkey/)
 - [EF EPI 2026 – Türkiye bilgi notu](https://www.ef.com/assetscdn/cefcom-epi-site/fact-sheets/2026/ef-epi-fact-sheet-turkey-english.pdf)
+- [Buffer – How Often Should You Post on Instagram (2M+ gönderi)](https://buffer.com/resources/how-often-to-post-on-instagram/)
+- [RouteNote – Mosseri: How often should you post (6 Ara 2024)](https://routenote.com/blog/how-often-you-should-post-on-instagram/) · [Mosseri'nin reeli](https://www.instagram.com/reel/DDPU_hfSgnZ/)
+- [StatCounter – Mobil OS payı, Türkiye](https://gs.statcounter.com/os-market-share/mobile/turkey) · [Azerbaycan](https://gs.statcounter.com/os-market-share/mobile/azerbaijan)
+- [FRED/Dünya Bankası – Azerbaycan kişi başı GSYH](https://fred.stlouisfed.org/series/PCAGDPAZA646NWDB) · [StatisticsTimes/IMF – Türkiye kişi başı GSYH](https://www.statisticstimes.com/m/economy/country/turkey-gdp-per-capita.php)
 - [BirGün – ÖSYM: 2025-YDS/1'e 120 binden fazla başvuru](https://www.birgun.net/haber/osym-den-yds-aciklamasi-9-mart-taki-sinava-120-binden-fazla-basvuru-605308)
 - Metricool (brandId 7277012): IGEV01, IGEV43, IGEV44, IGAG01–03, IGDP01–02
