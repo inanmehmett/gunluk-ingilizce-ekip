@@ -313,14 +313,15 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Çar 9 | 19:30 | Reel | Paragraf (aile/tanıdık an) | ⏳ metin + klip |
 | Per 10 | 10:00 | Carousel | Taksi (4 Ara'dan kalan) | ⏳ görsel + Metricool |
 | Per 10 | 19:30 | Reel | D1 "büyük yazı" | ⏳ metin |
-| Cum 11 | 19:30 | Reel | Paragraf: "Babam" devamı 1/2 | ⏳ metin + klip |
-| Cmt 12 | 19:30 | Reel | Paragraf: Yerli Malı Haftası anı | ⏳ metin + klip |
-| Paz 13 | 10:00 | Carousel | yeni (seçilecek) | ⏳ |
+| Cum 11 | 19:30 | Reel | Paragraf: "Babam" devamı 1/2 (aile grubu, Ö1) | ✅ metin (Mehmet 9 Ara) · ⏳ klip |
+| Cmt 12 | 19:30 | Reel | Paragraf: mandalina (Yerli Malı Haftası anı, Ö2) | ✅ metin (Mehmet 9 Ara) · ⏳ klip |
+| Paz 13 | 10:00 | Carousel | "Sofrada en çok hangisini söylersin?" (Metricool kuyruğunda, 12 Eki) | ✅ zamanlı |
 | Paz 13 | 19:30 | Reel | Paragraf: "Babam" devamı 2/2 | ⏳ metin + klip |
 | Pzt 14 | 14:00 | Trial | İki Bardak Çay, A (geçiş testi) | ⏳ onay |
-| Pzt 14 | 19:30 | Reel | Paragraf: "anlıyorum ama konuşamıyorum" | ⏳ metin + klip |
+| Pzt 14 | 19:30 | Reel | Paragraf: hazırlık yılı (G1, Ö3) | ✅ metin (Mehmet 9 Ara) · ⏳ hook seçimi + klip |
 | ~~Sal 15~~ | – | ~~Trial B1~~ | iptal | ❌ |
-| Sal 15 | 19:30 | Reel | Paragraf | ⏳ metin + klip |
+| Sal 15 | 19:30 | Reel | Paragraf: ilk kar (Ç+G2, Ö4; kar yağan sabaha kayabilir) | ✅ metin (Mehmet 9 Ara) · ⏳ klip |
+Metricool kuyruğu (9 Ara 02:15 kontrolü): Çar 9 10:00 "TURN ile…" · Paz 13 10:00 "Sofrada…" · Pzt 14 10:00 "yes yerine…" · Çar 16 10:00 "Open the light" (hepsi Ekim'de kuruldu, otomatik yayın). Per 10 Taksi Metricool'da **yok**. Pzt 14'te carousel + Trial + reel aynı güne düşüyor.
 Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
 
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |
