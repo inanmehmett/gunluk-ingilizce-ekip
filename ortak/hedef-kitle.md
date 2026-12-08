@@ -28,3 +28,10 @@ Kaynak: paragraf reellerinin yorumları (bkz. raporlar/2026-10-22_yorum_analizi.
 - **Kültür:** Anlar Türkiye'den (çay, dolmuş, aile grubu, Yerli Malı Haftası), bakış dışa açık (seyahat, yabancı şehir, iş görüşmesi, dizi). İçerikte doğu–batı ya da kimlik karşıtlığı kurulmaz (Katman 1 madde 3).
 - **Sınav alt grubu için yer:** haftalık üst seviye slotu (H4) YDS/YÖKDİL tarzı kısa akademik paragraf + soru; başarı ölçütü kaydetme. Carousel'de sınav kelimeleri/bağlaçlar ayda 1–2. Tüm hesap sınava çevrilmez: erişim A2 gündelik anlardan geliyor (440 bin, 185 bin).
 - **Doğrulama (veri yok):** hikâye anketi "İngilizceyi en çok ne için öğreniyorsun?" → İş / Yurt dışı / Sınav (YDS, YÖKDİL) / Kendim için. Sonuç bu dosyaya; sınav oranı yüksek çıkarsa slot artar.
+
+## Güncelleme (9 Ara 2026): veriyle kitle ve potansiyel (öneri, Mehmet onayı bekliyor)
+Tam analiz: `raporlar/2026-12-09_hedef_kitle_ve_potansiyel.md`.
+- **Takipçi (Metricool, 9 Ara):** 25–34 %41,2 · 35–44 %25,9 · 18–24 %13,1 · 45–54 %12,7; cinsiyeti bilinenlerde kadın %58; TR %76,4 · AZ %9,7 · gurbet (ABD, GB, DE, CA, NL, CY) %8,6.
+- **Türkiye Instagram'ına göre eksik:** 18–24 (TR'de %21,7) ve erkekler (TR'de ~%52). **Fazla:** 25–44, kadın. Azerbaycan'da yaygınlık Türkiye'nin ~2 katı.
+- **Önerilen yapı:** Çekirdek (25–44 "anlıyorum, konuşamıyorum") + genişleme G1 gençler 18–24 · G2 Azerbaycan · G3 gurbet. Sınavcılar H4 slotunda, büyüme motoru değil.
+- Her içerik önerisinde "bu hangi kitleye?" sorusu Ç/G1/G2/G3 ile cevaplanır.
