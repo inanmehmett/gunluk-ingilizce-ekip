@@ -86,6 +86,40 @@ Bu reel hazır olana kadar 3. sırada bugünkü sabit gönderi kalır. Reel, edi
 - Profil fotoğrafı: logo, marka tutarlılığı.
 - Kullanıcı adı: değişirse eski bağlantılar ve alışkanlık kaybolur.
 
+## İlham alınan hesaplar (9 Ara 02:10, Mehmet: "en iyi örnekleri ara, onlardan ilham alalım")
+Profiller Instagram'da açılıp okundu (9 Ara gece).
+
+| Hesap | Takipçi | Ad alanı | Biyografi | Bağlantı | Öne çıkanlar | Bizim için ders |
+|---|---|---|---|---|---|---|
+| **@babbel** | 459 B | Babbel | "Speak a new language in 3 weeks" / "⬇️ Download Babbel" | tek amaç: babbel.com/download | işlev adları: Quizzes, Features, Community | **İki satır: bir vaat, bir indirme çağrısı.** Özellik listesi biyografide değil öne çıkanlarda. |
+| **@ingilizceol** | 594 B | Orkun Londoner Erkan \| **İngilizce Öğretmeni** | e-posta, "British English Teacher", kendine özgü yöntem ("Patentli S2ELP Tekniğiyle…") | site + 1 | konu adları (Phrasal Verbs, şehirler) | Ad alanında "İngilizce"; kategori **Eğitim** görünüyor; yöntem tek cümleyle adlandırılmış |
+| **@the.englishmentor** | 229 B | Ersin AKKUŞ \| **İngilizce** | 2 satır: "İngilizce Öğretmeni/Yazar", "e-kitaplarımın linki 👇" | tek mağaza bağlantısı | **Türkçe, okunur adlar:** Doğal İfadeler, Quiz, **Sizden Gelenler** | Kısa; bağlantının ne olduğu söyleniyor; okur yorumları öne çıkanda (sosyal kanıt) |
+| **@duolingo** | 5,4 Mn | Duolingo | tek esprili mevsim cümlesi | site + 3 | maskot | Marka herkesçe bilindiği için anlatmıyor. **Bize uymaz:** bizi profile gelen tanımıyor. |
+| Adam Mosseri (Instagram'ın başı) | – | – | – | – | – | Fotoğraf ad ve biyografiyi ilk bakışta desteklemeli; sabitlenen gönderiler profilin "üst satırını" belirler; profil yapay durmamalı ([onlinemarketing.de](https://onlinemarketing.de/social-media-marketing/instagram-impressions-profiloptimierung-mit-plattformchef)) |
+
+**Bizim profil (aynı gece okundu):**
+- ad "Daily English | Günlük İngilizce";
+- biyografi iki satır;
+- bağlantı **çıplak ve uzun adres** olarak görünüyor ("getdailyenglish.com/indir?kaynak=instagram&ct=bio") **ve 2 bağlantı daha** var;
+- **kategori görünmüyor**;
+- öne çıkan adları İngilizce (Everyday Re…, New App, Go-to Phrases, Level, I Wonder, Sentences).
+
+## Gözden geçirilmiş öneri (örneklere göre; 1–5'in yerine geçer)
+
+| Parça | Öneri | Dayanak |
+|---|---|---|
+| Ad alanı | **Daily English: İngilizce Öğren** | Türk liderlerin ikisi de ad alanında "İngilizce" kullanıyor |
+| Biyografi | 📖 Her gün kısa İngilizce hikâyeler<br>⬇️ Daily English'i ücretsiz indir | Babbel kalıbı: bir vaat, bir çağrı. Özellik listesi ("seviyene göre, sesli…") biyografiden çıkıp "Uygulama" öne çıkanına gider. Mehmet'in "dokun anlamı çıksın" itirazı da böylece kapanır. |
+| Bağlantı | **Tek bağlantı**, başlık "Daily English'i indir" (çıplak adres görünmesin). Diğer 2 bağlantı kalkar. | Babbel ve the.englishmentor tek amaç |
+| Kategori | **Eğitim** görünür olsun (profil ayarı: "Kategoriyi göster") | Türk liderlerin ikisinde görünüyor; profile gelen neyle karşılaştığını hemen anlıyor |
+| Öne çıkanlar | Harf kapakları kalır; **adlar Türkçe**: Uygulama, Kalıplar, Seviyeler, Cümleler…; yeni **"Sizden Gelenler"** (mağaza yorumları, okur mesajları) | the.englishmentor; Türk okur İngilizce adı okumadan geçiyor |
+| Sabitlenen 3 | Babam ve Cüzdan + uygulama reeli (önceki gibi) | Mosseri: sabitlenenler profilin üst satırı |
+
+**Charlie:**
+- "Sizden Gelenler"e yalnız gerçek yorum ve mesaj girer, izinle ya da herkese açık mağaza yorumu olarak.
+- Ad kısaltılır.
+- Uydurma yorum yok.
+
 ## 7. Ölçüm (tek oran, 4 hafta)
 
 | Ölçü | Kaynak | Pencere |
