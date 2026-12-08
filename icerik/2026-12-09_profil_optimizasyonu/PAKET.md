@@ -108,7 +108,7 @@ Profiller Instagram'da açılıp okundu (9 Ara gece).
 
 | Parça | Öneri | Dayanak |
 |---|---|---|
-| Ad alanı | **Daily English: İngilizce Öğren** | Türk liderlerin ikisi de ad alanında "İngilizce" kullanıyor |
+| Ad alanı | **Değişmez: "Daily English \| Günlük İngilizce"** (Mehmet, 9 Ara 02:11: "Markamız o.") | "İngilizce" zaten ad alanında, Türk liderlerdeki gibi. Arama sözcüğü ekleme önerisi geri çekildi. |
 | Biyografi | 📖 Her gün kısa İngilizce hikâyeler<br>⬇️ Daily English'i ücretsiz indir | Babbel kalıbı: bir vaat, bir çağrı. Özellik listesi ("seviyene göre, sesli…") biyografiden çıkıp "Uygulama" öne çıkanına gider. Mehmet'in "dokun anlamı çıksın" itirazı da böylece kapanır. |
 | Bağlantı | **Tek bağlantı**, başlık "Daily English'i indir" (çıplak adres görünmesin). Diğer 2 bağlantı kalkar. | Babbel ve the.englishmentor tek amaç |
 | Kategori | **Eğitim** görünür olsun (profil ayarı: "Kategoriyi göster") | Türk liderlerin ikisinde görünüyor; profile gelen neyle karşılaştığını hemen anlıyor |
