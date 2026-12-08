@@ -40,7 +40,7 @@
 | | Metin | Harf |
 |---|---|---|
 | Şimdi (Mehmet'in koyduğu) | Her gün kısa İngilizce hikâyeler / Devamı Daily English'te: seviyene göre, sesli, ücretsiz başla | 98 |
-| **Öneri** | 📖 Her gün kısa İngilizce hikâyeler<br>🎧 Uygulamada: seviyene göre oku, dinle, dokun anlamı çıksın<br>👇 Ücretsiz başla | 111 |
+| **Öneri (9 Ara 02:00, Mehmet'in itirazından sonra)** | 📖 Her gün kısa İngilizce hikâyeler<br>🎧 Uygulamada: seviyene göre hikâyeler, sesli okuma, kelime anlamları<br>👇 Ücretsiz başla | 110 |
 
 - **Neden:** Üç satır, üç iş (Max):
   - hesap ne veriyor;
@@ -51,7 +51,7 @@
 - **Doğruluk (Charlie, koddan):**
   - seviyeye göre metinler, sesli okuma ve kelimeye dokununca anlam uygulamada var;
   - "Ücretsiz başla" doğru, ücretsiz katman var.
-- **Türkçe (Tomris):** "dokun anlamı çıksın" konuşma dili, hesabın sesine uygun.
+- **Türkçe:** İlk öneri "dokun anlamı çıksın"dı. Mehmet itiraz etti ("profil için uygun değil"): konuşma dili ve emir kipi, profilde açık değil. Yerine üç ad öbeği (Tomris). Seçenek: "seviyene göre oku, dinle, kelime anlamlarını gör".
 
 ## 3. Bağlantı
 
