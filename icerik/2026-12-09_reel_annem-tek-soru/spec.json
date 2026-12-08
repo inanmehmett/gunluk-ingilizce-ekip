@@ -11,15 +11,16 @@
   "“Are you eating well?”"
  ],
  "kelime": {
-  "satir": 6,
-  "yazi": "wedding",
-  "anlam": "düğün",
-  "tur": "isim",
-  "dokunma": 17.1,
-  "bitis": 20.6
+  "satir": 2,
+  "yazi": "busy",
+  "anlam": "meşgul",
+  "tur": "sıfat",
+  "dokunma": 6.1,
+  "bitis": 9.6
  },
- "sure": 21.8,
+ "sure": 15.0,
  "yavas": 0.75,
  "baslangic": 0.5,
- "okuma_hizi": 120.0
+ "okuma_hizi": 120.0,
+ "yeni_kelime_aciklamada": "wedding"
 }

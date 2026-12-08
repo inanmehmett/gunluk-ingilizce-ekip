@@ -11,15 +11,16 @@
   "She took a jacket."
  ],
  "kelime": {
-  "satir": 7,
-  "yazi": "anyway",
-  "anlam": "yine de",
-  "tur": "zarf",
-  "dokunma": 17.6,
-  "bitis": 21.1
+  "satir": 2,
+  "yazi": "weather",
+  "anlam": "hava durumu",
+  "tur": "isim",
+  "dokunma": 7.6,
+  "bitis": 11.1
  },
- "sure": 21.7,
+ "sure": 15.0,
  "yavas": 0.75,
  "baslangic": 0.5,
- "okuma_hizi": 120.0
+ "okuma_hizi": 120.0,
+ "yeni_kelime_aciklamada": "anyway"
 }

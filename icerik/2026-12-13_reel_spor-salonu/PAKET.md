@@ -11,3 +11,5 @@ Metin (218 karakter, 8 satır, en geniş 690 px): `spec.json`. Yeni kelime ve ba
 
 ## Balon testi ve zamanlama (9 Ara)
 Okuma hızı 120 kelime/dk (yabancı dilde orta seviye 100–150; Shimono 2018 derlemesi), balon okuyan kelimeye ulaştıktan 0,3 sn sonra açılır, 3,5 sn kalır. Video süresi metnin bu hızla bitişine göre (spec.json `sure`). Grup: balonlu
+
+Güncelleme (9 Ara, 2): video 15 sn kalıyor. Balon kelimesi ve zamanı spec.json içinde (zamanla.py çıktısı).

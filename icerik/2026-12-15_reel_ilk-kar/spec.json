@@ -11,15 +11,16 @@
   "Okay. They were right. It was beautiful."
  ],
  "kelime": {
-  "satir": 7,
-  "yazi": "curtain",
-  "anlam": "perde",
+  "satir": 4,
+  "yazi": "aunt",
+  "anlam": "teyze",
   "tur": "isim",
-  "dokunma": 17.6,
-  "bitis": 21.1
+  "dokunma": 10.6,
+  "bitis": 14.1
  },
- "sure": 21.8,
+ "sure": 15.0,
  "yavas": 0.75,
  "baslangic": 0.5,
- "okuma_hizi": 120.0
+ "okuma_hizi": 120.0,
+ "yeni_kelime_aciklamada": "curtain"
 }
