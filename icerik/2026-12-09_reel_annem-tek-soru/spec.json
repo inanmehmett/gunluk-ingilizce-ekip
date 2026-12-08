@@ -15,10 +15,11 @@
   "yazi": "wedding",
   "anlam": "düğün",
   "tur": "isim",
-  "dokunma": 8.8,
-  "bitis": 12.6
+  "dokunma": 17.1,
+  "bitis": 20.6
  },
- "sure": 15,
+ "sure": 21.8,
  "yavas": 0.75,
- "baslangic": 0.5
+ "baslangic": 0.5,
+ "okuma_hizi": 120.0
 }

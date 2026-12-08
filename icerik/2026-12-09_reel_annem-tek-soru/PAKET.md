@@ -7,3 +7,6 @@ Metin (220 karakter, 8 satır, en geniş 608 px): `spec.json`. Yeni kelime: wedd
 - Charlie (zayıf varsayım): "kısa soru → uzun konuşma" esprisi tanıdık, belki fazla tanıdık; sürpriz son, Babam kadar güçlü değil.
 - Klip: IMG_1653 (Boğaz, tekneler; nötr). Ofis/ev içi klip havuzda yok. Yedek IMG_8853.
 - ⏳ Render: klip bu oturumda yok.
+
+## Balon testi ve zamanlama (9 Ara)
+Okuma hızı 120 kelime/dk (yabancı dilde orta seviye 100–150; Shimono 2018 derlemesi), balon okuyan kelimeye ulaştıktan 0,3 sn sonra açılır, 3,5 sn kalır. Video süresi metnin bu hızla bitişine göre (spec.json `sure`). Grup: balonlu

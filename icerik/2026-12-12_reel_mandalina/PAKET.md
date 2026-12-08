@@ -14,3 +14,6 @@ Dosyalar: `spec.json` (render girdisi), `aciklama.txt` (açıklama, Babam düzen
 
 ## 48 saat sonrası (Nate)
 erişim · takipçi olmayan % · takip/1000 · paylaşım/1000 · kaydetme/1000 · 3 sn geçme
+
+## Balon testi ve zamanlama (9 Ara)
+Okuma hızı 120 kelime/dk (yabancı dilde orta seviye 100–150; Shimono 2018 derlemesi), balon okuyan kelimeye ulaştıktan 0,3 sn sonra açılır, 3,5 sn kalır. Video süresi metnin bu hızla bitişine göre (spec.json `sure`). Grup: balonsuz

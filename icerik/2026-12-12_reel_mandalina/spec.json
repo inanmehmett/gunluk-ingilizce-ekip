@@ -10,7 +10,10 @@
   "I still smell school",
   "when I peel one."
  ],
- "kelime": {
+ "sure": 21.3,
+ "yavas": 0.75,
+ "baslangic": 0.5,
+ "kelime_balonsuz": {
   "satir": 8,
   "yazi": "peel",
   "anlam": "soymak",
@@ -18,7 +21,5 @@
   "dokunma": 10.6,
   "bitis": 14.4
  },
- "sure": 15,
- "yavas": 0.75,
- "baslangic": 0.5
+ "okuma_hizi": 120.0
 }

@@ -316,12 +316,13 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Cum 11 | 19:30 | Reel | Paragraf: "Babam" devamı 1/2 (aile grubu, Ö1; IMG_3504) | ✅ metin + spec + açıklama · ⏳ render (klip) |
 | Cmt 12 | 19:30 | Reel | Paragraf: mandalina (Yerli Malı Haftası anı, Ö2; IMG_3200) | ✅ metin + spec + açıklama · ⏳ render (klip) |
 | Paz 13 | 10:00 | Carousel | "Sofrada en çok hangisini söylersin?" (Metricool kuyruğunda, 12 Eki) | ✅ zamanlı |
-| Paz 13 | 19:30 | Reel | Paragraf: "Babam" devamı 2/2 | ⏳ metin + klip |
+| Paz 13 | 19:30 | Reel | Paragraf "Spor salonundan" (vurucu hikâye, balonlu; IMG_3246) | ⚠️ taslak, onay bekliyor · ⏳ render |
 | Pzt 14 | 14:00 | Trial | İki Bardak Çay, A (geçiş testi) | ⏳ onay |
 | Pzt 14 | 19:30 | Reel | Paragraf: hazırlık yılı (G1, Ö3; IMG_5109) | ✅ metin + spec + açıklama · ⏳ hook seçimi + render |
 | ~~Sal 15~~ | – | ~~Trial B1~~ | iptal | ❌ |
 | Sal 15 | 19:30 | Reel | Paragraf: ilk kar (Ç+G2, Ö4; kar yağan sabaha kayabilir; IMG_3477) | ✅ metin + spec + açıklama · ⏳ render (klip) |
 Metricool kuyruğu (9 Ara 02:15 kontrolü): Çar 9 10:00 "TURN ile…" · Paz 13 10:00 "Sofrada…" · Pzt 14 10:00 "yes yerine…" · Çar 16 10:00 "Open the light" (hepsi Ekim'de kuruldu, otomatik yayın). Per 10 Taksi zamanlandı (9 Ara 02:37). Pzt 14'te carousel + Trial + reel aynı güne düşüyor.
+**Balon testi (Mehmet 9 Ara):** balonlu: Annem, Babam 2, Spor salonu, İlk kar · balonsuz: Mandalina, Hazırlık. Hepsi okuma hızı 120 k/dk ile zamanlandı (`araclar/reels/zamanla.py`), video ~21–22 sn (15 sn kuralı bu test için askıda). Ölçüt: 3 sn geçme, ortalama izlenme, bio tıklaması.
 Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
 
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |

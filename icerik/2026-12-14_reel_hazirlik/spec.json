@@ -10,7 +10,10 @@
   "He smiled.",
   "My first real conversation."
  ],
- "kelime": {
+ "sure": 22.3,
+ "yavas": 0.75,
+ "baslangic": 0.5,
+ "kelime_balonsuz": {
   "satir": 6,
   "yazi": "pointed",
   "anlam": "göstermek",
@@ -18,7 +21,5 @@
   "dokunma": 8.8,
   "bitis": 12.6
  },
- "sure": 15,
- "yavas": 0.75,
- "baslangic": 0.5
+ "okuma_hizi": 120.0
 }

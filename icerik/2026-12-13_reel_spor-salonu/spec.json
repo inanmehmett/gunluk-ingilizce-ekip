@@ -1,0 +1,25 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "My boyfriend said, “I’m at the gym.”",
+  "His location: a restaurant.",
+  "I didn’t call him.",
+  "I called the restaurant.",
+  "“Is he there with someone?”",
+  "“Yes, a table for two.”",
+  "“Please send them a dessert.",
+  "Tell him it’s from the gym.”"
+ ],
+ "kelime": {
+  "satir": 2,
+  "yazi": "location",
+  "anlam": "konum",
+  "tur": "isim",
+  "dokunma": 6.1,
+  "bitis": 9.6
+ },
+ "sure": 22.3,
+ "yavas": 0.75,
+ "baslangic": 0.5,
+ "okuma_hizi": 120.0
+}

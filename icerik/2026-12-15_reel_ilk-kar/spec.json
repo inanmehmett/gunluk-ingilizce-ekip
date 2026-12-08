@@ -15,10 +15,11 @@
   "yazi": "curtain",
   "anlam": "perde",
   "tur": "isim",
-  "dokunma": 10.3,
-  "bitis": 14.1
+  "dokunma": 17.6,
+  "bitis": 21.1
  },
- "sure": 15,
+ "sure": 21.8,
  "yavas": 0.75,
- "baslangic": 0.5
+ "baslangic": 0.5,
+ "okuma_hizi": 120.0
 }
