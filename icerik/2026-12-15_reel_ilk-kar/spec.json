@@ -1,0 +1,24 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "The first snow came last night.",
+  "My mom called at seven:",
+  "“Did you see it?”",
+  "Then my aunt called.",
+  "Then my neighbor knocked.",
+  "I was still in bed.",
+  "I opened the curtain.",
+  "Okay. They were right. It was beautiful."
+ ],
+ "kelime": {
+  "satir": 7,
+  "yazi": "curtain",
+  "anlam": "perde",
+  "tur": "isim",
+  "dokunma": 10.3,
+  "bitis": 14.1
+ },
+ "sure": 15,
+ "yavas": 0.75,
+ "baslangic": 0.5
+}

@@ -1,0 +1,24 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "I finished my English prep year.",
+  "I can read every word in my books.",
+  "Yesterday a student from Spain",
+  "asked me, “Where is the library?”",
+  "I knew the answer.",
+  "I pointed and said, “There.”",
+  "He smiled.",
+  "My first real conversation."
+ ],
+ "kelime": {
+  "satir": 6,
+  "yazi": "pointed",
+  "anlam": "göstermek",
+  "tur": "fiil",
+  "dokunma": 8.8,
+  "bitis": 12.6
+ },
+ "sure": 15,
+ "yavas": 0.75,
+ "baslangic": 0.5
+}

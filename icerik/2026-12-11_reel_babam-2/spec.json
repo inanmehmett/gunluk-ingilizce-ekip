@@ -1,0 +1,24 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "My dad made a family group.",
+  "Every morning he sends the weather.",
+  "Today: “Snow tomorrow. Stay home.”",
+  "My sister wrote:",
+  "“Dad, I live in Antalya.”",
+  "Two minutes later:",
+  "“Take a jacket anyway.”",
+  "She took a jacket."
+ ],
+ "kelime": {
+  "satir": 7,
+  "yazi": "anyway",
+  "anlam": "yine de",
+  "tur": "zarf",
+  "dokunma": 10.3,
+  "bitis": 14.1
+ },
+ "sure": 15,
+ "yavas": 0.75,
+ "baslangic": 0.5
+}

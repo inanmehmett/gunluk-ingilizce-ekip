@@ -1,0 +1,24 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "My mom called me at work.",
+  "“Are you busy?” “A little, Mom.”",
+  "“Okay, just one quick question.”",
+  "Forty minutes later, I knew",
+  "about the neighbor’s new car",
+  "and my cousin’s wedding.",
+  "Then came the question:",
+  "“Are you eating well?”"
+ ],
+ "kelime": {
+  "satir": 6,
+  "yazi": "wedding",
+  "anlam": "düğün",
+  "tur": "isim",
+  "dokunma": 8.8,
+  "bitis": 12.6
+ },
+ "sure": 15,
+ "yavas": 0.75,
+ "baslangic": 0.5
+}

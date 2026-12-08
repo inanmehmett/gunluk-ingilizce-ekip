@@ -1,0 +1,24 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "In December our teacher said,",
+  "“Bring fruit from home.”",
+  "I brought a tangerine.",
+  "My friend brought a tangerine.",
+  "The whole class brought tangerines.",
+  "The room smelled of them all week.",
+  "I still smell school",
+  "when I peel one."
+ ],
+ "kelime": {
+  "satir": 8,
+  "yazi": "peel",
+  "anlam": "soymak",
+  "tur": "fiil",
+  "dokunma": 11.8,
+  "bitis": 15.6
+ },
+ "sure": 15,
+ "yavas": 0.75,
+ "baslangic": 0.5
+}
