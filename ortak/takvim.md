@@ -311,7 +311,7 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Gün | Saat | Tür | İçerik | Durum |
 |---|---|---|---|---|
 | Çar 9 | 19:30 | Reel | Paragraf "Annemin tek sorusu" (IMG_1653) | ⚠️ taslak metin, onay bekliyor · ⏳ render |
-| Per 10 | 10:00 | Carousel | T03 Taksi (yeni kapak: "Taksiye bindin. Şoför: “Where to?” Sen ne diyeceksin?"; yedek 01b "Taksimetre açılmadı") | ✅ görsel · Metricool'da TASLAK (Mehmet onaylayınca zamanlanır) |
+| Per 10 | 10:00 | Carousel | T03 Taksi (yeni kapak: "Taksiye bindin. Şoför: “Where to?” Sen ne diyeceksin?"; yedek 01b "Taksimetre açılmadı") | ✅ Mehmet onayı 9 Ara · Metricool'da zamanlı, otomatik yayın |
 | Per 10 | 19:30 | Reel | D1 "Yine geç kaldın. Mesaja ne yazacaksın?" (IMG_1398) | ⚠️ taslak, onay bekliyor · ⏳ render |
 | Cum 11 | 19:30 | Reel | Paragraf: "Babam" devamı 1/2 (aile grubu, Ö1; IMG_3504) | ✅ metin + spec + açıklama · ⏳ render (klip) |
 | Cmt 12 | 19:30 | Reel | Paragraf: mandalina (Yerli Malı Haftası anı, Ö2; IMG_3200) | ✅ metin + spec + açıklama · ⏳ render (klip) |
@@ -321,7 +321,7 @@ Not: C1 teleprompter 1 Ara'da çıktı: 3.292 görüntüleme, ilk 3 sn atlama %7
 | Pzt 14 | 19:30 | Reel | Paragraf: hazırlık yılı (G1, Ö3; IMG_5109) | ✅ metin + spec + açıklama · ⏳ hook seçimi + render |
 | ~~Sal 15~~ | – | ~~Trial B1~~ | iptal | ❌ |
 | Sal 15 | 19:30 | Reel | Paragraf: ilk kar (Ç+G2, Ö4; kar yağan sabaha kayabilir; IMG_3477) | ✅ metin + spec + açıklama · ⏳ render (klip) |
-Metricool kuyruğu (9 Ara 02:15 kontrolü): Çar 9 10:00 "TURN ile…" · Paz 13 10:00 "Sofrada…" · Pzt 14 10:00 "yes yerine…" · Çar 16 10:00 "Open the light" (hepsi Ekim'de kuruldu, otomatik yayın). Per 10 Taksi Metricool'da **yok**. Pzt 14'te carousel + Trial + reel aynı güne düşüyor.
+Metricool kuyruğu (9 Ara 02:15 kontrolü): Çar 9 10:00 "TURN ile…" · Paz 13 10:00 "Sofrada…" · Pzt 14 10:00 "yes yerine…" · Çar 16 10:00 "Open the light" (hepsi Ekim'de kuruldu, otomatik yayın). Per 10 Taksi zamanlandı (9 Ara 02:37). Pzt 14'te carousel + Trial + reel aynı güne düşüyor.
 Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
 
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |

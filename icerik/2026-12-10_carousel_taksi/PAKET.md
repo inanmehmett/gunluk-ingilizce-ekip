@@ -1,6 +1,6 @@
 # Carousel · Per 10 Ara 10:00 · T03 Taksi
 Görseller: `gunluk-ingilizce-carousel/T03/` (01 kapak, 01b yedek kapak, 02–09 cümleler, 10 "9. ?"). Açıklama: `T03/aciklama.txt`.
-Metricool: **TASLAK** (id 460084949, uuid -4733551179957711767), Per 10 Ara 10:00. Mehmet onaylayınca taslaktan çıkarılır.
+Metricool: **zamanlı, otomatik yayın** (uuid -4733551179957711767), Per 10 Ara 10:00. Mehmet onayı 9 Ara 02:37 (kapak 01).
 Mehmet 9 Ara: "Hook klasik olmasın." → "… lazım olacak 8 cümle" kapağı yok.
 
 ## Kapak (Mr. Feast; H7: izleyene seslen, cevabı sakla)
