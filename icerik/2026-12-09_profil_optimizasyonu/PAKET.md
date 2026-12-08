@@ -40,7 +40,7 @@
 | | Metin | Harf |
 |---|---|---|
 | Şimdi (Mehmet'in koyduğu) | Her gün kısa İngilizce hikâyeler / Devamı Daily English'te: seviyene göre, sesli, ücretsiz başla | 98 |
-| **Öneri (9 Ara 02:00, Mehmet'in itirazından sonra)** | 📖 Her gün kısa İngilizce hikâyeler<br>🎧 Uygulamada: seviyene göre hikâyeler, sesli okuma, kelime anlamları<br>👇 Ücretsiz başla | 110 |
+| **Öneri (9 Ara 02:00, Mehmet'in itirazından sonra)** | 📖 Her gün kısa İngilizce hikâyeler<br>🎧 Uygulamada: seviyene göre hikâyeler, sesli okuma, kelime anlamları<br>👇 Ücretsiz başla | 120 |
 
 - **Neden:** Üç satır, üç iş (Max):
   - hesap ne veriyor;
