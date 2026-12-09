@@ -326,3 +326,4 @@ Metricool kuyruğu (9 Ara 02:15 kontrolü): Çar 9 10:00 "TURN ile…" · Paz 13
 Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanmış reel yeniden yüklenmez. Collab beklemede (Mehmet).
 
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |
+| IMG_1523 (akşam, deniz, iskele) | 9 Ara | Dört tabak |
