@@ -1,6 +1,6 @@
 # Kelime hikâyeleri · 10 hazır hikâye (Mehmet 10 Ara 01:15: "metinlerden bir kelime hikâyesi yapıyorduk, onu yap; 10 tane hazır olsun")
 Şablon: 21–29 Kas kelime hikâyeleri (`icerik/2026-11-27_hikaye_kelime/`), kural: seri kareleri hep tek şablon (Mehmet 27 Kas). Üretici: `uret.py` (metinler SET listesinde, tek doğru kaynak).
-Her hikâye 2 kare: **soru** (BUGÜNKÜ REELDEN · kelime · reeldeki cümle · Ne demek?) + **cevap** (aynı düzen: Türkçe cümle + anlam; etikette "… değil"). Alt yarı boş: 1. kareye test çıkartması, 2. kareye bağlantı çıkartması sığar. Reelin yayınlandığı akşam paylaşılır.
+Her hikâye **tek kare**: üstte BUGÜNKÜ REELDEN · kelime · reeldeki İngilizce cümle · altta Ne demek? **Cevap karesi yok** (Mehmet 10 Ara 01:25: "cevap hikâyeleri olmasın"). Alt yarı boş: test ya da soru çıkartması sığar; anlam sütunu çıkartmanın doğru şıkkı içindir. Reelin yayınlandığı akşam paylaşılır.
 
 | # | Reel | Kelime | Cümle | Anlam | Test şıkları |
 |---|---|---|---|---|---|

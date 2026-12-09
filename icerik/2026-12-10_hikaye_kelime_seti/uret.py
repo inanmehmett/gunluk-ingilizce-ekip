@@ -1,4 +1,4 @@
-# Kelime hikâyesi seti (21–29 Kas şablonu: hikaye_kelime_free.png ölçüleri). Her hikâye 2 kare: soru + cevap, aynı düzen.
+# Kelime hikâyesi seti (21–29 Kas şablonu: hikaye_kelime_free.png ölçüleri). Her hikâye TEK kare: soru. Cevap karesi yok (Mehmet 10 Ara 01:25).
 # kullanım: LITERATA=/yol/Literata.ttf python3 uret.py [cikti_dizini]
 import os, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -35,6 +35,5 @@ SET=[
 ]
 if __name__=='__main__':
     for dosya,reel,kel,en,tr,anlam,degil,sik in SET:
-        kare('Bugünkü reelden',kel,en,'Ne demek?',f'{OUT}/{dosya}_1-soru.png')
-        kare('Cevap · '+degil,kel,tr,anlam,f'{OUT}/{dosya}_2-cevap.png')
-    print(len(SET)*2,'kare')
+        kare('Bugünkü reelden',kel,en,'Ne demek?',f'{OUT}/{dosya}.png')
+    print(len(SET),'kare')
