@@ -327,3 +327,4 @@ Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanm�
 
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |
 | IMG_1523 (akşam, deniz, iskele) | 9 Ara | Dört tabak |
+| IMG_6393 (göl, sonbahar yaprakları) | 10 Ara | Aslan ve fare (Aesop) |
