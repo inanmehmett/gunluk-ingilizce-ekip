@@ -328,5 +328,13 @@ Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanm�
 | 9 Ara → | Profil | Profil optimizasyonu, tek seferde (ad alanı, biyografi, bağlantı, 3 sabit, "Uygulama" öne çıkanı); 4 haftalık tek oran ölçümü · `icerik/2026-12-09_profil_optimizasyonu/PAKET.md` | ⏳ Mehmet onayı |
 | IMG_1523 (akşam, deniz, iskele) | 9 Ara | Dört tabak |
 | IMG_6393 (göl, sonbahar yaprakları) | 10 Ara | Aslan ve fare (Aesop) |
-| Çar 16 (öneri) | 19:30 | Reel | SERBEST · Paragraf "I'm fine, thank you" (balonlu: asked; IMG_5059) · `icerik/2026-12-16_reel_fine-thank-you/PAKET.md` | ✅ üretildi 9 Ara · ⏳ yayın günü Mehmet |
+| **Per 10** (Mehmet 9 Ara 23:47; Çar 16 önerisi yerine) | 19:30 | Reel | SERBEST · Paragraf "I'm fine, thank you" (balonlu: asked; IMG_5059) · `icerik/2026-12-16_reel_fine-thank-you/PAKET.md` | ✅ üretildi 9 Ara · ⏳ yayın günü Mehmet |
 | IMG_5059 (ağaçlı kaldırım, uzakta yürüyenler) | 9 Ara (üretildi) | I'm fine, thank you |
+
+### 10 Ara 00:15 güncelleme (Mehmet, canlı)
+- Yayınlandı (Mehmet'in beyanı, 9 Ara; Metricool'a henüz düşmedi): **Keep Reading** ve **Aslan ve fare**.
+- Per 10 19:30: I'm fine, thank you. Hazırlık (Pzt 14) aynı espri olduğu için beklemeye.
+- **Dört tabak v2** üretildi (yeni metin, IMG_1409; yedek IMG_1523), öneri Cum 11. `icerik/2026-12-09_reel_dort-tabak/PAKET.md`
+- Duygu seti (kazanan her duygudan bir reel): `icerik/2026-12-10_duygu-seti/PAKET.md`; 3 yeni metin onay bekliyor.
+- Satış reeli "Her gün 1 sayfa": paylaşılmaz (metin Aralık başına göre; yazı grubu aşağıda, Mehmet 9 Ara).
+| IMG_1409 (gece araç içinden köprü) | 10 Ara (üretildi) | Dört tabak v2 |

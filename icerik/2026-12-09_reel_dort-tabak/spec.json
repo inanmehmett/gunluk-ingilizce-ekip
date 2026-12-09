@@ -1,1 +1,27 @@
-{"hook": "Sözlüksüz anlayabiliyor musun?", "satirlar": ["My mom still sets the table for four.", "We are two now.", "My brother moved abroad.", "My dad is gone.", "But every evening, four plates.", "I asked her once.", "She said, “Habit.”", "Last night, I came home late.", "The table was set for four.", "Two plates were clean.", "Two had food, covered,", "still warm."], "sure": 17, "yavas": 0.7}
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "I told my mom,",
+  "“I can’t come to dinner.",
+  "Too much work.”",
+  "She said, “Okay.”",
+  "She set four plates anyway.",
+  "At seven I closed my laptop.",
+  "At eight I was at her door.",
+  "She didn’t look surprised.",
+  "My soup was already hot."
+ ],
+ "kelime": {
+  "satir": 2,
+  "yazi": "dinner",
+  "anlam": "akşam yemeği",
+  "tur": "isim",
+  "dokunma": 6.1,
+  "bitis": 9.6
+ },
+ "sure": 15.0,
+ "yavas": 0.61,
+ "baslangic": 0,
+ "yeni_kelime_aciklamada": "surprised",
+ "okuma_hizi": 120.0
+}
