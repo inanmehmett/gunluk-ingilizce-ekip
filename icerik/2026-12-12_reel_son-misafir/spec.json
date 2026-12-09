@@ -1,0 +1,26 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "The last guest closed the door.",
+  "I went straight to the kitchen.",
+  "I cut a big piece of cake",
+  "and poured a glass of tea.",
+  "No plate. No big lights.",
+  "I stretched my legs on the sofa.",
+  "The dishes could wait.",
+  "I was finally home."
+ ],
+ "kelime": {
+  "satir": 2,
+  "yazi": "straight",
+  "anlam": "doğruca",
+  "tur": "zarf",
+  "dokunma": 6.1,
+  "bitis": 9.6
+ },
+ "sure": 15.0,
+ "yavas": 0.67,
+ "baslangic": 0,
+ "yeni_kelime_aciklamada": "stretch",
+ "okuma_hizi": 120.0
+}

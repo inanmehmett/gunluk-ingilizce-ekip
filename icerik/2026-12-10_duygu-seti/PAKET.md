@@ -1,3 +1,5 @@
+> **10 Ara 00:53 güncelleme:** Aşağıdaki üç yeni metin REDDEDİLDİ (Mehmet: "aşırı kopya, yolu ve formülü kopyalamışsın"). Kurtulma duygusu için Mehmet'in "Son misafir" metni üretildi. İkinci tur taslakları (misafir çayı, hesap kavgası, yazıp silinen mesaj) onay almadı, beklemede.
+
 # Duygu seti · kazanan her reelin duygusundan bir reel (Mehmet 10 Ara 00:03: "hepsinden üret, vasat istemiyorum, tüm ekip seferber olsun")
 Kaynak: `raporlar/2026-11-26_paragraf_reelleri_dersler.md`, `raporlar/2026-11-29_reel_basina_takip.md`, `raporlar/2026-12-09.md`.
 
