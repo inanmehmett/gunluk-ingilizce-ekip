@@ -1,7 +1,9 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H=1080,1920
 BG=(250,243,234); INK=(40,32,28); OR=(236,124,44); GR=(140,128,118); DOT=(225,214,200); PE=(249,215,174); CARD=(255,251,245)
-F='/home/claude/reklam/ad/assets/Literata.ttf'
+import os
+F=os.environ.get('LITERATA','/home/claude/fonts/dl/Literata.ttf')
+OKUMA=os.environ.get('OKUMA','/home/claude/reklam/ad/assets/okuma.png')  # Mac: 02_Projeler/_reklam/parcalar/okuma.png
 def font(sz,w=600,o=24):
     f=ImageFont.truetype(F,sz); f.set_variation_by_axes([o,w]); return f
 def canvas(idx=None,n=3):

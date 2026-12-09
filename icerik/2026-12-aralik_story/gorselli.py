@@ -1,9 +1,11 @@
 from lib import *
-import calendar
+import calendar, os
+# BUGUN: hikâyenin paylaşılacağı Aralık günü (Mehmet 10 Ara: "31 gün hikâyesinde gün düzeltmesi yap"). Kalan gün bugünü de sayar.
+BUGUN=int(os.environ.get('BUGUN','1')); KALAN=31-BUGUN+1
 # ---------- 1: takvim ----------
 im,d=canvas(0)
 c(d,"2026 bitmeden",300,font(76,600),INK)
-c(d,"31 gün.",400,font(200,800),OR)
+c(d,f"{KALAN} gün.",400,font(200,800),OR)
 bx=[110,690,970,1330]; shadow(im,bx,40); d.rounded_rectangle(bx,40,fill=CARD)
 c(d,"ARALIK",730,font(42,700),OR)
 hd=["Pt","Sa","Ça","Pe","Cu","Ct","Pz"]; cw=(bx[2]-bx[0]-60)/7; x0=bx[0]+30
@@ -11,8 +13,10 @@ for i,h in enumerate(hd): d.text((x0+cw*i+cw/2,810),h,font=font(32,600),fill=GR,
 first=calendar.weekday(2026,12,1); r=0; col=first
 for day in range(1,32):
     cx=x0+cw*col+cw/2; cy=880+r*86
-    if day==1:
-        d.ellipse([cx-38,cy-38,cx+38,cy+38],fill=OR); d.text((cx,cy),"1",font=font(38,800),fill=(255,255,255),anchor='mm')
+    if day==BUGUN:
+        d.ellipse([cx-38,cy-38,cx+38,cy+38],fill=OR); d.text((cx,cy),str(day),font=font(38,800),fill=(255,255,255),anchor='mm')
+    elif day<BUGUN:
+        d.text((cx,cy),str(day),font=font(36,500),fill=DOT,anchor='mm')
     else:
         d.text((cx,cy),str(day),font=font(36,500),fill=INK if day!=31 else OR,anchor='mm')
     if day==31: d.ellipse([cx-38,cy-38,cx+38,cy+38],outline=OR,width=4)
@@ -25,7 +29,7 @@ im,d=canvas(1)
 c(d,"Günde sadece",270,font(76,600),INK)
 c(d,"10 dakika.",370,font(170,800),OR)
 runs(d,[("Oku",INK),("  •  ",OR),("Dinle",INK),("  •  ",OR),("Kelime öğren",INK)],590,font(50,600))
-scr=Image.open('/home/claude/reklam/ad/assets/okuma.png').convert('RGB')
+scr=Image.open(OKUMA).convert('RGB')
 pb=phone(im,scr,280,690,520)
 d=ImageDraw.Draw(im)
 px,py=pb[2]-60,pb[1]+120; f=font(46,800)
@@ -56,8 +60,8 @@ def para(im,box,mode):
         blur=blur.filter(ImageFilter.GaussianBlur(9)); im.paste(blur,(0,0),blur)
 im,d=canvas(2)
 c(d,"Aynı sayfa.",250,font(96,800),INK)
-c(d,"31 gün arayla.",370,font(56,600),OR)
-for box,lab,mode in [([90,470,990,950],"1 ARALIK","once"),([90,1000,990,1480],"31 ARALIK","sonra")]:
+c(d,f"{KALAN} gün arayla.",370,font(56,600),OR)
+for box,lab,mode in [([90,470,990,950],f"{BUGUN} ARALIK","once"),([90,1000,990,1480],"31 ARALIK","sonra")]:
     shadow(im,box,36); d.rounded_rectangle(box,36,fill=CARD)
     d.text((box[0]+50,box[1]+50),lab,font=font(36,700),fill=GR if mode=='once' else OR)
     para(im,box,mode); d=ImageDraw.Draw(im)
