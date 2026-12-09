@@ -1,0 +1,27 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "At school we learned one answer:",
+  "“I’m fine, thank you. And you?”",
+  "Last week a tourist asked me,",
+  "“How are you?”",
+  "I said it perfectly.",
+  "Then he really told me.",
+  "For five minutes.",
+  "I understood every word.",
+  "I smiled and said, “Me too.”"
+ ],
+ "kelime": {
+  "satir": 3,
+  "yazi": "asked",
+  "anlam": "sordu",
+  "tur": "fiil",
+  "dokunma": 10.1,
+  "bitis": 13.6
+ },
+ "sure": 15.0,
+ "yavas": 0.69,
+ "baslangic": 0,
+ "yeni_kelime_aciklamada": "perfectly",
+ "okuma_hizi": 120.0
+}
