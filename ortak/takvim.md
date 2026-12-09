@@ -340,3 +340,18 @@ Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanm�
 | IMG_1409 (gece araç içinden köprü) | 10 Ara (üretildi) | Dört tabak v2 |
 - 10 Ara 01:15: **Son misafir** üretildi (Mehmet'in metni, kurtulma duygusu), öneri Cmt 12. Ekibin üç duygu-seti taslağı reddedildi (formül kopyası). `icerik/2026-12-12_reel_son-misafir/PAKET.md`
 | IMG_3192 (akşam, pencereden sokak) | 10 Ara (üretildi) | Son misafir |
+
+## 10–16 Ara · yayın planı (Mehmet 10 Ara 02:10; reklamlar "tutmak zorunda değil, çöpe atmayalım")
+| Gün | 10:00 Carousel | Gündüz | 19:30 Reel | Hikâye |
+|---|---|---|---|---|
+| Per 10 | Taksi ✅ Metricool | – | I'm fine, thank you ✅ | 31 gün seti (10 Ara sürümü, 3 kare) · kelime 01_told |
+| Cum 11 | **D11 "I'm fine" yerine** ⏳ üretim | – | Dört tabak ✅ | kelime 02_set |
+| Cmt 12 | – | 13:00 Reklam v2 ✅ | Son misafir ✅ | kelime 03_dishes |
+| Paz 13 | Sofrada ✅ Metricool | – | Babam 2 ⏳ render | kelime 04_anyway |
+| Pzt 14 | yes yerine ✅ Metricool | – | Mandalina ⏳ render (Yerli Malı haftası içinde) | kelime 05_one |
+| Sal 15 | **P11 PICK UP** ⏳ üretim | – | İki Bardak Çay ✅ (kar yağarsa İlk kar öne) | H1 bağlantılı · kelime 10_glasses |
+| Çar 16 | Open the light ✅ Metricool | 13:00 Reklam v1 ✅ | Spor salonundan ⚠️ onay (yedek: Annemin tek sorusu) | H2 dizi (düzeltmeden sonra) |
+Günlük sayaç hikâyeleri: Mehmet ara ara. Uygulamada 450 metin (Mehmet 10 Ara); açıklamalarda "100+" yerine "450".
+Kullanılmayan: satış reeli "Her gün 1 sayfa" (3_KULLANILMAYACAK). Yayınlanan: Aslan ve fare, Keep Reading → 2_YAYINLANDI.
+Carousel planı: `icerik/2026-12-10_carousel_plani.md`.
+
