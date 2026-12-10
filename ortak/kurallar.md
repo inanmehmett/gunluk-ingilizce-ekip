@@ -84,6 +84,10 @@ Kural 9 (eski): tek içerikten çıkan sonuç **Hipotez**, aynı yönde 4–5 ve
 3. Açıklamada tek kelimeyle cevaplanacak somut bir soru var mı?
 SERBEST içerikte zorunlu değil.
 
+## Kalıp yerleştirme (Mehmet, 10 Ara 2026: "sosyal medya ekibi bunu kullansın")
+- Kalıplar listede değil, sahnenin içinde ve iş görürken verilir. Yöntem, seçim testi, adımlar ve 5 maddelik kontrol: `ortak/kalip_yerlestirme.md` (metin yazılırken okunur).
+- Kural değil, yöntem: etkisi kaydetme/1000 ile ölçülür; Katman 2'ye girip girmeyeceğine 4–5 veri noktasından sonra ekip karar verir.
+
 ## Hata kontrolü (her render'da, kısa)
 - 1/l/I, 0/O, A1/Al telefon boyutunda okunuyor mu; en uzun satır kutuya sığıyor mu; emoji kutu değil mi.
 - Ekrandaki metin = PAKET.md = açıklamadaki Türkçe (birebir); açıklamadaki kalıplar ekranda gerçekten geçiyor mu.
