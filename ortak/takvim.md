@@ -355,3 +355,17 @@ Günlük sayaç hikâyeleri: Mehmet ara ara. Uygulamada 450 metin (Mehmet 10 Ara
 Kullanılmayan: satış reeli "Her gün 1 sayfa" (3_KULLANILMAYACAK). Yayınlanan: Aslan ve fare, Keep Reading → 2_YAYINLANDI.
 Carousel planı: `icerik/2026-12-10_carousel_plani.md`.
 
+
+## TikTok ve YouTube Shorts (10 Ara 2026, Mehmet: "reelleri TikTok ve Shorts olarak yayınlayalım")
+Araç: Buffer ücretsiz plan (TikTok, YouTube, Instagram bağlı; Instagram'ı Mehmet elle paylaşır; kanal başına aynı anda 10 zamanlı gönderi). Metricool yalnız carousel.
+Video kaynağı: `gunluk-ingilizce-carousel/shorts/` (jsDelivr adresi; raw.githubusercontent türü "BIN" diye reddediliyor). Müzik yok.
+TikTok açıklaması "link profilde"; YouTube açıklamasının ilk satırı `getdailyenglish.com/indir?kaynak=youtube&ct=shorts`, kategori Education.
+| Gün | Saat | Video | TikTok | YouTube |
+|---|---|---|---|---|
+| Per 10 | 19:30 | I'm fine, thank you | ✅ | ✅ |
+| Cum 11 | 19:30 | Dört tabak | ✅ | ✅ |
+| Cmt 12 | 13:00 | Reklam v2 | ✅ | ✅ |
+| Cmt 12 | 19:30 | Son misafir | ✅ | ✅ |
+| Sal 15 | 19:30 | İki Bardak Çay | ✅ | ✅ |
+| Çar 16 | 13:00 | Reklam v1 | ✅ | ✅ |
+Ölçüm 4–6 hafta: `kaynak=youtube` ve `kaynak=tiktok` tıklamaları (admin panel) + platform izlenmeleri.
