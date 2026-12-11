@@ -6,7 +6,7 @@ Türkçesi 👇
 Dolmuşa bindim. Paramı önümdeki adama verdim. O bir kadına verdi. Kadın şoföre verdi. Para üstüm aynı yoldan geri geldi. Dört yabancı. Sıfır kelime. Çalıştığım en iyi ekip.
 
 Metindeki kalıplar:
-1. get on = binmek
+1. get on the minibus = dolmuşa binmek
 2. in front of me = önümdeki
 3. give it to = ona vermek
 4. my change = para üstüm
