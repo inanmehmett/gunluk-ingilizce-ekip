@@ -6,9 +6,9 @@ Mehmet 21:50–21:54: "turkishdictionary'yi iyice incele, başka carouseller ç�
 |---|---|---|
 | CS01 | Sözlük (Cuma Sözlüğü) | 11 Ara 21:12 yayınlandı |
 | HS01 | Hafta sonu hep söylediğimiz şeyler | Cmt 12 Ara |
-| BD01 | Böyle deme | Sal 15 Ara |
-| TV01 | Türkçede var, İngilizcede yok | Per 17 Ara |
-| AI01 | Ayrılmaz ikililer | Cmt 19 Ara |
+| BD01 | Böyle deme | Paz 13 Ara |
+| TV01 | Türkçede var, İngilizcede yok | Pzt 14 Ara |
+| AI01 | Ayrılmaz ikililer | Sal 15 Ara |
 
 Üretim: `uret.py` (dört biçim tek dosyada). Açıklamalar: her klasörde `aciklama.txt`.
 Ekip turu yapılmadı; maddeler Mehmet'e önizlemeyle sunuldu, yayından önce değiştirilebilir.
