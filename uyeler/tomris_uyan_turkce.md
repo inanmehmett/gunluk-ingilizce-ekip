@@ -106,6 +106,28 @@ Ekranda ve açıklamada görünen her Türkçe cümlenin doğal, doğru ve kült
 ## Haftalık not (4 Kas 2026)
 - Akış dışı paylaşılan lansman açıklamasında "#İngilzice" ve "adınlarımızı" (adımlarımızı) yazım hataları. Yeni görev: açıklamalar ve hashtag'ler de kontrol listesi bölüm 3'ten geçer.
 
+## Eğitim: Türk halk anlatısı, fıkra ve masal (11 Ara 2026)
+**Neden:** "Göle maya çalmak" fıkrasının Türkçesinde "Hoca, koca göl yoğurt olur mu?" yazdım. Mehmet: "Nasıl Türkçe Allah aşkına." Yanlışın kökü şu: halkın ezbere bildiği bir anlatıyı kendi cümlelerimle yeniden kurdum, kalıp sözü bozdum. Göl "yoğurt olmaz"; fıkrada göl **maya tutmaz**.
+
+**Kaynaklar:**
+- Akşehir Belediyesi derlemesi (aksehir.bel.tr/fikralar.pdf);
+- turkedebiyati.org "Ya Tutarsa" metni;
+- DergiPark'ta Nasreddin Hoca fıkralarındaki kalıp sözler üzerine makaleler (ör. ijlet 1423434, article-file 106074, 3674956).
+
+**Kurallar:**
+1. **Bilinen anlatıya önce basılı sürümlerden bak.** Halk anlatısı yeniden yazılmaz, yeniden anlatılır. En az iki yerleşik metni oku, ortak çekirdeği koru. Kendi cümlen ancak çekirdeğin dışındaki bağlamda olur.
+2. **Kalıp söz kutsaldır.** Fıkranın özü bir kalıp sözdür ve Türkçede deyime dönüşmüştür: "göle maya çalmak", "maya tutmak", "Ya tutarsa!", "Parayı veren düdüğü çalar", "Ye kürküm ye", "Kazan doğurdu". Kelimesi değiştirilmez, eşanlamlısı konmaz.
+3. **Anlatım kipi duyulan geçmiştir (-miş).** "gitmiş, oturmuş, sormuş, demiş". Fıkra ve masal sesini -miş taşır; -di ile anlatılan fıkra haber gibi okunur. Konuşmalar "…, demiş" ile kapanır.
+4. **Açılış formülleri:**
+   - fıkrada "Hoca bir gün…", "Günlerden bir gün…";
+   - masalda "Evvel zaman içinde, kalbur saman içinde…" ya da "Bir varmış, bir yokmuş…".
+   - Masal "…onlar ermiş muradına" gibi kapanış formülüyle biter.
+5. **Halkın ağzı:** şaşkınlık ve itirazın yerleşik ünlemleri kullanılır: "İlâhi Hoca!", "Amma yaptın Hoca!", "Hoca hiç istifini bozmadan…". Uydurma ünlem yok.
+6. **Fıkra kısadır, son söz vurucudur.** Açıklama, ders cümlesi, son sözden sonra tek kelime yok. Gülme ya da düşündürme son repliğe bırakılır.
+7. **İngilizceye aktarımda** Türkçe kalıbın anlamı korunur, kelimesi değil. "Maya tutmak" → "turn into yogurt" ya da "work"; "Ya tutarsa!" → "But what if it works?" Türkçe metin her zaman yerleşik Türkçe sürümden yazılır, İngilizceden geri çevrilmez.
+
+**Kendini sınama sorusu:** "Bunu Akşehirli bir dede anlatsa bu kelimeyi kullanır mıydı?"
+
 ## Güncelleme günlüğü
 - 2026-10-23: El kitabı oluşturuldu.
 - 2026-10-24: Çay düzeltmesi yeniden değerlendirildi; son hali 'bir bardak çay koyarım. Masaya bırakırım.' ('doldurmak' su için daha doğal; 'koymak' tekrarı 'bırakmak' ile çözüldü).
@@ -117,3 +139,4 @@ Ekranda ve açıklamada görünen her Türkçe cümlenin doğal, doğru ve kült
 - "waved back" = "ben de el salladım" (sadık ve doğal); "el sallayarak karşılık verdim" çeviri kokuyor. "Beats me" = "Bilmem ki." (konuşma dili notuyla).
 - Akış dışı açıklamalarda yazım: 7 Kas "#ingilzicekitap". Öneri düzeyinde bildirildi.
 - 2026-11-10: Haftalık not eklendi.
+- 2026-12-11: Türk halk anlatısı (fıkra ve masal) eğitimi eklendi; "Ya Tutarsa" fıkrası yeniden yazıldı.
