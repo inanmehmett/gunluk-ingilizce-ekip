@@ -38,3 +38,18 @@ if __name__=='__main__':
     for dosya,reel,kel,en,tr,anlam,degil,sik in SET:
         kare('Bugünkü reelden',kel,en,'Ne demek?',f'{OUT}/{dosya}.png')
     print(len(SET),'kare')
+
+# Cevap karesi (yalnız istenince; Mehmet 11 Ara 19:41, "change" için). kullanım: python3 -c "import uret; uret.cevap(...)"
+def cevap(kelime,cumle,anlam,tr,degil,yol):
+    im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
+    d.text((W/2,398),up('Cevap'),font=font(36,500),fill=LAB,anchor='ms')
+    f=fit(d,kelime,210,900,860); tw=d.textlength(kelime,font=f)
+    d.rectangle((W/2-tw/2-32,629,W/2+tw/2+32,701),fill=PEACH); d.text((W/2,688),kelime,font=f,fill=INK,anchor='ms')
+    y=822
+    for s in cumle.split('|'):
+        f=fit(d,s,50,400,900); d.text((W/2,y),s,font=f,fill=INK,anchor='ms'); y+=68
+    f=fit(d,'= '+anlam,72,800,900); d.text((W/2,y+84),'= '+anlam,font=f,fill=INK,anchor='ms'); y+=84+96
+    for s in tr.split('|'):
+        f=fit(d,s,44,400,900); d.text((W/2,y),s,font=f,fill=LAB,anchor='ms'); y+=60
+    f=fit(d,degil,40,500,900); d.text((W/2,y+50),degil,font=f,fill=LAB,anchor='ms')
+    im.save(yol)
