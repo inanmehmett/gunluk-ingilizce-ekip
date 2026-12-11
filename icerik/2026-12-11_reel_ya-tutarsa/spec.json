@@ -5,17 +5,17 @@
   "with a bowl of yogurt starter.",
   "He put a spoonful into the water.",
   "A man asked, “What are you doing?”",
-  "“I’m adding starter to the lake.”",
+  "“I’m adding it to the lake.”",
   "“A lake can’t turn into yogurt!”",
   "“I know. But what if it works?”"
  ],
  "kelime": {
   "satir": 2,
-  "yazi": "starter",
-  "anlam": "maya",
+  "yazi": "yogurt starter",
+  "anlam": "yoğurt mayası",
   "tur": "isim",
-  "dokunma": 7.8,
-  "bitis": 11.3
+  "dokunma": 7.3,
+  "bitis": 10.8
  },
  "sure": 15.0,
  "yavas": 0.67,

@@ -4,9 +4,9 @@ Kadro: dış kaynak + gerçek kişi göndermesi → tam kadro, iki tur.
 
 **Kanca (ekran):** ‘Mayaling’ değil. Doğrusu ne?
 - Kanca C ("Cem Yılmaz 'mayaling' demişti. Peki doğrusu ne?") kutuya sığmadı (1013 px, sınır 747). Ad, açıklamanın ilk satırına taşındı; ekranda "mayaling" kelimesi hatırlatıyor.
-**Metin (A2, 7 satır, 41 kelime):** `spec.json`. Balon: starter = maya (12. kelime, 7,8–11,3 sn). Video 15 sn.
+**Metin (A2, 7 satır, 41 kelime):** `spec.json`. Balon: **yogurt starter = yoğurt mayası** (11. kelime, 7,3–10,8 sn). Video 15 sn.
 - Fıkra sırası korunarak "yogurt starter" 2. satıra alındı: 15 sn kuralında balon ilk 18 kelimede olmalı (eski sürümde 31. kelimeydi).
-**Açıklama:** `aciklama.txt`. İlk satır Cem Yılmaz göndermesi + soru; sonra uygulama satırı; Türkçesi (Tomris, yerleşik fıkra sözüyle); 6 "mayalamak" kalıbı; metindeki 4 kalıp.
+**Açıklama:** `aciklama.txt`. İlk satır Cem Yılmaz göndermesi + soru; sonra uygulama satırı; Türkçesi (Tomris, yerleşik fıkra sözüyle); 5 "mayalamak" kalıbı; metindeki 4 kalıp.
 **Klip:** göl kıyısı, gündüz. 1. tercih IMG_6152–6156 ya da 6159 (göl kıyısı, kayıklar; hiç kullanılmadı). Yedek IMG_9143 (göl, kayık). IMG_6393 10 Ara'da kullanıldı, olmaz. Kutu karenin %25'i.
 
 ## Turlar
@@ -22,3 +22,10 @@ Kadro: dış kaynak + gerçek kişi göndermesi → tam kadro, iki tur.
 
 ## 48 saat sonrası (Nate)
 erişim · takipçi olmayan % · takip/1000 · paylaşım/1000 · kaydetme/1000 · 3 sn geçme · bio tıklaması
+
+## Tur 3, çeviri itirazı (Mehmet 11 Ara 17:06: "starter'ı maya olarak mı çevirdin? Tartışma konusu olmasın")
+- Sorun: tek başına "starter" çok anlamlı (meze/ilk yemek, başlangıç, marş motoru, ilk 11 oyuncusu). Öğretmen "starter = maya değil" diye itiraz edebilir.
+- Sözlük: Collins ve dictionary.com "starter"ın bir anlamını "peynir ya da yoğurt yapımında mayalanmayı başlatan bakteri kültürü" diye veriyor; Kanada OQLF ve ABD USDA NALT terim listelerinde "yogurt starter" = yoğurt kültürü/mayası. Yani anlam doğru ama yalnız "yogurt starter" öbeğinde tartışmasız.
+- Karar: balon öbeğe taşındı (**yogurt starter = yoğurt mayası**); 5. satırdaki çıplak "starter" kaldırıldı ("I'm adding it to the lake."); açıklamada çok anlamlılık tek cümleyle söylendi. "culture the milk" satırı çıkarıldı (peynircilik terimi, günlük dilde tartışmalı). 
+- Kaynaklar: https://www.dictionary.com/browse/starter · https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8359793/culture-de-yogourt · https://lod.nal.usda.gov/nalt/en/page/30710
+- David ✅ · Tomris ✅ · Charlie ✅
