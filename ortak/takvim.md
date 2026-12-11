@@ -343,6 +343,8 @@ Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanm�
 ### 11 Ara 19:16 (Mehmet, canlı)
 - Dört tabak v2 reddedildi ("konu basit, duygu yok"); Babam 2 yeni yön ve Nasreddin Hoca denemeleri onaylanmadı.
 - **Dolmuş** üretildi (esprili, IMG_1398), bu akşam için. `icerik/2026-12-11_reel_dolmus/PAKET.md`
+- **Cuma Sözlüğü** carousel'i (CS01, sözlük maddesi biçimi, ilk deneme): Metricool'da Cum 11 Ara 21:12, Instagram, otomatik yayın (id 464291022). `icerik/2026-12-11_carousel_cuma-sozlugu/PAKET.md`
+- Dolmuş hikâye seti: change, get on, stranger soruları + uygulama karesi (kelimeler kök hâlde; cevaplar reel açıklamasında).
 - 10 Ara: beş eski reel TikTok'a, ikisi Shorts'a Buffer bağlantısıyla gönderildi; hepsi sessiz çıktı (dosyalarda müzik yok). Müzik kararı açık.
 - 10 Ara 01:15: **Son misafir** üretildi (Mehmet'in metni, kurtulma duygusu), öneri Cmt 12. Ekibin üç duygu-seti taslağı reddedildi (formül kopyası). `icerik/2026-12-12_reel_son-misafir/PAKET.md`
 | IMG_3192 (akşam, pencereden sokak) | 10 Ara (üretildi) | Son misafir |
