@@ -20,6 +20,7 @@ def kare(etiket,kelime,cumle,alt,yol):
         f=fit(d,s,50,400,900); d.text((W/2,y),s,font=f,fill=INK,anchor='ms'); y+=68
     f=fit(d,alt,64,800,900); d.text((W/2,y+78),alt,font=f,fill=INK,anchor='ms')
     im.save(yol)
+# Kelimeler kök hâlde yazılır (get on, stranger); cümle reeldeki gibi kalır (Mehmet 11 Ara 19:45).
 # (dosya, reel, kelime, İngilizce cümle, Türkçe cümle, anlam, "… değil" notu, test şıkları)
 SET=[
  ('01_told','I’m fine, thank you','told','“Then he really told me.”','“Sonra gerçekten anlattı.”','anlattı','“söyledi” değil','söyledi / anlattı'),
@@ -33,8 +34,8 @@ SET=[
  ('09_quick','Annemin tek sorusu','quick','“Okay, just one quick question.”','“Tamam, sadece kısa bir soru.”','kısa','“hızlı” değil','hızlı / kısa'),
  ('10_glasses','İki Bardak Çay','glasses','“Two glasses this time.”','“Bu sefer iki bardak.”','bardak','“gözlük” değil','gözlük / bardak'),
  ('11_change','Dolmuş','change','“I gave my money… |My change came back.”','“Paramı verdim… |Para üstüm geri geldi.”','para üstü','“değiştirmek” değil','değiştirmek / para üstü'),
- ('12_got-on','Dolmuş','got on','“I got on the minibus.”','“Dolmuşa bindim.”','bindim','“aldım” değil','aldım / bindim'),
- ('13_strangers','Dolmuş','strangers','“Four strangers. Zero words.”','“Dört yabancı. Sıfır kelime.”','tanımadığım insanlar','“garip insanlar” değil','garip insanlar / tanımadığım insanlar'),
+ ('12_get-on','Dolmuş','get on','“I got on the minibus.”','“Dolmuşa bindim.”','binmek','“almak” değil','almak / binmek'),
+ ('13_stranger','Dolmuş','stranger','“Four strangers. Zero words.”','“Dört yabancı. Sıfır kelime.”','tanımadığın kişi','“garip kişi” değil','garip kişi / tanımadığın kişi'),
 ]
 if __name__=='__main__':
     for dosya,reel,kel,en,tr,anlam,degil,sik in SET:
