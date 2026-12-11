@@ -1,0 +1,27 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "I got on the minibus.",
+  "I gave my money",
+  "to the man in front of me.",
+  "He gave it to a woman.",
+  "She gave it to the driver.",
+  "My change came back",
+  "the same way.",
+  "Four strangers. Zero words.",
+  "Best team I ever worked with."
+ ],
+ "kelime": {
+  "satir": 1,
+  "yazi": "minibus",
+  "anlam": "dolmuş",
+  "tur": "isim",
+  "dokunma": 4.1,
+  "bitis": 7.6
+ },
+ "sure": 15.0,
+ "yavas": 0.64,
+ "baslangic": 0,
+ "yeni_kelime_aciklamada": "strangers",
+ "okuma_hizi": 120.0
+}

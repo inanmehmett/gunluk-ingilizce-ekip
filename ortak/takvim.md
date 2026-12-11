@@ -338,6 +338,12 @@ Devam ölçütü (48 sa): erişim ≥ 50.000 ve 3 sn geçme ≤ %55. Yayınlanm�
 - Duygu seti (kazanan her duygudan bir reel): `icerik/2026-12-10_duygu-seti/PAKET.md`; 3 yeni metin onay bekliyor.
 - Satış reeli "Her gün 1 sayfa": paylaşılmaz (metin Aralık başına göre; yazı grubu aşağıda, Mehmet 9 Ara).
 | IMG_1409 (gece araç içinden köprü) | 10 Ara (üretildi) | Dört tabak v2 |
+| IMG_1398 (yağmurda araç içinden köprü) | 11 Ara (üretildi) | Dolmuş |
+
+### 11 Ara 19:16 (Mehmet, canlı)
+- Dört tabak v2 reddedildi ("konu basit, duygu yok"); Babam 2 yeni yön ve Nasreddin Hoca denemeleri onaylanmadı.
+- **Dolmuş** üretildi (esprili, IMG_1398), bu akşam için. `icerik/2026-12-11_reel_dolmus/PAKET.md`
+- 10 Ara: beş eski reel TikTok'a, ikisi Shorts'a Buffer bağlantısıyla gönderildi; hepsi sessiz çıktı (dosyalarda müzik yok). Müzik kararı açık.
 - 10 Ara 01:15: **Son misafir** üretildi (Mehmet'in metni, kurtulma duygusu), öneri Cmt 12. Ekibin üç duygu-seti taslağı reddedildi (formül kopyası). `icerik/2026-12-12_reel_son-misafir/PAKET.md`
 | IMG_3192 (akşam, pencereden sokak) | 10 Ara (üretildi) | Son misafir |
 
