@@ -1,6 +1,6 @@
 # Ya Tutarsa: Nasreddin Hoca fıkrası, paragraf reel metni (11 Ara 2026)
 
-**Durum:** metin; Tomris eğitim sonrası yeniden yazdı. Klip ve render onaydan sonra.
+**Durum:** üretimde (11 Ara, Mehmet "üretsinler"). Paket: `PAKET.md`, `spec.json`, `aciklama.txt`. ⏳ render: klip bekleniyor.
 **Kaynak çekirdek:** Akşehir Belediyesi derlemesi ve turkedebiyati.org metni.
 - "Ne yapıyorsun Hoca?"
 - "Göle maya çalıyorum."

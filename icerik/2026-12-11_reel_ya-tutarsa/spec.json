@@ -1,0 +1,24 @@
+{
+ "hook": "‘Mayaling’ değil. Doğrusu ne?",
+ "satirlar": [
+  "Nasreddin Hoca went to the lake",
+  "with a bowl of yogurt starter.",
+  "He put a spoonful into the water.",
+  "A man asked, “What are you doing?”",
+  "“I’m adding starter to the lake.”",
+  "“A lake can’t turn into yogurt!”",
+  "“I know. But what if it works?”"
+ ],
+ "kelime": {
+  "satir": 2,
+  "yazi": "starter",
+  "anlam": "maya",
+  "tur": "isim",
+  "dokunma": 7.8,
+  "bitis": 11.3
+ },
+ "sure": 15.0,
+ "yavas": 0.67,
+ "baslangic": 0,
+ "okuma_hizi": 120.0
+}

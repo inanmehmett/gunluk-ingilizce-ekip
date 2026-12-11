@@ -369,3 +369,8 @@ TikTok açıklaması "link profilde"; YouTube açıklamasının ilk satırı `ge
 | Sal 15 | 19:30 | İki Bardak Çay | ✅ | ✅ |
 | Çar 16 | 13:00 | Reklam v1 | ✅ | ✅ |
 Ölçüm 4–6 hafta: `kaynak=youtube` ve `kaynak=tiktok` tıklamaları (admin panel) + platform izlenmeleri.
+
+### 11 Ara 17:05 (Mehmet: "ig ekibine bildir, üretsinler")
+| Gün | Saat | Tür | İçerik | Durum |
+|---|---|---|---|---|
+| ilk boş akşam (Mehmet) | 19:30 | Reel | Paragraf "Ya Tutarsa" (Nasreddin Hoca, mayalamak; Cem Yılmaz göndermesi açıklamada) · `icerik/2026-12-11_reel_ya-tutarsa/PAKET.md` | ✅ metin + spec + açıklama · ⏳ render (klip: IMG_6152–6156/6159 ya da IMG_9143) |
