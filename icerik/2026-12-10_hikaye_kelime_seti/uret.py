@@ -32,7 +32,7 @@ SET=[
  ('08_right','İlk kar','right','“They were right.”','“Haklılardı.”','haklı','“sağ” değil','sağdaydılar / haklıydılar'),
  ('09_quick','Annemin tek sorusu','quick','“Okay, just one quick question.”','“Tamam, sadece kısa bir soru.”','kısa','“hızlı” değil','hızlı / kısa'),
  ('10_glasses','İki Bardak Çay','glasses','“Two glasses this time.”','“Bu sefer iki bardak.”','bardak','“gözlük” değil','gözlük / bardak'),
- ('11_change','Dolmuş','change','“I gave my money… |My change came back.”','“Paramı verdim… |Para üstüm geri geldi.”','para üstü','“değişim” değil','değişim / para üstü'),
+ ('11_change','Dolmuş','change','“I gave my money… |My change came back.”','“Paramı verdim… |Para üstüm geri geldi.”','para üstü','“bilet” değil','biletim / para üstüm'),
 ]
 if __name__=='__main__':
     for dosya,reel,kel,en,tr,anlam,degil,sik in SET:
