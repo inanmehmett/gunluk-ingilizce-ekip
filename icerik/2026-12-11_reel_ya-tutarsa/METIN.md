@@ -51,3 +51,12 @@ The man laughed. "A whole lake will never turn into yogurt!"
 6. **ferment:** mayalanmak, fermente olmak (genel)
 
 **Not:** İngilizcede "mayalamak"ın tek kelimelik bire bir karşılığı yok; neyin mayalandığına göre değişir. Reelin vaadi bu.
+
+## Kaynak bulundu (11 Ara 16:58): Cem Yılmaz adı ve "mayaling" kullanılabilir
+- Cem Yılmaz bu fıkrayı Acun Ilıcalı'nın "Var mısın Yok musun?" programında İngilizce anlattı. Yarışmacı İngilizce konuştuğu için espirileri anlamadığını söyleyince anlatmış (Şubat 2009).
+- **Kaynaklar:**
+  - https://www.tankado.com/varmisin-yokmusun-cem-yilmaz-cmylmz-hoca-is-mayaling-the-lake/ ("Hoca is mayaling the lake")
+  - https://www.uludagsozluk.com/k/mayalaying/
+- Mehmet: telifli bir şey değil. Ekranda tek bir kelime ("mayaling") ve isim geçiyor; görüntü ya da ses kullanılmıyor.
+- **Karar:** Cem Yılmaz'ın adıyla kanca serbest. Açıklamada tek satır gönderme ve kaynak gerekirse yorumda verilir.
+- **Kanca C (Mr. Feast):** "Cem Yılmaz 'mayaling' demişti. Peki doğrusu ne?"
