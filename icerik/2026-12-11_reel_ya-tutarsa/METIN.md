@@ -32,3 +32,22 @@ The man laughed. "A whole lake will never turn into yogurt!"
 - **David:** "yogurt starter" A2 üstü. Balon kelimesi bu, kabul.
 - **"turn into yogurt"**, "maya tutmak"ın anlamını taşıyor. "Make yogurt" daha düz ama "lake makes yogurt" garip. Kabul: "turn into".
 - **Tomris:** Türkçe çevirideki "koskoca göl maya tutar mı hiç?" İngilizce satırın birebir karşılığı değil. Bilerek böyle: Türkçe çeviri fıkranın yerleşik sözüyle verilir (eğitim kuralı 7).
+
+## Yön değişikliği (Mehmet, 11 Ara 16:51): reelin öğrettiği şey "mayalamak"
+"Anlamdan ziyade mayalamak neyse onu öğretelim. Yoğurt mayalamak gibi. Bu hikâyeyi yıllar önce Cem Yılmaz İngilizce anlatmıştı ve 'I am mayaling the lake' demişti. Herkes onu hatırlar ama hâlâ yoğurt mayalamak ne demek bilmez."
+
+**Kanca adayları (Mr. Feast, Tomris):**
+- A: "Yoğurt mayalamak İngilizcede ne demek?"
+- B: "Hepimiz 'mayaling' dedik. Doğrusu ne?" (Cem Yılmaz'ın adı geçmez; hatırlayan kendisi hatırlar.)
+
+**Gerçek kişi kuralı (Charlie):** Cem Yılmaz'ın sözü kaynak linki olmadan alıntılanmaz (Katman 1). "I am mayaling the lake" repliğinin kaydı internette bulunamadı. Adı ve repliği ekranda ya da açıklamada yazılmaz. B kancası göndermeyi isimsiz yapıyor; hatıra izleyicide.
+
+**Açıklamada öğretilecek kalıplar (David):**
+1. **yogurt starter:** maya (yoğurt için)
+2. **add the starter to warm milk:** ılık sütü mayalamak, günlük dil
+3. **culture milk:** sütü mayalamak, tarif dili
+4. **The yogurt set. / didn't set:** yoğurt tuttu / tutmadı (maya tutmak)
+5. **yeast:** hamur mayası; **The dough rose.** Hamur kabardı, maya tuttu.
+6. **ferment:** mayalanmak, fermente olmak (genel)
+
+**Not:** İngilizcede "mayalamak"ın tek kelimelik bire bir karşılığı yok; neyin mayalandığına göre değişir. Reelin vaadi bu.
