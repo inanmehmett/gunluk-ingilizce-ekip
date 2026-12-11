@@ -29,3 +29,9 @@ erişim · takipçi olmayan % · takip/1000 · paylaşım/1000 · kaydetme/1000 
 - Karar: balon öbeğe taşındı (**yogurt starter = yoğurt mayası**); 5. satırdaki çıplak "starter" kaldırıldı ("I'm adding it to the lake."); açıklamada çok anlamlılık tek cümleyle söylendi. "culture the milk" satırı çıkarıldı (peynircilik terimi, günlük dilde tartışmalı). 
 - Kaynaklar: https://www.dictionary.com/browse/starter · https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8359793/culture-de-yogourt · https://lod.nal.usda.gov/nalt/en/page/30710
 - David ✅ · Tomris ✅ · Charlie ✅
+
+## Tur 4 (Mehmet 11 Ara 17:55: balon spoonful'a mı? "adding it" yerine mayalamaya en uygun ifade?)
+- 5–6. satır: "I'm adding it to the lake." → **"I'm making yogurt," said Hoca. / "Out of a whole lake?"** İngilizcede yoğurt mayalamanın günlük karşılığı "make yogurt" (I made yogurt at home). "culture / inoculate" teknik; "add starter" yapılan işi anlatır, mayalamayı değil. Espri aynı: yoğurt yapıyor, göl koca göl.
+- Balon: **yogurt starter'da kalır.** Kanca "Mayaling değil, doğrusu ne?" diye soruyor; cevabın ekrandaki tek vurgusu bu. spoonful kancayla ilgisiz, balonu ona vermek vaadi boş bırakır. 15 sn kuralında balon ilk 18 kelimede olmalı, 5. satır (≈27. kelime) olamaz; "make yogurt" metinde açık, açıklamada 2. madde.
+- Açıklama: "make yogurt = yoğurt mayalamak" eklendi; "turn into" yerine "out of".
+- David ✅ · Tomris ✅ · Mr. Feast ✅
