@@ -33,6 +33,8 @@ SET=[
  ('09_quick','Annemin tek sorusu','quick','“Okay, just one quick question.”','“Tamam, sadece kısa bir soru.”','kısa','“hızlı” değil','hızlı / kısa'),
  ('10_glasses','İki Bardak Çay','glasses','“Two glasses this time.”','“Bu sefer iki bardak.”','bardak','“gözlük” değil','gözlük / bardak'),
  ('11_change','Dolmuş','change','“I gave my money… |My change came back.”','“Paramı verdim… |Para üstüm geri geldi.”','para üstü','“değiştirmek” değil','değiştirmek / para üstü'),
+ ('12_got-on','Dolmuş','got on','“I got on the minibus.”','“Dolmuşa bindim.”','bindim','“aldım” değil','aldım / bindim'),
+ ('13_strangers','Dolmuş','strangers','“Four strangers. Zero words.”','“Dört yabancı. Sıfır kelime.”','tanımadığım insanlar','“garip insanlar” değil','garip insanlar / tanımadığım insanlar'),
 ]
 if __name__=='__main__':
     for dosya,reel,kel,en,tr,anlam,degil,sik in SET:
@@ -52,4 +54,21 @@ def cevap(kelime,cumle,anlam,tr,degil,yol):
     for s in tr.split('|'):
         f=fit(d,s,44,400,900); d.text((W/2,y),s,font=f,fill=LAB,anchor='ms'); y+=60
     f=fit(d,degil,40,500,900); d.text((W/2,y+50),degil,font=f,fill=LAB,anchor='ms')
+    im.save(yol)
+
+# Set kapanışı (Mehmet 11 Ara 19:43): cevap karesi yerine, cevapları reele ve uygulamaya yönlendiren son kare. Bağlantı çıkartması altta boş alana.
+def kapanis(yol,baslik='Cevaplar?',satirlar='Üçü de bu akşamki reelin|açıklamasında.',vurgu='Böyle 450 metin|Daily English’te',alt='Kelimeye dokun, anlamını gör.|Ücretsiz başla.'):
+    im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
+    d.text((W/2,398),up('Bugünkü reelden'),font=font(36,500),fill=LAB,anchor='ms')
+    f=fit(d,baslik,170,900,860); tw=d.textlength(baslik,font=f)
+    d.rectangle((W/2-tw/2-32,629,W/2+tw/2+32,701),fill=PEACH); d.text((W/2,688),baslik,font=f,fill=INK,anchor='ms')
+    y=822
+    for s in satirlar.split('|'):
+        f=fit(d,s,50,400,900); d.text((W/2,y),s,font=f,fill=INK,anchor='ms'); y+=68
+    y+=78
+    for s in vurgu.split('|'):
+        f=fit(d,s,64,800,900); d.text((W/2,y),s,font=f,fill=INK,anchor='ms'); y+=84
+    y+=30
+    for s in alt.split('|'):
+        f=fit(d,s,44,400,900); d.text((W/2,y),s,font=f,fill=LAB,anchor='ms'); y+=60
     im.save(yol)
