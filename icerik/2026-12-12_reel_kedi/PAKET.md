@@ -10,6 +10,7 @@ Dosya: `04_Yayina-Hazir/1_SIRADAKI/2026-12-12_reel_kedi.mp4` + `_aciklama.txt`.
 - "No cat in this house" doğal gelmedi. Mehmet: "metni seviyeye uydurma, doğal İngilizce yaz, ardından seviye neyse onu söyle"; baba Türk babası gibi "Bu eve kedi giremez" desin → "No cat is coming into this house."
 - on his chair → in his armchair; cooking → boiling (haşlamak). Seviye: A2. Metin 40 kelime.
 - Klip düzeltmesi (22:26): IMG_0861'de 3–4. saniyede sol altta bir el kareye giriyor; 1,25× büyütme + sağ-üst kırpma (scale 1350:2400, crop 1080:1920:270:60) ile çıkarıldı. Son dosya 13,7 MB. Bu klip yeniden kullanılırsa aynı kırpma gerekir.
+- Klip değişti (Mehmet 22:30: "başka video kullan"): **IMG_6390** (ağaçlı bahçe yolu, beyaz çit; insan yok; ilk kullanım), `_uret2.py` renk ayarı, yavaş 0,64, 15 sn; crf 24 ile 25,5 MB. IMG_0861 bu reelde kullanılmadı.
 
 ## Yedek adaylar (onaylanmadı, üretilmedi)
 - **Üç poşet:** I went to my mom's for an hour. / I left with three bags. / Soup. Stuffed peppers. A jar of jam. / "You look thin," she said. / I am not thin. / At home, I opened my fridge. / Now it looks like hers.

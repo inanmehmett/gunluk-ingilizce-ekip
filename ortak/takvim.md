@@ -387,5 +387,5 @@ TikTok açıklaması "link profilde"; YouTube açıklamasının ilk satırı `ge
 ### 12 Ara 22:12 (Mehmet: "hiçbir kurala takılmadan içerik üretelim")
 - **Kedi** (SERBEST, paragraf, balonsuz) üretildi; yayın günü Mehmet'te. `icerik/2026-12-12_reel_kedi/PAKET.md`
 - Buffer: 12 Ara 13:00 Reklam v2 TikTok + Shorts'ta sessiz yayınlandı; 19:30 Son misafir, 15 Ara İki Bardak Çay, 16 Ara Reklam v1 planlıydı (müzik kararı hâlâ açık).
-| IMG_0861 (bahçe, çit, ampul teli) | 12 Ara (üretildi) | Kedi |
+| IMG_6390 (ağaçlı bahçe yolu, beyaz çit) | 12 Ara (üretildi) | Kedi (IMG_0861 denendi, Mehmet değiştirtti; yayınlanmadı) |
 
