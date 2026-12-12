@@ -383,3 +383,9 @@ TikTok açıklaması "link profilde"; YouTube açıklamasının ilk satırı `ge
 | Gün | Saat | Tür | İçerik | Durum |
 |---|---|---|---|---|
 | ilk boş akşam (Mehmet) | 19:30 | Reel | Paragraf "Ya Tutarsa" (Nasreddin Hoca, mayalamak; Cem Yılmaz göndermesi açıklamada) · `icerik/2026-12-11_reel_ya-tutarsa/PAKET.md` | ✅ metin + spec + açıklama · ⏳ render (klip: IMG_6152–6156/6159 ya da IMG_9143) |
+
+### 12 Ara 22:12 (Mehmet: "hiçbir kurala takılmadan içerik üretelim")
+- **Kedi** (SERBEST, paragraf, balonsuz) üretildi; yayın günü Mehmet'te. `icerik/2026-12-12_reel_kedi/PAKET.md`
+- Buffer: 12 Ara 13:00 Reklam v2 TikTok + Shorts'ta sessiz yayınlandı; 19:30 Son misafir, 15 Ara İki Bardak Çay, 16 Ara Reklam v1 planlıydı (müzik kararı hâlâ açık).
+| IMG_0861 (bahçe, çit, ampul teli) | 12 Ara (üretildi) | Kedi |
+

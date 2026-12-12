@@ -1,0 +1,14 @@
+SERBEST
+# Reel · Paragraf "Kedi" · ✅ üretildi (12 Ara 22:12)
+Mehmet 12 Ara 16:42: "Reel hazırlayalım. Hiçbir kurala takılmadan içerik üretelim." Üç aday sunuldu (Kedi, Üç poşet, Meşgul; öneri Kedi); 21:58: "tamam yap" → önerilen Kedi üretildi. Kullanılmayan iki aday aşağıda.
+Metin 37 kelime, 8 satır, balonsuz: `spec.json`. Duygu: tanıdık insan (istemem deyip en çok seven baba).
+Klip: IMG_0861 (bahçe, çit, ampul teli; ilk kullanım; sağda uzakta oturanlar görünüyor), yavaş 0,64, 15 sn, 15,5 MB. Render Mac'te (`_uret2.py`; device_bash çalıştı).
+Onay: ekip turu yapılmadı (Mehmet'in isteği); kanca ve klip Mehmet'in izlemesine bırakıldı.
+Dosya: `04_Yayina-Hazir/1_SIRADAKI/2026-12-12_reel_kedi.mp4` + `_aciklama.txt`.
+
+## Yedek adaylar (onaylanmadı, üretilmedi)
+- **Üç poşet:** I went to my mom's for an hour. / I left with three bags. / Soup. Stuffed peppers. A jar of jam. / "You look thin," she said. / I am not thin. / At home, I opened my fridge. / Now it looks like hers.
+- **Meşgul:** I told everyone I was busy on Saturday. / I wasn't. / I stayed in my pyjamas. / I made tea and watched the rain. / Nobody needed anything. / On Monday they asked, "How was your weekend?" / "Very busy," I said.
+
+## 48 saat sonrası (Nate)
+erişim · takipçi olmayan % · takip/1000 · paylaşım/1000 · kaydetme/1000 · 3 sn geçme · bio tıklaması

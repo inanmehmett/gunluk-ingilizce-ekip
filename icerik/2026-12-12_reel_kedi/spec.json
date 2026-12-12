@@ -1,0 +1,17 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "“No cat in this house,”",
+  "my dad said.",
+  "That was in March.",
+  "Now the cat sleeps on his chair.",
+  "He sits on the floor.",
+  "Yesterday he was cooking chicken.",
+  "“It’s not for the cat,” he said.",
+  "Nobody asked."
+ ],
+ "sure": 15.0,
+ "yavas": 0.64,
+ "baslangic": 0,
+ "okuma_hizi": 120.0
+}
