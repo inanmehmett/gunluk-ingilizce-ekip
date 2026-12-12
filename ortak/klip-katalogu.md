@@ -37,7 +37,7 @@ Yemek/sofra, kafe, mutfak, ev içi, telefon ekranı, mesajlaşma, ofis, otobüs/
 | IMG_3437 | Açık renk taş zemin | (zayıf) | |
 | IMG_6066 | Otel lobisi, büyük yılbaşı ağacı, ışıklar | yılbaşı, kutlama | Yalnız Aralık sonu |
 | IMG_6067 | Otel lobisi, kurabiye ev, hediye paketleri, Noel Baba figürü | yılbaşı | Yalnız Aralık sonu; HDR (tonemap gerekir) |
-| IMG_0861 | Çimen, çit, ağaç, ampul teli | bahçe, piknik | 12 Ara Kedi. Sağda uzakta oturan insanlar var |
+| IMG_0861 | Çimen, çit, ağaç, ampul teli | bahçe, piknik | 12 Ara Kedi. Sağda uzakta oturan insanlar var; 3–4. sn'de sol altta el giriyor → 1,25× büyütüp sağ-üst kırp |
 | IMG_1490 | Deniz kıyısı taş teras, sütunlar | tatil, otel | |
 | IMG_1545 | Bulutlu akşam göğü, lunapark ışıkları kenarda | akşam, eğlence | |
 
