@@ -6,6 +6,10 @@ Klip: IMG_0861 (bahçe, çit, ampul teli; ilk kullanım; sağda uzakta oturanlar
 Onay: ekip turu yapılmadı (Mehmet'in isteği); kanca ve klip Mehmet'in izlemesine bırakıldı.
 Dosya: `04_Yayina-Hazir/1_SIRADAKI/2026-12-12_reel_kedi.mp4` + `_aciklama.txt`.
 
+## Düzeltme (Mehmet 12 Ara 22:20, v2 üretildi 22:23)
+- "No cat in this house" doğal gelmedi. Mehmet: "metni seviyeye uydurma, doğal İngilizce yaz, ardından seviye neyse onu söyle"; baba Türk babası gibi "Bu eve kedi giremez" desin → "No cat is coming into this house."
+- on his chair → in his armchair; cooking → boiling (haşlamak). Seviye: A2. Metin 40 kelime.
+
 ## Yedek adaylar (onaylanmadı, üretilmedi)
 - **Üç poşet:** I went to my mom's for an hour. / I left with three bags. / Soup. Stuffed peppers. A jar of jam. / "You look thin," she said. / I am not thin. / At home, I opened my fridge. / Now it looks like hers.
 - **Meşgul:** I told everyone I was busy on Saturday. / I wasn't. / I stayed in my pyjamas. / I made tea and watched the rain. / Nobody needed anything. / On Monday they asked, "How was your weekend?" / "Very busy," I said.
