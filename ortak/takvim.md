@@ -389,3 +389,15 @@ TikTok açıklaması "link profilde"; YouTube açıklamasının ilk satırı `ge
 - Buffer: 12 Ara 13:00 Reklam v2 TikTok + Shorts'ta sessiz yayınlandı; 19:30 Son misafir, 15 Ara İki Bardak Çay, 16 Ara Reklam v1 planlıydı (müzik kararı hâlâ açık).
 | IMG_6390 (ağaçlı bahçe yolu, beyaz çit) | 12 Ara (üretildi) | Kedi (IMG_0861 denendi, Mehmet değiştirtti; yayınlanmadı) |
 
+## 14–21 Ara · yayın planı (Pazartesi raporu 14 Ara, `raporlar/2026-12-14.md`)
+Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her gün 10:00. Collab beklemede (Mehmet).
+| Gün | 10:00 Carousel | 19:30 Reel | Durum |
+|---|---|---|---|
+| Pzt 14 | TV01 ✅ Metricool | Mandalina (Ö2) | ⏳ render |
+| Sal 15 | AI01 ✅ Metricool | İki Bardak Çay (kar yağarsa İlk kar) | ✅ |
+| Çar 16 | Open the light ✅ Metricool | Ya Tutarsa | ⏳ render |
+| Per 17 | Sofrada ✅ Metricool | D1 "büyük yazı" | boş: metin yok |
+| Cum 18 | yes yerine ✅ Metricool | Babam: aile grubu (Ö1) | ⏳ klip + render |
+| Cmt 19 | Soru carousel'i 1 (yeni fikir) | Kedi | carousel ⏳ üretim |
+| Paz 20 | Ekim kuyruğu (20 Ara) | Hazırlık yılı (Ö3) | ⏳ hook kararı + render |
+| Pzt 21 | Soru carousel'i 2 (Ekim 21 Ara gönderisi 22'ye) | İlk kar (Ö4, kar yağmadıysa) | ⏳ |
