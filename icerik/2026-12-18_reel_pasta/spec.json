@@ -1,0 +1,26 @@
+{
+ "hook": "Sözlüksüz anlayabiliyor musun?",
+ "satirlar": [
+  "I baked a cake for the first time.",
+  "It was dry. A little burnt.",
+  "My husband ate one piece.",
+  "“Delicious,” he said.",
+  "Next day, half of it was gone.",
+  "Then the whole cake.",
+  "Today I found stomach pills in his bag.",
+  "A big box. Almost empty.",
+  "He still says “delicious.”"
+ ],
+ "kelime": {
+  "satir": 2,
+  "yazi": "burnt",
+  "anlam": "yanmış",
+  "tur": "sıfat",
+  "dokunma": 8.6,
+  "bitis": 12.1
+ },
+ "sure": 15.0,
+ "yavas": 0.82,
+ "baslangic": 0,
+ "okuma_hizi": 120.0
+}

@@ -405,3 +405,5 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 ### 18 Ara (Mehmet, canlı)
 - **Netflix / Kayınvalide** reeli üretildi (iki sayfa, 21,7 sn deneme; IMG_3174). `icerik/2026-12-18_reel_netflix/PAKET.md`
 | IMG_3174 (sokak, evler) | 18 Ara (üretildi) | Netflix / Kayınvalide |
+- **Pasta** reeli üretildi (tatlı şikâyet, IMG_1564 gün batımı, 15 sn). `icerik/2026-12-18_reel_pasta/PAKET.md`. Netflix reelini Mehmet kendisi önceden paylaşmıştı.
+| IMG_1564 (gün batımı, turuncu ufuk) | 18 Ara (üretildi) | Pasta |
