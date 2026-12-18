@@ -401,3 +401,7 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 | Cmt 19 | Soru carousel'i 1 (yeni fikir) | Kedi | carousel ⏳ üretim |
 | Paz 20 | Ekim kuyruğu (20 Ara) | Hazırlık yılı (Ö3) | ⏳ hook kararı + render |
 | Pzt 21 | Soru carousel'i 2 (Ekim 21 Ara gönderisi 22'ye) | İlk kar (Ö4, kar yağmadıysa) | ⏳ |
+
+### 18 Ara (Mehmet, canlı)
+- **Netflix / Kayınvalide** reeli üretildi (iki sayfa, 21,7 sn deneme; IMG_3174). `icerik/2026-12-18_reel_netflix/PAKET.md`
+| IMG_3174 (sokak, evler) | 18 Ara (üretildi) | Netflix / Kayınvalide |

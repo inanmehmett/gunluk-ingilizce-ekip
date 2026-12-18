@@ -1,0 +1,5 @@
+# Reel · Paragraf "Netflix / Kayınvalide" · ✅ üretildi (18 Ara)
+Kaynak fikir: @hrmncymhmt'nin X dizisi (17 Ara, 163,6 B görüntülenme). Mehmet 17 Ara: "bu metni İngilizce paylaşsak?" Bizim uzunluğa indirildi; Mehmet iki düzeltme yaptı ("güldük" ve "Kayınvalide yaptım" eklendi; "Next morning new name"). Açıklamada kaynak satırı var; ilk satır "Hikâyenin tamamı Daily English’te" (Mehmet). Metin uygulamaya eklenmeli, yoksa ilk satır boşa çıkar.
+Deneme: **iki sayfalık uzun reel** (61 kelime, 21,7 sn). Sayfa 1: 7 satır, 13,5 sn, balon "episode = bölüm" (9,1–12,6 sn). Sayfa 2: 6 satır, 8,2 sn. Sayfalar arası düz kesme (arka plan kesintisiz). 15 sn kuralına karşı ayrı ölçülür; tek sonuçla kural değişmez.
+Klip: IMG_3174 (Almanya, gün ışığında evler ve sokak; son kullanım 11 Kas), 0,55× yavaş. Renk: hafif sıcak, kontrast +6, doygunluk +8, gölgeler hafif açık, hafif keskinlik. Render bulut oturumunda.
+Dosya: `04_Yayina-Hazir/1_SIRADAKI/2026-12-18_netflix.mp4` + `_aciklama.txt`. Ses yok; müziği Mehmet Instagram'da ekler.
