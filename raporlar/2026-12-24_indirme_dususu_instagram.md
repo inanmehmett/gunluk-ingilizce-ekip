@@ -21,3 +21,7 @@ Deneme gibi duran, erişimi ~100 olan reeller ve 7 Ara'daki 1.110 erişimli tekr
 1. Planlı 5 kaydırmalının açıklamasına uygulama satırı eklensin.
 2. Sonraki reel, kısa aile/ilişki hikâyesi + son satırda dönüş kalıbında olsun (tutan iki reelin ortak yanı). Kelime listesi/dilbilgisi reelleri azaltılsın.
 3. Ölçü: reel ilk 3 sn geçme oranı ≤ %55 hedefi; haftalık iPhone ilk indirme.
+
+## Yapılan (24 Ara 15:43, Mehmet: "ekle.")
+Metricool'daki 5 planlı kaydırmalının (27, 28, 30 Ara; 3, 4 Oca, hepsi 10:00) açıklamasına hashtag'lerden önce şu satır eklendi: "Böyle cümleler hikâyelerin içinde daha kolay kalır: Daily English’te seviyene göre yüzlerce hikâye, link profilde 🧡". Tarih, saat, görseller değişmedi.
+**Sayı düzeltmesi:** açıklamalardaki "450 metin" yanlış; 24 Ara'da yayında 296 metin var. Bundan sonra "yüzlerce hikâye".
