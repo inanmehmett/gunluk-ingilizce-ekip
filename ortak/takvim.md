@@ -414,3 +414,20 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 - 24 Ara 17:11: aile setleri planlandı (Metricool, IG, 10:00, otomatik): Cmt 26 AN01 Annemin Sözlüğü · Sal 29 BB01 Babamın Sözlüğü · Cmt 2 Oca DN01 Dede-Nine Evi. Per 31 EY01. Boş kalan: Per 25 Ara, Cum 1 Oca. `icerik/2026-12-24_carousel_aile-setleri/PAKET.md`
 - 24 Ara 17:40 (Mehmet: reklam her gönderide olmasın): AN01/BB01/DN01 uygulama kartsız 8 karta indirildi, açıklamalardan uygulama satırı çıktı; 27, 30 Ara ve 3 Oca eski kuyruk açıklamalarından da çıktı. Uygulama bu dönemde yalnız 28 Ara (açıklama) ve 31 Ara EY01 (kart + açıklama). Carousel reposunda AN01/BB01/DN01 içindeki eski 09.jpg kullanılmıyor (silmek Mehmet onayına bağlı).
 - 24 Ara 17:48 (Mehmet: "yeni yıla İngilizceye başla diyerek 31 Aralık'a yapabiliriz"): EY01 7. kart "Bu yıl kendine verdiğin söz İngilizce olsun" / "This year, I'm starting to learn English.", 8. kart "Yeni yıla İngilizceyle başla"; açıklama son satırı aynı. Metricool id 484314646. 28 Ara açıklamasındaki uygulama satırı da çıktı (id 484314720): 26 Ara–3 Oca arasında uygulama yalnız 31 Ara'da.
+
+### 24 Ara 18:02 · carousel planı 25 Ara–14 Oca (Mehmet: aile setleri aralı, araya haftaya özgü konular)
+| Gün | Carousel |
+|---|---|
+| Cum 25 Ara | NL01 Noel Sözlüğü (yeni) |
+| Cmt 26 | AN01 Annemin Sözlüğü |
+| Paz 27 | eski kuyruk ("İş arkadaşına gönder") |
+| Pzt 28 | YS01 2026 Sözlüğü (yeni) |
+| Sal 29 | FR01 Film Replikleri (yeni) |
+| Çar 30 | eski kuyruk ("kiminle plan") |
+| Per 31 | EY01 Eski Yılbaşı (uygulama: "Yeni yıla İngilizceyle başla") |
+| Cum 1 Oca | YK01 Yeni Yıl Kararları (yeni) |
+| Cmt 2 | eski kuyruk "I can't get enough" (28 Ara'dan taşındı) |
+| Paz 3, Pzt 4 | eski kuyruk |
+| Per 7 | BB01 Babamın Sözlüğü (29 Ara'dan taşındı, id 484332543) |
+| Per 14 | DN01 Dede-Nine Evi (2 Oca'dan taşındı, id 484332285) |
+Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğer oturumun eklemesi).
