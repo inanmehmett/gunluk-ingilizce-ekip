@@ -407,3 +407,7 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 | IMG_3174 (sokak, evler) | 18 Ara (üretildi) | Netflix / Kayınvalide |
 - **Pasta** reeli üretildi (tatlı şikâyet, IMG_1564 gün batımı, 15 sn). `icerik/2026-12-18_reel_pasta/PAKET.md`. Netflix reelini Mehmet kendisi önceden paylaşmıştı.
 | IMG_1564 (gün batımı, turuncu ufuk) | 18 Ara (üretildi) | Pasta |
+
+### 24 Ara 17:08 (Mehmet: "güzelmiş, planlayalım")
+- **Eski Yılbaşı Sözlüğü** (EY01, krem v2, 9 kart, nostaljik ton, köprü madde + uygulama kartı): Metricool Per 31 Ara 10:00, IG, otomatik (id 484262471). Uygulama kartındaki "450 hikâye, sesli" → "yüzlerce hikâye" (296 metin düzeltmesi). `icerik/2026-12-24_carousel_eski-yilbasi/PAKET.md`
+- Boş carousel günleri: Per 25, Cmt 26, Pzt 29 Ara, Cum 1, Cmt 2 Oca. Aile temalı setler maddeleri onaya sunuldu.

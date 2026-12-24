@@ -95,6 +95,6 @@ if __name__=='__main__':
     N=len(SET)+3
     kapak(f'{OUT}/01.png','🎄','Eski Yılbaşı|Sözlüğü','Televizyonun karşısında geri sayım yapanlar için 6 kelime.')
     for i,r in enumerate(SET): madde(f'{OUT}/{i+2:02d}.png',E,i+2,N,*r)
-    uygulama(f'{OUT}/{N-1:02d}.png',E,N-1,N,'Günde bir hikâye',['Bilmediğin kelimeye dokun, anlamı hemen çıksın.','450 hikâye, seviyene göre, sesli: Daily English.'])
+    uygulama(f'{OUT}/{N-1:02d}.png',E,N-1,N,'Günde bir hikâye',['Bilmediğin kelimeye dokun, anlamı hemen çıksın.','Seviyene göre yüzlerce hikâye: Daily English.'])
     son(f'{OUT}/{N:02d}.png',E,'Senin eski|yılbaşın?',[(700,'En çok neyi özlüyorsun? Yorumlara yaz.'),(500,'Aynı geri sayımı yaptığın kişiye gönder.')])
     print(N,'kart')
