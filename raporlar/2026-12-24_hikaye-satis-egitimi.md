@@ -1,0 +1,27 @@
+# Eğitim · Instagram hikâyesiyle satış (24 Ara 2026)
+Mehmet: "Hikâyede öylesine paylaşmak istemiyorum uygulamayı, nasıl yapılır bu iş?"
+
+## Kaynaklardan öğrenilenler (24 Ara'da tarandı)
+- Hikâyeler keşif için değil, takipçi içindir. Sıralamayı izleme geçmişi, etkileşim geçmişi ve yakınlık belirler (Mosseri, "Instagram Ranking Explained", May 2023; 2025 video serisi: dokunma ve beğenme olasılığı). Yani hikâye satışı mevcut takipçiyle yapılır; her yanıt, anket oyu, quiz cevabı bir sonraki hikâyenin daha çok gösterilmesini sağlar.
+- Kare sayısı erişimi büyütür: Socialinsider'ın 161 bin marka hikâyesi çalışmasında erişim oranı 1 karede %6,3, 13 karede %37,8 (sonrası düşüyor). İzleyicilerin yaklaşık dörtte biri ilk karede çıkıyor; çıkışlar 9. kareye kadar azalıyor (nealschaffer.com özeti). → Kanca ilk karede, satış ortalarda/sonda.
+- Satış tek kare "indir" değil, sıralı anlatımdır: sorun → kanıt → teklif → bağlantı (Hotmart). Hemen satışa atlamamak, önce faydalı içerik vermek, itirazları önceden cevaplamak (Ecwid).
+- Dizi başına bir etkileşim çıkartması ve etkileşene geri dönmek (Hotmart). Ankette oy verenlerle birebir konuşarak satış yapan danışman örneği (ManyChat'te alıntı).
+- Bağlantı çıkartması herkese açık; çıkartma metni özelleştirilebilir ("Bugünkü hikâyeyi oku" gibi).
+
+## Bizim kurgumuz: "Kelime hikâyesi → uygulama" dizisi (8 kare, haftada 1–2 gün)
+Öteki günler hikâye yalnız değer verir (kelime seti, quiz); uygulama geçmez. Carousel'deki reklam sıklığı kuralıyla aynı ruh.
+| Kare | İş | İçerik |
+|---|---|---|
+| 1 | Kanca | Quiz çıkartması: "Bu kelime ne demek?" (mevcut kelime hikâyesi formatı, kök hâl) |
+| 2 | Ödül | Cevap + tek cümlelik bağlam |
+| 3 | Kanca 2 | İkinci quiz (aynı hikâyeden bir kelime daha) |
+| 4 | Ödül | Cevap |
+| 5 | Sorun | Anket: "Ezberlediğin kelime iki gün sonra uçuyor mu?" Evet / Hep 😅 |
+| 6 | Çözüm (gösterim) | Uygulama ekran kaydı: hikâyede kelimeye dokununca anlam çıkıyor. Anlatma, göster. Kelimeler 1. ve 3. karedekilerle aynı hikâyeden. |
+| 7 | Kanıt | Gerçek mağaza yorumu ekran görüntüsü (kamuya açık, isim kırpılmış). Uydurma yorum/rakam yok. |
+| 8 | Tek çağrı | Bağlantı çıkartması "Bu hikâyeyi oku" → App Store kampanya bağlantısı (ct=hikaye_TARIH) |
+Kurallar: ses ve yüz yok; indirim/sahte aciliyet yok; tek bağlantı; ankette "Evet" diyenlere toplu DM yok, yalnız yanıt yazanlara elle kısa cevap.
+Öne çıkan: "Uygulama" başlıklı kalıcı öne çıkan, bu dizinin en iyi 5 karesi.
+
+## Ölçüm (4 hafta, sonra karar)
+Hikâye istatistiği: 1. kare izleme, kare başı çıkış, bağlantı dokunuşu; App Store Connect'te kampanya (ct) başına sayfa görüntüleme ve indirme. Karşılaştırma: dizili günler vs. tek kare "öylesine" paylaşım geçmişi. Tek günden ders çıkarılmaz.
