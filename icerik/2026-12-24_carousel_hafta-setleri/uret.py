@@ -5,6 +5,14 @@ sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','
 from uret import kapak,madde,son
 from PIL import Image
 SETLER={
+'SB01':dict(etiket='Sabah Sözlüğü',kapak=('🥱','Sabah|Sözlüğü','Her sabah yaşadığımız 6 an, İngilizcesiyle.'),
+ maddeler=[('⏰','snooze','fiil','alarmı ertelemek','Beş dakika daha. Sonra beş dakika daha.','I hit snooze three times.','Alarmı üç kez erteledim.'),
+ ('😴','oversleep','fiil','uyuyakalmak','Gözünü açınca saatin sana bakıp güldüğü an.','I overslept again!','Yine uyuyakaldım!'),
+ ('🏃','running late','kalıp','geç kalıyorum','Ayakkabını giyerken bir yandan yazdığın mesaj.','Sorry, I’m running late!','Kusura bakma, geç kalıyorum!'),
+ ('☕','grab a coffee','kalıp','hızlıca bir kahve almak','Oturmaya vakit yok; ayakta, yolda, elde.','Let me grab a coffee first.','Önce bir kahve alayım.'),
+ ('🚌','rush hour','isim','trafiğin en yoğun saati','Metrobüste nefes almanın bile zorlaştığı saat.','I hate rush hour.','İş saati kalabalığından nefret ediyorum.'),
+ ('🌞','morning person','isim','sabah insanı','Güne şarkıyla başlayan, öbürlerini şaşırtan kişi.','Don’t talk to me yet. I’m not a morning person.','Henüz konuşma benimle. Sabah insanı değilim.')],
+ son=('Sen sabah|insanı mısın?',[(700,'Sabahın en zor anı hangisi? Yorumlara yaz.'),(500,'Her sabah geç kalan arkadaşına gönder.')])),
 'YB01':dict(etiket='Yılbaşı Sözlüğü',kapak=('🎉','Yılbaşı|Sözlüğü','31 Aralık gecesinin 6 kelimesi.'),
  maddeler=[('🍿','stay in','fiil','evde kalmak','Dışarı çıkmak yerine pijama, film ve bir tabak çerez.','We’re staying in this year.','Bu yıl evde kalıyoruz.'),
  ('🎁','gift exchange','isim','hediyeleşme','Ofiste çekilişle kime hediye alacağını öğrendiğin o hafta.','We do a gift exchange at work.','İşte hediyeleşme yapıyoruz.'),

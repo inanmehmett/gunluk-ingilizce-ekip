@@ -10,3 +10,4 @@ Krem v2, 8 kart (kapak + 6 madde + yorum/gönder), uygulama kartı ve açıklama
 Görseller: carousel reposu commit e4c912d. 2026 seti olay özeti değil, kişisel yıl özeti kalıpları (uydurma/doğrulanmamış olay yok).
 FR01: "Life was like a box of chocolates" filmdeki geçmiş zamanlı biçim; örnek cümlede günlük kullanım "is".
 - 24 Ara 18:08 Mehmet: "Noel olmaz, bizim değil" → NL01 yayından çıktı (görselleri repoda duruyor, kullanılmıyor), yerine YB01 Yılbaşı Sözlüğü 30 Ara. Kural: Noel/Christmas konusu kullanılmaz; yılbaşı Türk yılbaşı olarak işlenir.
+- 24 Ara 18:10: SB01 Sabah Sözlüğü (snooze, oversleep, running late, grab a coffee, rush hour, morning person; günlük, hafif komik) Cum 25 Ara 10:00, Metricool 484345790. Eski kuyruk "kiminle plan" 5 Oca'ya taşındı (484345632).
