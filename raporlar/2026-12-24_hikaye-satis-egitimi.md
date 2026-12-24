@@ -36,3 +36,12 @@ Organik hikâye satışının sayısı dışarıdan görülmüyor; aşağıdakil
 - Hevy (spor uygulaması, organik): kullanıcıların antrenmanını/yıl özetini uygulamadan hikâyeye paylaşması; 8 haftada paylaşım +%42, indirme +%12.
 - Headspace / Babbel: gerçek kullanıcıların kendi deneyimi (şüpheden başlayıp değişim).
 Çıkan desen: içeriği göster (anlatma), hikâyeye özel dikey tasarım, kullanıcının kendisinin paylaşması.
+
+## Ek 2: Öne çıkan incelemesi (24 Ara 18:50, tarayıcıda)
+Hikâye istatistikleri sahibine kapalı; aşağıdakiler yalnız biçim gözlemi, başarı verisi değil.
+| Hesap | Takipçi | Öne çıkan | Ne yapıyor | Bize uyarlaması |
+|---|---|---|---|---|
+| EWA (@ewa.english) | 7,1 Mn | ShortStories, Podcasts, Audiobooks | Tek içerik afişi: seviye, merak başlığı, tür, bağlantı + el | Hikâye afişi (`icerik/2026-12-24_hikaye-afisi`) |
+| Blinkist (@blinkist) | 627 B | Free blinks, Book Calendar, Shorts | "Bu haftanın ücretsiz özetleri": 7 günlük liste, her gün biri ücretsiz, bağlantı "Today's free blink" | "Bu haftanın ücretsiz hikâyeleri" (yalnız uygulamada gerçekten ücretsiz olanlar) |
+| Headspace (@headspace) | 1,3 Mn | Wallpapers, Anxiety, Sleep, How to say | "Sonraki kareyi ekran görüntüsü al": telefona duvar kâğıdı hediyesi, 11 karelik dizi | Kilit ekranı İngilizcesi: haftanın cümlesi duvar kâğıdı |
+| Duolingo (@duolingo) | 5,4 Mn | DUOSDAY, duoTV, language | Gündeme espriyle girip kendi verisini paylaşıyor (ör. büyük bir maçtan sonra İspanyolca derslerinde gece artışı) | Gündem + uygulamamızın gerçek verisi (uydurma yok) |
