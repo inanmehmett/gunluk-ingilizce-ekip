@@ -418,12 +418,12 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 ### 24 Ara 18:02 · carousel planı 25 Ara–14 Oca (Mehmet: aile setleri aralı, araya haftaya özgü konular)
 | Gün | Carousel |
 |---|---|
-| Cum 25 Ara | NL01 Noel Sözlüğü (yeni) |
+| Cum 25 Ara | eski kuyruk ("kiminle plan", 30 Ara'dan taşındı, id 484343527) |
 | Cmt 26 | AN01 Annemin Sözlüğü |
 | Paz 27 | eski kuyruk ("İş arkadaşına gönder") |
 | Pzt 28 | YS01 2026 Sözlüğü (yeni) |
 | Sal 29 | FR01 Film Replikleri (yeni) |
-| Çar 30 | eski kuyruk ("kiminle plan") |
+| Çar 30 | YB01 Yılbaşı Sözlüğü (yeni, Noel yerine; id 484343727) |
 | Per 31 | EY01 Eski Yılbaşı (uygulama: "Yeni yıla İngilizceyle başla") |
 | Cum 1 Oca | YK01 Yeni Yıl Kararları (yeni) |
 | Cmt 2 | eski kuyruk "I can't get enough" (28 Ara'dan taşındı) |

@@ -1,18 +1,18 @@
-# Haftaya özgü setler (Mehmet 24 Ara 17:59): Noel, 2026 yıl sonu (Pzt 28), film replikleri, yeni yıl kararları.
+# Haftaya özgü setler (Mehmet 24 Ara 17:59; 18:08 Noel yerine Yılbaşı, "Noel bizim değil"): 2026 yıl sonu (Pzt 28), film replikleri, yeni yıl kararları.
 # Krem v2, uygulama kartı yok (reklam sıklığı kuralı).
 import sys,os
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','2026-12-24_carousel_eski-yilbasi'))
 from uret import kapak,madde,son
 from PIL import Image
 SETLER={
-'NL01':dict(etiket='Noel Sözlüğü',kapak=('🎄','Noel|Sözlüğü','Filmlerde hep duyduğun 6 Noel kelimesi.'),
- maddeler=[('🎅','Merry Christmas','kalıp','Mutlu Noeller','Aralıkta izlediğin her İngilizce filmde en az üç kez duyduğun cümle.','Merry Christmas, everyone!','Herkese mutlu Noeller!'),
- ('🎁','Secret Santa','isim','yılbaşı çekilişi','Bizdeki ofis çekilişi: kime düştüğünü kimseye söylemiyorsun.','I got my boss in Secret Santa.','Yılbaşı çekilişinde bana müdürüm çıktı.'),
- ('🧦','stocking','isim','Noel çorabı','Şömineye asılan, sabah içinden hediye çıkan kocaman çorap.','The kids hung their stockings by the fireplace.','Çocuklar çoraplarını şömineye astı.'),
- ('🎶','carol','isim','Noel şarkısı','Kapı kapı dolaşıp hep birlikte söylenen şarkı.','They sang carols in the snow.','Karda Noel şarkıları söylediler.'),
- ('🦌','reindeer','isim','ren geyiği','Noel Baba’nın kızağını çeken hayvan. Çoğulu da “reindeer”.','How many reindeer pull the sleigh?','Kızağı kaç ren geyiği çekiyor?'),
- ('🎉','Happy holidays','kalıp','İyi tatiller / iyi bayramlar','Herkese uyan kutlama: Noel de olur, yılbaşı da.','Happy holidays! See you next year.','İyi tatiller! Seneye görüşürüz.')],
- son=('Hangisini|ilk kez duydun?',[(700,'Hangisi yeniydi? Yorumlara yaz.'),(500,'Ofiste yılbaşı çekilişi yapan arkadaşına gönder.')])),
+'YB01':dict(etiket='Yılbaşı Sözlüğü',kapak=('🎉','Yılbaşı|Sözlüğü','31 Aralık gecesinin 6 kelimesi.'),
+ maddeler=[('🍿','stay in','fiil','evde kalmak','Dışarı çıkmak yerine pijama, film ve bir tabak çerez.','We’re staying in this year.','Bu yıl evde kalıyoruz.'),
+ ('🎁','gift exchange','isim','hediyeleşme','Ofiste çekilişle kime hediye alacağını öğrendiğin o hafta.','We do a gift exchange at work.','İşte hediyeleşme yapıyoruz.'),
+ ('🦃','turkey','isim','hindi','Yılbaşı sofrasının yıldızı. Evet, ülkemizle aynı kelime.','Mom roasted a turkey for New Year’s Eve.','Annem yılbaşı için fırında hindi yaptı.'),
+ ('🔢','bingo','isim','tombala','Torbadan çıkan her sayıda bütün sofranın sustuğu oyun.','Grandma won at bingo again.','Babaannem tombalada yine kazandı.'),
+ ('🎆','fireworks','isim','havai fişek','Saat tam on ikide gökyüzünü dolduran ışıklar.','We watched the fireworks from the balcony.','Havai fişekleri balkondan izledik.'),
+ ('🥳','Happy New Year!','kalıp','Mutlu yıllar!','Saat on ikiyi vurunca herkese, kapıdaki komşuya bile söylenen.','Happy New Year! All the best in 2027.','Mutlu yıllar! 2027’de her şey gönlünce olsun.')],
+ son=('Senin yılbaşı|planın?',[(700,'Bu yılbaşı ne yapıyorsun? Yorumlara yaz.'),(500,'Yılbaşını birlikte geçireceğin kişiye gönder.')])),
 'YS01':dict(etiket='2026 Sözlüğü',kapak=('🎆','2026|Sözlüğü','Bir yılı anlatmak için 6 kalıp.'),
  maddeler=[('⏳','it flew by','kalıp','su gibi geçti','Ocak daha dündü. Koca yıl bir haftaya sığmış gibi.','This year flew by.','Bu yıl su gibi geçti.'),
  ('🎢','rollercoaster','isim','inişli çıkışlı','Bir ayı güzel, bir ayı zor; ama hepsi bizimdi.','2026 was a rollercoaster.','2026 inişli çıkışlı bir yıldı.'),
