@@ -3,6 +3,7 @@ Dört kalıp, her biri bir kez (sonra tekrar). Kelime quiz hikâyeleri her gün 
 | Gün | Kalıp (kaynak) | Dosya | Bağlantı |
 |---|---|---|---|
 | Per 24 Ara | Hikâye afişi A, çizimli (EWA) | `icerik/2026-12-24_hikaye-afisi/A_cizim_temiz.png` | App Store, "ŞİMDİ OKU" |
+| Pzt 28 + Sal 29 Ara | "Cüzdan" anketi, 2 gün 5 kare | `icerik/2026-12-28_hikaye_cuzdan-anket/` | 2. gün son kare: App Store, "Hikâyeleri gör" |
 | Çar 30 Ara | Hikâye afişi B, uygulama ekranlı (EWA) | `icerik/2026-12-24_hikaye-afisi/B_uygulama_temiz.png` | App Store, "ŞİMDİ OKU" |
 | Cum 1 Oca | Bu haftanın ücretsiz hikâyeleri (Blinkist) | editörün listesi gelince (kuyruk 70/1) | App Store, "Bugünkü hikâye" |
 | Cmt 2 Oca | Yılbaşı gecesi verisi (Duolingo) | editörün verisi gelince (kuyruk 70/2); veri zayıfsa yapılmaz | yok |
