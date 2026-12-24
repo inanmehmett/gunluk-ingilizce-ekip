@@ -1,6 +1,7 @@
 # Aile setleri (24 Ara 2026, Mehmet onayı 17:10): krem v2 tasarımı, eski-yilbasi/uret.py fonksiyonları.
 import sys,os
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','2026-12-24_carousel_eski-yilbasi'))
+# Mehmet 24 Ara 17:38: her carousel'de reklam olmaz; uygulama kartı yalnız seçilen setlerde (uygulama=True).
 from uret import kapak,madde,uygulama,son
 SETLER={
 'AN01':dict(etiket='Annemin Sözlüğü',kapak=('🏡','Annemin|Sözlüğü','Her evde aynı cümleler. İngilizceleri burada.'),
@@ -30,10 +31,11 @@ SETLER={
 }
 from PIL import Image
 for kod,s in SETLER.items():
-    os.makedirs(kod,exist_ok=True); N=len(s['maddeler'])+3; e=s['etiket']
+    os.makedirs(kod,exist_ok=True); APP=s.get('uygulama',False); N=len(s['maddeler'])+(3 if APP else 2); e=s['etiket']
+    for f in os.listdir(kod): os.remove(os.path.join(kod,f))
     kapak(f'{kod}/01.png',*s['kapak'])
     for i,r in enumerate(s['maddeler']): madde(f'{kod}/{i+2:02d}.png',e,i+2,N,*r)
-    uygulama(f'{kod}/{N-1:02d}.png',e,N-1,N,'Günde bir hikâye',['Bilmediğin kelimeye dokun, anlamı hemen çıksın.','Seviyene göre yüzlerce hikâye: Daily English.'])
+    if APP: uygulama(f'{kod}/{N-1:02d}.png',e,N-1,N,'Günde bir hikâye',['Bilmediğin kelimeye dokun, anlamı hemen çıksın.','Seviyene göre yüzlerce hikâye: Daily English.'])
     son(f'{kod}/{N:02d}.png',e,*s['son'])
     sh=Image.new('RGB',(5*432,2*540),'white')
     for i in range(N): sh.paste(Image.open(f'{kod}/{i+1:02d}.png').resize((432,540)),((i%5)*432,(i//5)*540))

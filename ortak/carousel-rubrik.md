@@ -37,3 +37,9 @@ Her ölçüt 1–5. Yayından önce her set bu tabloyla puanlanır; 35'in altı 
 
 ## Ton çeşitliliği (Mehmet 24 Ara: "hep espri hep aynı ton olmaz")
 Komik (Böyle deme, Cuma Sözlüğü) · duygusal aile bağı · 90'lar / eskiler · eski yılbaşılar · film repliğinden yola çıkan. Sırayla döner; aynı ton art arda iki gün gelmez.
+
+## Reklam sıklığı (Mehmet 24 Ara 17:38: "her carouselde de reklam olmaz abartma… gönderinin reklam için yapıldığı kokmasın her defasında. reklam kaçırıyor biraz kullanıcıyı")
+- Uygulama kartı + köprü madde kurgusu her carousel'de kullanılmaz; konusu uygulamaya kendiliğinden bağlanan setlerde, kabaca dört gönderiden birinde.
+- Diğer gönderilerde uygulama ne kartta ne açıklamada geçer. Geçerse tek yerde (son kart ya da açıklama), ikisinde birden değil.
+- 26 Ara–3 Oca: uygulama yalnız 28 Ara (açıklama satırı) ve 31 Ara EY01'de (kart + açıklama). 27, 30 Ara ve 3 Oca açıklamalarından uygulama satırı çıkarıldı.
+- Ölçüt 10 ("Uygulamaya köprü") yalnız uygulama içeren setlerde puanlanır; diğerlerinde "reklam kokmuyor mu?" diye sorulur.
