@@ -67,7 +67,7 @@ def uygulama(yol,etiket,no,top,baslik,satir):
     ek=Image.open(APP).convert('RGB'); ek=ek.crop((0,330,1170,1330)).resize((480,410),Image.LANCZOS)
     m=Image.new('L',ek.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,ek.width,ek.height),radius=28,fill=255)
     sx=W-X-ek.width; sy=190; d.rounded_rectangle((sx-6,sy-6,sx+ek.width+6,sy+ek.height+6),radius=32,fill=(232,220,204)); im.paste(ek,(sx,sy),m)
-    y=760; f=font(84,900)
+    y=700; f=font(80,900)
     for s in baslik.split('|'): vurgulu(d,s,X,y,f); y+=108
     y+=20
     for s in satir: 
@@ -90,11 +90,11 @@ SET=[('📺','countdown','isim','geri sayım','Bütün ailenin aynı anda saydı
  ('🎟️','lottery ticket','isim','piyango bileti','Babanın her yıl aldığı, her yıl “bu sefer çıkacak” dediği kâğıt.','Dad bought a lottery ticket again.','Babam yine piyango bileti aldı.'),
  ('🌙','stay up late','fiil','geç saate kadar uyumamak','Çocukken yılda bir gece izin verilen büyük macera.','We stayed up late on New Year’s Eve.','Yılbaşı gecesi geç saate kadar uyumadık.'),
  ('💌','greeting card','isim','tebrik kartı','Postacının getirdiği, zarfı bile saklanan kart.','I still have her greeting card.','Onun tebrik kartını hâlâ saklıyorum.'),
- ('🌱','new habit','isim','yeni alışkanlık','Yeni yılda kendine verdiğin, bu sefer tutturmak istediğin küçük söz.','My new habit: one story a day.','Yeni alışkanlığım: günde bir hikâye.')]
+ ('🌱','new habit','isim','yeni alışkanlık','Bu yıl kendine verdiğin söz İngilizce olsun.','This year, I’m starting to learn English.','Bu yıl İngilizce öğrenmeye başlıyorum.')]
 if __name__=='__main__':
     N=len(SET)+3
     kapak(f'{OUT}/01.png','🎄','Eski Yılbaşı|Sözlüğü','Televizyonun karşısında geri sayım yapanlar için 6 kelime.')
     for i,r in enumerate(SET): madde(f'{OUT}/{i+2:02d}.png',E,i+2,N,*r)
-    uygulama(f'{OUT}/{N-1:02d}.png',E,N-1,N,'Günde bir hikâye',['Bilmediğin kelimeye dokun, anlamı hemen çıksın.','Seviyene göre yüzlerce hikâye: Daily English.'])
+    uygulama(f'{OUT}/{N-1:02d}.png',E,N-1,N,'Yeni yıla|İngilizceyle başla',['Günde bir hikâye. Kelimeye dokun, anlamı çıksın.','Daily English’te seviyene göre yüzlerce hikâye.'])
     son(f'{OUT}/{N:02d}.png',E,'Senin eski|yılbaşın?',[(700,'En çok neyi özlüyorsun? Yorumlara yaz.'),(500,'Aynı geri sayımı yaptığın kişiye gönder.')])
     print(N,'kart')

@@ -41,5 +41,5 @@ Komik (Böyle deme, Cuma Sözlüğü) · duygusal aile bağı · 90'lar / eskile
 ## Reklam sıklığı (Mehmet 24 Ara 17:38: "her carouselde de reklam olmaz abartma… gönderinin reklam için yapıldığı kokmasın her defasında. reklam kaçırıyor biraz kullanıcıyı")
 - Uygulama kartı + köprü madde kurgusu her carousel'de kullanılmaz; konusu uygulamaya kendiliğinden bağlanan setlerde, kabaca dört gönderiden birinde.
 - Diğer gönderilerde uygulama ne kartta ne açıklamada geçer. Geçerse tek yerde (son kart ya da açıklama), ikisinde birden değil.
-- 26 Ara–3 Oca: uygulama yalnız 28 Ara (açıklama satırı) ve 31 Ara EY01'de (kart + açıklama). 27, 30 Ara ve 3 Oca açıklamalarından uygulama satırı çıkarıldı.
+- 26 Ara–3 Oca: uygulama yalnız 31 Ara EY01'de ("Yeni yıla İngilizceyle başla", kart + açıklama). 27, 28, 30 Ara ve 3 Oca açıklamalarından uygulama satırı çıkarıldı.
 - Ölçüt 10 ("Uygulamaya köprü") yalnız uygulama içeren setlerde puanlanır; diğerlerinde "reklam kokmuyor mu?" diye sorulur.
