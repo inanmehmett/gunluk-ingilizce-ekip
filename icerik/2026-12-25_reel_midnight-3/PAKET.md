@@ -6,3 +6,4 @@ Takvim: 3 Cum 25, 4 Cmt 26, 5 Paz 27 Ara, 17:00.
 - 5/5 "Üç yıldır saklanan gerçek ortaya çıktı.": The police opened locker 217. Inside was the proof: her father's death was no accident. They arrested the man in the black coat. He had been looking for the key, too. Her father's best friend had hidden it for three years. That night, he put it in her bag and sent the messages. Emma's phone vibrated one last time. “You're safe now. Your father would be proud of you.”
   Açıklama köprüsü: "Beş bölümlük bir İngilizce hikâyeyi bitirdin. Belki de İngilizce okumaya sandığından daha hazırsın."
 3. bölüm klibi: IMG_3226 (Köln, atlı heykel ve katedral silueti), 1,7. sn'den, 0,5×.
+- 24 Ara 22:45: 4 (IMG_1409, gece köprü, 12 sn) ve 5 (IMG_3225, heykel ve hilal, 14 sn) üretildi; açıklamalar kendi klasörlerinde. IMG_3246 5 için denendi, ışıklar yazıyı bozdu.

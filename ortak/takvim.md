@@ -435,3 +435,6 @@ Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğe
 ### 24 Ara 22:27 · The Midnight Message serisi (`icerik/2026-12-25_reel_midnight-3/PAKET.md`)
 - 3/5 üretildi, Cum 25 Ara 17:00; 4 Cmt, 5 Paz. Sonraki reel adayları: Aile Resmi yeni sürüm (Mehmet kararı bekliyor), Kedi, İki Bardak Çay, Mandalina.
 | IMG_3226 (Köln, atlı heykel, katedral silueti) | 24 Ara (üretildi) | Midnight Message 3 |
+- Midnight Message 4/5 (Cmt 26 Ara 17:00) ve 5/5 (Paz 27 Ara 17:00) üretildi.
+| IMG_1409 (gece araç içinden köprü) | 24 Ara (üretildi) | Midnight Message 4 |
+| IMG_3225 (Köln, atlı heykel) | 24 Ara (üretildi) | Midnight Message 5 |
