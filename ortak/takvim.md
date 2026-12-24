@@ -431,3 +431,7 @@ Her gün 1 reel 19:30 (aynı akşam ikinci reel yok), haftada 1 D1, carousel her
 | Per 7 | BB01 Babamın Sözlüğü (29 Ara'dan taşındı, id 484332543) |
 | Per 14 | DN01 Dede-Nine Evi (2 Oca'dan taşındı, id 484332285) |
 Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğer oturumun eklemesi).
+
+### 24 Ara 22:27 · The Midnight Message serisi (`icerik/2026-12-25_reel_midnight-3/PAKET.md`)
+- 3/5 üretildi, Cum 25 Ara 17:00; 4 Cmt, 5 Paz. Sonraki reel adayları: Aile Resmi yeni sürüm (Mehmet kararı bekliyor), Kedi, İki Bardak Çay, Mandalina.
+| IMG_3226 (Köln, atlı heykel, katedral silueti) | 24 Ara (üretildi) | Midnight Message 3 |
