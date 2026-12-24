@@ -1,0 +1,12 @@
+# Hikâye satış denemesi · plan (Mehmet 24 Ara 18:49: "hepsini bir deneyip performanslarına bakalım")
+Dört kalıp, her biri bir kez (sonra tekrar). Kelime quiz hikâyeleri her gün aynen sürer. Bağlantı çıkartmasını Mehmet Instagram'da ekler (yazı: aşağıdaki).
+| Gün | Kalıp (kaynak) | Dosya | Bağlantı |
+|---|---|---|---|
+| Per 24 Ara | Hikâye afişi A, çizimli (EWA) | `icerik/2026-12-24_hikaye-afisi/A_cizim_temiz.png` | App Store, "ŞİMDİ OKU" |
+| Pzt 28 Ara | Kilit ekranı İngilizcesi, 4 kare (Headspace) | `icerik/2026-12-24_hikaye-duvar-kagidi/` | yok (hediye) |
+| Çar 30 Ara | Hikâye afişi B, uygulama ekranlı (EWA) | `icerik/2026-12-24_hikaye-afisi/B_uygulama_temiz.png` | App Store, "ŞİMDİ OKU" |
+| Cum 1 Oca | Bu haftanın ücretsiz hikâyeleri (Blinkist) | editörün listesi gelince (kuyruk 70/1) | App Store, "Bugünkü hikâye" |
+| Cmt 2 Oca | Yılbaşı gecesi verisi (Duolingo) | editörün verisi gelince (kuyruk 70/2); veri zayıfsa yapılmaz | yok |
+Not: A ve B aynı hikâye (Mutlu Prens); başka hikâyenin ekran görüntüsü gelirse B ona çevrilir.
+## Ölçüm (her kare için, 24 saat sonra; Mehmet'in hikâye istatistiğinden ya da Metricool'dan)
+Erişim, ileri/geri dokunuş, çıkış, yanıt, paylaşım, bağlantı dokunuşu; duvar kâğıdında ekran görüntüsü sayısı görünmez, yanıt ve DM paylaşımı bakılır. App Store günlük indirme (aynı gün, önceki 7 günün ortalamasıyla). Tek denemeden ders çıkmaz: her kalıp en az 3 kez denenince karşılaştırılır (`ortak/kurallar.md` hipotez kuralı).
