@@ -25,3 +25,14 @@ Kurallar: ses ve yüz yok; indirim/sahte aciliyet yok; tek bağlantı; ankette "
 
 ## Ölçüm (4 hafta, sonra karar)
 Hikâye istatistiği: 1. kare izleme, kare başı çıkış, bağlantı dokunuşu; App Store Connect'te kampanya (ct) başına sayfa görüntüleme ve indirme. Karşılaştırma: dizili günler vs. tek kare "öylesine" paylaşım geçmişi. Tek günden ders çıkarılmaz.
+
+## Ek: Rakip ve başka sektör örnekleri (Mehmet: "en önemlisi başarı")
+Organik hikâye satışının sayısı dışarıdan görülmüyor; aşağıdakiler yayımlanmış vaka çalışmaları (çoğu ücretli).
+- EWA: tek içerik afişi (yukarıda). Başarı verisi yok.
+- Mellow (sanat uygulaması): en iyi reklamı ürünün içeriğinin kendisi (resimler) — 8.480 indirme.
+- Rovio (Angry Birds 2): hikâyeye özel yapılmış reklam %82, başka yerden uyarlanan %68 indirme artışı.
+- Streetbees: hikâye şablonlarıyla 16 kat indirme artışı.
+- Busuu: hikâye yerleşiminde gösterim maliyeti akışa göre %40 düşük; Hopper hikâyede %67 daha çok indirme.
+- Hevy (spor uygulaması, organik): kullanıcıların antrenmanını/yıl özetini uygulamadan hikâyeye paylaşması; 8 haftada paylaşım +%42, indirme +%12.
+- Headspace / Babbel: gerçek kullanıcıların kendi deneyimi (şüpheden başlayıp değişim).
+Çıkan desen: içeriği göster (anlatma), hikâyeye özel dikey tasarım, kullanıcının kendisinin paylaşması.
