@@ -441,3 +441,5 @@ Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğe
 - 25 Ara 22:50: paragraf okuma reelleri üretildi: Pzt 28 Ara "Hava durumu", Çar 30 Ara "Köşedeki kitapçı" (`icerik/2026-12-28_reel_okuma-hava/PAKET.md`). Mehmet duygusal metinlere ara verdi.
 | IMG_3161 (yağmurlu cam) | 25 Ara (üretildi) | Okuma: Hava durumu |
 | IMG_3209 (yeşil bitkiler) | 25 Ara (üretildi) | Okuma: Kitapçı |
+- 25 Ara 22:55: okuma reelleri yeni ölçüyle yenilendi (kaplama ≤ %40); 3. reel "Film gecesi" Cum 1 Oca 19:30 önerisi.
+| IMG_3246 (Köln, akşam caddesi, bulanık) | 25 Ara (üretildi) | Okuma: Film gecesi |

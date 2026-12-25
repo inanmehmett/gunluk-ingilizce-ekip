@@ -4,7 +4,7 @@ import sys,os,json,subprocess,re
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','2026-12-24_carousel_eski-yilbasi'))
 from uret import font,sar,BG,INK,LAB,ACC
 from PIL import Image,ImageDraw,ImageFilter
-s=json.load(open(sys.argv[1],encoding='utf-8')); W,H=1080,1920; X0,X1=60,1020; P=62; b=s.get('punto',54); LH=int(b*1.5)
+s=json.load(open(sys.argv[1],encoding='utf-8')); W,H=1080,1920; X0,X1=95,945; P=44; b=s.get('punto',46); LH=int(b*1.4)
 fn,fb=font(b,480),font(b,700); d0=ImageDraw.Draw(Image.new('RGB',(10,10)))
 toks=[]; v=False
 for part in re.split(r'(\*\*)',s['paragraf']):
@@ -24,19 +24,23 @@ for k in kel:
     if c and cw+bos+g>mw: sat.append(c); c=[k]; cw=g
     else: cw+= (bos if c else 0)+g; c.append(k)
 sat.append(c)
-kh=150+len(sat)*LH+92; ks=s.get('sayfa_y',470)
+kh=74+len(sat)*LH+34; ks=s.get('sayfa_y',560)
 o=Image.new('RGBA',(W,H),(0,0,0,0))
 g=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(g).rounded_rectangle((X0,ks+14,X1,ks+kh+14),14,fill=(0,0,0,150)); o.alpha_composite(g.filter(ImageFilter.GaussianBlur(22)))
-fk=font(62,800); L=sar(d0,s['kanca'],fk,s.get('kanca_en',900))
-for renk,blur in (((0,0,0,230),10),((255,255,255,255),0)):
-    t=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(t); y=ks-60-(len(L)-1)*76
-    for l in L: d.text((W//2,y),l,font=fk,fill=renk,anchor='ms'); y+=76
-    if blur: t=t.filter(ImageFilter.GaussianBlur(blur)); o.alpha_composite(t)
-    o.alpha_composite(t)
+# kanca: kiremit bant üstünde beyaz, satır satır, '|' ile bölünür
+fk=font(s.get('kanca_punto',64),900); L=s['kanca'].split('|'); BH=94; d=ImageDraw.Draw(o); y=ks-34-len(L)*BH; ka=0
+gl=Image.new('RGBA',(W,H),(0,0,0,0)); dg=ImageDraw.Draw(gl)
+kut=[]
+for l in L:
+    tw=d.textlength(l,font=fk); kut.append((520-tw/2-26,y,520+tw/2+26,y+BH,l)); ka+=(tw+52)*BH; y+=BH
+for q in kut: dg.rounded_rectangle((q[0],q[1]+10,q[2],q[3]+10),12,fill=(0,0,0,130))
+o.alpha_composite(gl.filter(ImageFilter.GaussianBlur(16))); d=ImageDraw.Draw(o)
+for q in kut: d.rounded_rectangle(q[:4],12,fill=ACC+(255,)); d.text((520,(q[1]+q[3])/2-2),q[4],font=fk,fill=(255,255,255,255),anchor='mm')
+print('kaplama %%%.1f'%(100*((X1-X0)*kh+ka)/(W*H)),'kanca ustu',int(kut[0][1]))
 d=ImageDraw.Draw(o); d.rounded_rectangle((X0,ks,X1,ks+kh),14,fill=BG+(255,))
-d.text((X0+P,ks+68),'READING',font=font(30,800),fill=ACC,anchor='ls'); d.text((X1-P,ks+68),s['seviye'],font=font(30,800),fill=LAB,anchor='rs')
-d.line((X0+P,ks+90,X1-P,ks+90),fill=(222,209,190),width=3)
-y=ks+90+LH-4
+d.text((X0+P,ks+52),'READING',font=font(30,800),fill=ACC,anchor='ls'); d.text((X1-P,ks+52),s['seviye'],font=font(30,800),fill=LAB,anchor='rs')
+d.line((X0+P,ks+70,X1-P,ks+70),fill=(222,209,190),width=3)
+y=ks+70+LH-4
 for r in sat:
     x=X0+P; cizgi=None
     for i,k in enumerate(r):
@@ -49,7 +53,6 @@ for r in sat:
             x+=tw
         cizgi=True if k[-1][1] else None
     y+=LH
-d.text((X1-P,ks+kh-34),'@gunluk_ingilizce',font=font(26,500),fill=LAB,anchor='rs')
 o.save('/tmp/v/sayfa.png'); print('satır',len(sat),'sayfa',ks,ks+kh)
 v,t=s['hiz'],s['sure']
 subprocess.run(['ffmpeg','-v','error','-y','-ss',str(s['bas']),'-t',str(t*v+.3),'-i',sys.argv[2],'-i','/tmp/v/sayfa.png','-filter_complex',

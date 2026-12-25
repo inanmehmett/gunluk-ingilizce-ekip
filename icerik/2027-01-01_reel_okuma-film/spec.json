@@ -1,0 +1,12 @@
+{
+ "kanca": "Paragrafın sonunu|tahmin edebilir misin?",
+ "kanca_punto": 64,
+ "seviye": "B1",
+ "punto": 46,
+ "sayfa_y": 500,
+ "paragraf": "It’s movie night. The tea is ready, and we are both on the sofa. “**Pick something**,” my wife says. I take out my phone and start looking. One film is too long. Another is too sad. I read the reviews. I watch the trailers. I can’t **make up my mind**. An hour later, I **finally** find **the perfect one**. “Got it!” I say. No answer. She is **fast asleep**.",
+ "bas": 0.2,
+ "hiz": 0.5,
+ "sure": 15,
+ "renk": "gblur=sigma=26,eq=contrast=1.05:brightness=-0.10:saturation=1.15"
+}
