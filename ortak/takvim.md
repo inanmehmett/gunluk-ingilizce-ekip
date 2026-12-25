@@ -438,3 +438,6 @@ Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğe
 - Midnight Message 4/5 (Cmt 26 Ara 17:00) ve 5/5 (Paz 27 Ara 17:00) üretildi.
 | IMG_1409 (gece araç içinden köprü) | 24 Ara (üretildi) | Midnight Message 4 |
 | IMG_3225 (Köln, atlı heykel) | 24 Ara (üretildi) | Midnight Message 5 |
+- 25 Ara 22:50: paragraf okuma reelleri üretildi: Pzt 28 Ara "Hava durumu", Çar 30 Ara "Köşedeki kitapçı" (`icerik/2026-12-28_reel_okuma-hava/PAKET.md`). Mehmet duygusal metinlere ara verdi.
+| IMG_3161 (yağmurlu cam) | 25 Ara (üretildi) | Okuma: Hava durumu |
+| IMG_3209 (yeşil bitkiler) | 25 Ara (üretildi) | Okuma: Kitapçı |
