@@ -443,3 +443,5 @@ Not: 4 Oca "RUN" gönderisinin açıklamasında uygulama satırı duruyor (diğe
 | IMG_3209 (yeşil bitkiler) | 25 Ara (üretildi) | Okuma: Kitapçı |
 - 25 Ara 22:55: okuma reelleri yeni ölçüyle yenilendi (kaplama ≤ %40); 3. reel "Film gecesi" Cum 1 Oca 19:30 önerisi.
 | IMG_3246 (Köln, akşam caddesi, bulanık) | 25 Ara (üretildi) | Okuma: Film gecesi |
+| IMG_4675 (ada, gün batımı) | 26 Ara (üretildi) | Portakal |
+- 26 Ara 13:45: "Portakal" üretildi, Pzt 28 Ara 19:30 (Mehmet onayı 13:32). "Hava durumu" Cmt 26 Ara 21:00'e çekildi (öneri). "Film gecesi" rafta (Mehmet: "Kalsın"), 1 Oca'da paylaşılmaz. `icerik/2026-12-28_reel_portakal/PAKET.md`
